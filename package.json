@@ -1,0 +1,35 @@
+{
+  "name": "x-mythic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "X-Mythic — a pixel Earth where Nanogramic Entities manifest from live regional trends.",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/rasterize-earth.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "rasterize": "node scripts/rasterize-earth.mjs",
+    "sprites": "node scripts/bake-sprites.mjs",
+    "trends": "node scripts/fetch-trends.mjs",
+    "test:trends": "node scripts/test-fetch-trends.mjs",
+    "test:sprites": "node scripts/test-sprites.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muonntau/X-Mythic.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/press-start-2p": "^5.2.5",
+    "@fontsource/silkscreen": "^5.2.5"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.2.0",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "world-atlas": "^2.0.2"
+  }
+}

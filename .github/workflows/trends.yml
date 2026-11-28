@@ -1,0 +1,45 @@
+name: Fetch X trends
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trends
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch trends
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: node scripts/fetch-trends.mjs
+      - name: Commit snapshot
+        run: |
+          if [ -z "${X_BEARER_TOKEN}" ]; then
+            echo "X_BEARER_TOKEN not set; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/trends.json
+          if git diff --cached --quiet; then
+            echo "trends.json unchanged."
+            exit 0
+          fi
+          git commit -m "chore: update X trends snapshot"
+          git push
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
