@@ -15,6 +15,12 @@ import {
   type TrendFile,
 } from './trends';
 
+declare global {
+  interface Window {
+    __xmythicHits?: { id: string; name: string; x: number; y: number }[];
+  }
+}
+
 for (const creature of CREATURES) {
   if (!SPRITES[creature.id]) throw new Error(`Missing sprite for ${creature.id}`);
   if (!REGION_BY_ID.has(creature.regionId)) throw new Error(`Missing region ${creature.regionId}`);
@@ -74,8 +80,17 @@ let trendFile: TrendFile | null = null;
 let loreOrder: SpawnOrder | null = null;
 const seen = new Set<string>();
 const summonLog: string[] = [];
-const pointers = new Map<number, { x: number; y: number }>();
-let dragMoved = false;
+interface PointerTrack {
+  x: number;
+  y: number;
+  startX: number;
+  startY: number;
+  pointerType: string;
+  panning: boolean;
+  loreWasOpen: boolean;
+}
+
+const pointers = new Map<number, PointerTrack>();
 let pinch: { distance: number; scale: number } | null = null;
 
 function resize(): void {
@@ -364,16 +379,25 @@ function frame(now: number): void {
   ctx.drawImage(earth.canvas, dx, dy, destW, destH);
   drawEntities(now);
   statEntities.textContent = `${entities.length} entities`;
+  canvas.dataset.cx = camera.cx.toFixed(2);
+  canvas.dataset.cy = camera.cy.toFixed(2);
+  canvas.dataset.cs = camera.s.toFixed(4);
+  window.__xmythicHits = entities.map((entity) => ({
+    id: entity.order.creatureId,
+    name: CREATURE_BY_ID.get(entity.order.creatureId)?.name ?? '',
+    x: entity.sx,
+    y: entity.sy,
+  }));
   requestAnimationFrame(frame);
 }
 
 function pick(sx: number, sy: number): Live | null {
   let best: Live | null = null;
-  let bestDist = 28;
+  let bestDist = Infinity;
   for (const entity of entities) {
     const dist = Math.hypot(entity.sx - sx, entity.sy - sy);
-    const limit = Math.max(22, entity.size * 0.42);
-    if (dist < limit && dist < bestDist) {
+    const limit = Math.max(36, entity.size * 0.65);
+    if (dist <= limit && dist < bestDist) {
       best = entity;
       bestDist = dist;
     }
@@ -381,73 +405,120 @@ function pick(sx: number, sy: number): Live | null {
   return best;
 }
 
+function dragThreshold(pointerType: string): number {
+  return pointerType === 'touch' ? 8 : 5;
+}
+
 function localPoint(event: { clientX: number; clientY: number }): { x: number; y: number } {
   const rect = canvas.getBoundingClientRect();
   return { x: event.clientX - rect.left, y: event.clientY - rect.top };
 }
 
-canvas.addEventListener('pointerdown', (event) => {
-  canvas.setPointerCapture(event.pointerId);
-  const point = localPoint(event);
-  pointers.set(event.pointerId, point);
-  dragMoved = false;
-  if (pointers.size === 2) {
-    const [a, b] = [...pointers.values()];
-    pinch = { distance: Math.hypot(a.x - b.x, a.y - b.y), scale: camera.s };
+function updateHover(point: { x: number; y: number }): void {
+  if (canvas.classList.contains('dragging')) return;
+  const hovered = pick(point.x, point.y);
+  if (hovered) {
+    canvas.classList.add('over-entity');
+    hoverEl.hidden = false;
+    hoverEl.textContent = CREATURE_BY_ID.get(hovered.order.creatureId)?.name ?? '';
+    hoverEl.style.left = `${point.x + 14}px`;
+    hoverEl.style.top = `${point.y + 14}px`;
+  } else {
+    canvas.classList.remove('over-entity');
+    hoverEl.hidden = true;
   }
+}
+
+function beginPinch(): void {
+  const tracks = [...pointers.values()];
+  if (tracks.length < 2) return;
+  const distance = Math.hypot(tracks[0].x - tracks[1].x, tracks[0].y - tracks[1].y);
+  pinch = { distance: Math.max(1, distance), scale: camera.s };
+  for (const track of tracks) track.panning = true;
+  canvas.classList.add('dragging');
+  hoverEl.hidden = true;
+}
+
+canvas.addEventListener('pointerdown', (event) => {
+  if (event.target !== canvas) return;
+  if (event.pointerType === 'mouse' && event.button !== 0) return;
+  const point = localPoint(event);
+  pointers.set(event.pointerId, {
+    x: point.x,
+    y: point.y,
+    startX: point.x,
+    startY: point.y,
+    pointerType: event.pointerType,
+    panning: false,
+    loreWasOpen: !lore.hidden,
+  });
+  if (pointers.size === 2) beginPinch();
+});
+
+window.addEventListener('pointermove', (event) => {
+  const track = pointers.get(event.pointerId);
+  if (!track) return;
+  const point = localPoint(event);
+  const dx = point.x - track.x;
+  const dy = point.y - track.y;
+  track.x = point.x;
+  track.y = point.y;
+  if (pointers.size >= 2 && pinch) {
+    const tracks = [...pointers.values()];
+    const distance = Math.hypot(tracks[0].x - tracks[1].x, tracks[0].y - tracks[1].y);
+    camera.s = pinch.scale * (distance / pinch.distance);
+    clampCamera();
+    return;
+  }
+  const travel = Math.hypot(point.x - track.startX, point.y - track.startY);
+  if (!track.panning && travel >= dragThreshold(track.pointerType)) {
+    track.panning = true;
+    canvas.classList.add('dragging');
+    canvas.classList.remove('over-entity');
+    hoverEl.hidden = true;
+    if (!canvas.hasPointerCapture(event.pointerId)) {
+      canvas.setPointerCapture(event.pointerId);
+    }
+  }
+  if (!track.panning) return;
+  camera.cx -= dx / camera.s;
+  camera.cy -= dy / camera.s;
+  clampCamera();
 });
 
 canvas.addEventListener('pointermove', (event) => {
-  const point = localPoint(event);
-  const prev = pointers.get(event.pointerId);
-  if (prev && pointers.size === 1 && !pinch) {
-    const dx = point.x - prev.x;
-    const dy = point.y - prev.y;
-    if (Math.hypot(dx, dy) > 3) {
-      dragMoved = true;
-      canvas.classList.add('dragging');
-    }
-    camera.cx -= dx / camera.s;
-    camera.cy -= dy / camera.s;
-    clampCamera();
-  }
-  pointers.set(event.pointerId, point);
-  if (pointers.size === 2 && pinch) {
-    const [a, b] = [...pointers.values()];
-    const distance = Math.hypot(a.x - b.x, a.y - b.y);
-    if (pinch.distance > 0) {
-      camera.s = pinch.scale * (distance / pinch.distance);
-      clampCamera();
-    }
-  }
-  const hovered = pick(point.x, point.y);
-  if (hovered) {
-    const creature = CREATURE_BY_ID.get(hovered.order.creatureId);
-    hoverEl.hidden = false;
-    hoverEl.textContent = creature?.name ?? '';
-    hoverEl.style.left = `${point.x + 12}px`;
-    hoverEl.style.top = `${point.y + 12}px`;
-    canvas.style.cursor = 'pointer';
-  } else if (!dragMoved) {
+  if (event.target !== canvas || pointers.has(event.pointerId)) return;
+  updateHover(localPoint(event));
+});
+
+canvas.addEventListener('pointerleave', () => {
+  if (pointers.size === 0) {
     hoverEl.hidden = true;
-    canvas.style.cursor = 'grab';
+    canvas.classList.remove('over-entity');
   }
 });
 
 function endPointer(event: PointerEvent): void {
-  const point = localPoint(event);
+  const track = pointers.get(event.pointerId);
   pointers.delete(event.pointerId);
   if (pointers.size < 2) pinch = null;
-  canvas.classList.remove('dragging');
-  if (!dragMoved && event.type === 'pointerup') {
-    const hit = pick(point.x, point.y);
-    if (hit) openLore(hit.order.creatureId, hit.order);
-  }
-  dragMoved = false;
+  if (canvas.hasPointerCapture(event.pointerId)) canvas.releasePointerCapture(event.pointerId);
+  if (pointers.size === 0) canvas.classList.remove('dragging');
+  if (!track || track.panning || event.type !== 'pointerup') return;
+  if (event.target !== canvas) return;
+  const hit = pick(track.startX, track.startY);
+  if (hit) {
+    hoverEl.hidden = true;
+    canvas.classList.remove('over-entity');
+    openLore(hit.order.creatureId, hit.order);
+  } else if (track.loreWasOpen) closeLore();
+  else updateHover(localPoint(event));
 }
-canvas.addEventListener('pointerup', endPointer);
-canvas.addEventListener('pointercancel', endPointer);
+
+window.addEventListener('pointerup', endPointer);
+window.addEventListener('pointercancel', endPointer);
 canvas.addEventListener('wheel', (event) => {
+  if (event.target !== canvas) return;
   event.preventDefault();
   const point = localPoint(event);
   zoomAt(point.x, point.y, event.deltaY < 0 ? 1.12 : 1 / 1.12);

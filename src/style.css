@@ -38,15 +38,20 @@ h2 { margin: 0; font-size: 13px; color: var(--cyan); }
 }
 
 #app { position: relative; height: 100dvh; }
-#map { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; image-rendering: pixelated; }
+#map {
+  position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%;
+  touch-action: none; cursor: default; image-rendering: pixelated;
+}
+#map.over-entity { cursor: pointer; }
 #map.dragging { cursor: grabbing; }
 
 #hud {
-  position: absolute; z-index: 2; top: 0; left: 0; right: 0;
+  position: absolute; z-index: 3; top: 0; left: 0; right: 0;
   display: flex; gap: 10px; justify-content: space-between; align-items: flex-start;
   padding: 10px; pointer-events: none;
 }
-.brand, .hud-stats, .tools { pointer-events: auto; }
+.brand, .hud-stats, .tools, .panel, #ticker, button, a, input, select, label { pointer-events: auto; }
+.tools, .panel, #ticker, button, a, input, select { touch-action: manipulation; }
 .brand, .hud-stats {
   background: var(--panel);
   border: 3px solid var(--line);
@@ -58,14 +63,14 @@ h2 { margin: 0; font-size: 13px; color: var(--cyan); }
 .tools { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; max-width: 520px; }
 
 #hover {
-  position: absolute; z-index: 2; margin: 0;
+  position: absolute; z-index: 4; margin: 0;
   padding: 4px 6px; background: #07051a; color: var(--lime);
   border: 2px solid var(--lime); pointer-events: none;
   font-size: 14px;
 }
 
 .panel {
-  position: absolute; z-index: 4;
+  position: absolute; z-index: 5; touch-action: auto;
   background: var(--panel);
   border: 4px solid var(--line);
   box-shadow: 0 0 0 2px #07051a, 0 0 0 4px var(--lime);
@@ -82,7 +87,10 @@ h2 { margin: 0; font-size: 13px; color: var(--cyan); }
   flex: 1 1 140px;
 }
 .check { display: flex; align-items: center; gap: 6px; font-family: var(--pixel); font-size: 8px; }
-#bestiary-list { list-style: none; margin: 0; padding: 0; overflow: auto; flex: 1; }
+#bestiary-list {
+  list-style: none; margin: 0; padding: 0; overflow: auto; flex: 1;
+  overscroll-behavior: contain; touch-action: pan-y;
+}
 #bestiary-list li { display: flex; }
 #bestiary-list button.row {
   display: grid; grid-template-columns: 48px 1fr; gap: 8px; width: 100%;
@@ -106,7 +114,7 @@ h2 { margin: 0; font-size: 13px; color: var(--cyan); }
 .lore-actions { display: flex; }
 
 #ticker {
-  position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; height: 40px;
+  position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; height: 40px;
   overflow: hidden; background: rgba(7, 5, 26, 0.94);
   border-top: 3px solid var(--lime);
   display: flex; align-items: center;
