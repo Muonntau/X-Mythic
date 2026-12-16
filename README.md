@@ -66,7 +66,7 @@ Each folklore region has a pool of local creatures and real anchor coordinates. 
 
 Anything else uses a deterministic hash of the trend name inside that region's pool, so the same headline keeps summoning the same being.
 
-A spawn glitches in, idles near its anchor, and fades. The card names the creature, the culture, the myth, the Nanogramic reading, and the X search that called it.
+A spawn glitches in, idles near its anchor, and fades. The card names the creature, the culture, the myth, the Nanogramic reading, and the X search that called it. The quote on the card is that entity speaking about the real trend in its own voice. Click one and it answers. Neighbors trade a line. Names you meet are filed in a codex in the browser. Copy link writes `#lore/<id>`. `[` and `]` walk the entities on screen. Sound stays off until you ask.
 
 ## The bestiary
 

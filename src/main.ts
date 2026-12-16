@@ -2,6 +2,7 @@ import '@fontsource/press-start-2p/latin-400.css';
 import '@fontsource/silkscreen/latin-400.css';
 import './style.css';
 import { MythicAudio } from './audio';
+import { loadCodex, saveCodex } from './codex';
 import { CREATURE_BY_ID, CREATURES, REGION_BY_ID, REGIONS } from './data/atlas';
 import { SPRITES } from './data/sprites';
 import { EarthMap, MAP_H, MAP_W, project } from './earth';
@@ -10,10 +11,12 @@ import {
   ageLabel,
   freshness,
   formatCount,
+  hashString,
   planSpawns,
   type SpawnOrder,
   type TrendFile,
 } from './trends';
+import { missingVoiceIds, spokenLine, voiceFor } from './voices';
 
 declare global {
   interface Window {
@@ -25,6 +28,8 @@ for (const creature of CREATURES) {
   if (!SPRITES[creature.id]) throw new Error(`Missing sprite for ${creature.id}`);
   if (!REGION_BY_ID.has(creature.regionId)) throw new Error(`Missing region ${creature.regionId}`);
 }
+const voiceless = missingVoiceIds(CREATURES.map((creature) => creature.id));
+if (voiceless.length) throw new Error(`Missing voices: ${voiceless.join(', ')}`);
 
 interface Live {
   uid: number;
@@ -35,6 +40,9 @@ interface Live {
   sx: number;
   sy: number;
   size: number;
+  line: string;
+  lineUntil: number;
+  bounceUntil: number;
 }
 
 function must<T>(value: T | null | undefined, name: string): T {
@@ -45,18 +53,20 @@ function must<T>(value: T | null | undefined, name: string): T {
 const canvas = must(document.querySelector<HTMLCanvasElement>('#map'), 'map');
 const statusEl = must(document.querySelector<HTMLElement>('#status'), 'status');
 const statEntities = must(document.querySelector<HTMLElement>('#stat-entities'), 'entities');
-const statSeen = must(document.querySelector<HTMLElement>('#stat-seen'), 'seen');
+const statCodex = must(document.querySelector<HTMLElement>('#stat-codex'), 'codex');
 const hoverEl = must(document.querySelector<HTMLElement>('#hover'), 'hover');
+const bubbles = must(document.querySelector<HTMLElement>('#bubbles'), 'bubbles');
 const bestiary = must(document.querySelector<HTMLElement>('#bestiary'), 'bestiary');
 const bestiaryList = must(document.querySelector<HTMLElement>('#bestiary-list'), 'bestiary list');
 const bestiarySearch = must(document.querySelector<HTMLInputElement>('#bestiary-search'), 'search');
 const bestiaryRegion = must(document.querySelector<HTMLSelectElement>('#bestiary-region'), 'region filter');
-const bestiarySeen = must(document.querySelector<HTMLInputElement>('#bestiary-seen'), 'seen filter');
+const bestiaryState = must(document.querySelector<HTMLSelectElement>('#bestiary-state'), 'discovery filter');
 const lore = must(document.querySelector<HTMLElement>('#lore'), 'lore');
 const loreName = must(document.querySelector<HTMLElement>('#lore-name'), 'lore name');
 const loreCulture = must(document.querySelector<HTMLElement>('#lore-culture'), 'lore culture');
 const loreMyth = must(document.querySelector<HTMLElement>('#lore-myth'), 'lore myth');
 const loreNano = must(document.querySelector<HTMLElement>('#lore-nano'), 'lore nano');
+const loreQuip = must(document.querySelector<HTMLElement>('#lore-quip'), 'lore quip');
 const loreSummon = must(document.querySelector<HTMLElement>('#lore-summon'), 'lore summon');
 const loreSprite = must(document.querySelector<HTMLCanvasElement>('#lore-sprite'), 'lore sprite');
 const tickerTrack = must(document.querySelector<HTMLElement>('#ticker-track'), 'ticker');
@@ -78,7 +88,11 @@ let uid = 1;
 let replayUntil = 0;
 let trendFile: TrendFile | null = null;
 let loreOrder: SpawnOrder | null = null;
+let loreCreatureId = '';
+let nextBanter = 0;
+let selectedUid = 0;
 const seen = new Set<string>();
+const codex = loadCodex();
 const summonLog: string[] = [];
 interface PointerTrack {
   x: number;
@@ -143,17 +157,51 @@ function focusRegion(regionId: string): void {
   clampCamera();
 }
 
-function noteSummon(order: SpawnOrder): void {
-  const creature = CREATURE_BY_ID.get(order.creatureId);
-  if (!creature) return;
-  summonLog.unshift(`⟡ ${creature.name.toUpperCase()} manifested over ${order.anchorName} — summoned by ${order.trend.name}`);
-  if (summonLog.length > 16) summonLog.length = 16;
-  const line = summonLog.map((item) => `<span>${escapeHtml(item)}</span>`).join('');
-  tickerTrack.innerHTML = `${line}${line}`;
+function moodOf(count: number | null): number {
+  if (count == null) return 0.2;
+  return Math.min(1, Math.log10(count + 10) / 6);
 }
 
-function spawnOne(order: SpawnOrder, born = performance.now()): void {
-  entities.push({
+function quipFor(order: SpawnOrder, kind: 'pet' | 'say' | 'meet', salt: string, other = ''): string {
+  return spokenLine(order.creatureId, kind, salt, {
+    trend: order.trend.name,
+    place: order.anchorName,
+    other,
+  }, order.trend.name);
+}
+
+function refreshTicker(): void {
+  const line = summonLog.map((item) => `<span>${escapeHtml(item)}</span>`).join('');
+  tickerTrack.innerHTML = line ? `${line}${line}` : '';
+}
+
+function noteSummon(order: SpawnOrder, loud: boolean): void {
+  const creature = CREATURE_BY_ID.get(order.creatureId);
+  if (!creature) return;
+  const said = quipFor(order, 'say', `${order.trend.name}|${order.anchorName}|${summonLog.length}`);
+  const prefix = loud ? '⟡ LOUD' : '⟡';
+  summonLog.unshift(`${prefix} ${creature.name} over ${order.anchorName}: “${said}” — ${order.trend.name}`);
+  if (summonLog.length > 14) summonLog.length = 14;
+  refreshTicker();
+}
+
+function fileInCodex(id: string): boolean {
+  if (codex.has(id)) return false;
+  codex.add(id);
+  saveCodex(codex);
+  paintCodex();
+  return true;
+}
+
+function paintCodex(): void {
+  statCodex.textContent = `Codex ${codex.size}/${CREATURES.length}`;
+  document.body.dataset.seen = String(codex.size);
+}
+
+function spawnOne(order: SpawnOrder, born = performance.now()): Live {
+  const mood = moodOf(order.trend.tweet_count);
+  const loud = mood > 0.72;
+  const entity: Live = {
     uid: uid++,
     order,
     born,
@@ -162,17 +210,25 @@ function spawnOne(order: SpawnOrder, born = performance.now()): void {
     sx: 0,
     sy: 0,
     size: 32,
-  });
+    line: '',
+    lineUntil: 0,
+    bounceUntil: 0,
+  };
+  if (loud) {
+    entity.line = quipFor(order, 'say', `spawn|${entity.uid}`);
+    entity.lineUntil = born + 5200;
+  }
+  entities.push(entity);
+  const first = fileInCodex(order.creatureId);
   if (!seen.has(order.creatureId)) {
     seen.add(order.creatureId);
     if (!bestiary.hidden) renderBestiary();
   }
-  noteSummon(order);
-  audio.blip(360 + (entities.length % 6) * 48);
-  statEntities.textContent = `${entities.length} entities`;
-  statSeen.textContent = `${seen.size}/${CREATURES.length} seen`;
+  noteSummon(order, loud || first);
+  audio.blip(loud ? 640 : 360 + (entities.length % 6) * 48);
+  statEntities.textContent = `${entities.length} on the map`;
   document.body.dataset.entities = String(entities.length);
-  document.body.dataset.seen = String(seen.size);
+  return entity;
 }
 
 function maintain(now: number): void {
@@ -203,18 +259,23 @@ function replay(): void {
 function renderBestiary(): void {
   const query = bestiarySearch.value.trim().toLowerCase();
   const regionFilter = bestiaryRegion.value;
-  const onlySeen = bestiarySeen.checked;
+  const state = bestiaryState.value;
+  const liveIds = new Set(entities.map((entity) => entity.order.creatureId));
   bestiaryList.replaceChildren();
   for (const creature of CREATURES) {
     const region = REGION_BY_ID.get(creature.regionId);
-    const hay = `${creature.name} ${creature.culture} ${region?.name ?? ''}`.toLowerCase();
+    const hay = `${creature.name} ${creature.culture} ${region?.name ?? ''} ${voiceFor(creature.id)?.myth ?? ''}`.toLowerCase();
     if (query && !hay.includes(query)) continue;
     if (regionFilter && creature.regionId !== regionFilter) continue;
-    if (onlySeen && !seen.has(creature.id)) continue;
+    const filed = codex.has(creature.id);
+    const live = liveIds.has(creature.id);
+    if (state === 'codex' && !filed) continue;
+    if (state === 'missing' && filed) continue;
+    if (state === 'live' && !live) continue;
     const item = document.createElement('li');
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = seen.has(creature.id) ? 'row seen' : 'row unseen';
+    button.className = filed ? 'row seen' : 'row unseen';
     const thumb = document.createElement('canvas');
     thumb.width = 32;
     thumb.height = 32;
@@ -226,9 +287,10 @@ function renderBestiary(): void {
     }
     const text = document.createElement('div');
     const title = document.createElement('b');
-    title.textContent = seen.has(creature.id) ? `✦ ${creature.name}` : creature.name;
+    title.textContent = filed ? `✦ ${creature.name}` : creature.name;
     const meta = document.createElement('span');
-    meta.textContent = `${creature.culture} · ${region?.name ?? ''}`;
+    const quiet = live ? 'on the map' : filed ? 'filed in the codex' : 'quiet in this feed';
+    meta.textContent = `${creature.culture} · ${region?.name ?? ''} · ${quiet}`;
     text.append(title, meta);
     button.append(thumb, text);
     button.addEventListener('click', () => openLore(creature.id));
@@ -248,15 +310,41 @@ function closeBestiary(): void {
   document.querySelector('#btn-bestiary')?.setAttribute('aria-pressed', 'false');
 }
 
-function openLore(creatureId: string, order?: SpawnOrder | null): void {
+function liveFor(creatureId: string): Live | undefined {
+  return entities.find((entity) => entity.order.creatureId === creatureId);
+}
+
+function utter(entity: Live, text: string, ms = 4600): void {
+  entity.line = text;
+  entity.lineUntil = performance.now() + ms;
+  entity.bounceUntil = performance.now() + 700;
+}
+
+function openLore(creatureId: string, order?: SpawnOrder | null, speak: 'pet' | 'say' | 'none' = 'pet'): void {
   const creature = CREATURE_BY_ID.get(creatureId);
-  if (!creature) return;
+  const voice = voiceFor(creatureId);
+  if (!creature || !voice) return;
   const region = REGION_BY_ID.get(creature.regionId);
-  loreOrder = order ?? entities.find((entity) => entity.order.creatureId === creatureId)?.order ?? null;
+  loreCreatureId = creatureId;
+  loreOrder = order ?? liveFor(creatureId)?.order ?? null;
+  fileInCodex(creatureId);
   loreName.textContent = creature.name;
   loreCulture.textContent = `${creature.culture} · ${region?.name ?? ''}`;
-  loreMyth.textContent = creature.myth;
-  loreNano.textContent = creature.nano;
+  loreMyth.textContent = voice.myth;
+  loreNano.textContent = voice.nano;
+  const salt = `${creatureId}|${loreOrder?.trend.name ?? 'quiet'}|${Math.floor(performance.now() / 700)}`;
+  const quip = loreOrder
+    ? spokenLine(creatureId, 'say', salt, {
+      trend: loreOrder.trend.name,
+      place: loreOrder.anchorName,
+      other: '',
+    }, loreOrder.trend.name)
+    : voice.pet[hashString(salt) % voice.pet.length];
+  loreQuip.textContent = quip;
+  const speaker = liveFor(creatureId);
+  if (speaker && speak === 'pet') {
+    utter(speaker, voice.pet[hashString(`${salt}|pet`) % voice.pet.length]);
+  } else if (speaker && speak === 'say') utter(speaker, quip);
   loreSummon.replaceChildren();
   if (loreOrder) {
     const prefix = document.createTextNode('Summoned by ');
@@ -268,9 +356,9 @@ function openLore(creatureId: string, order?: SpawnOrder | null): void {
     const suffix = document.createTextNode(` · ${formatCount(loreOrder.trend.tweet_count)} posts · ${loreOrder.anchorName}`);
     loreSummon.append(prefix, link, suffix);
   } else {
-    loreSummon.textContent = seen.has(creatureId)
-      ? 'Seen this session. The summoning has already faded.'
-      : 'Not yet summoned this session.';
+    loreSummon.textContent = codex.has(creatureId)
+      ? 'Filed in your codex. This feed has not called them back yet.'
+      : 'The region is quiet. They are still in the atlas.';
   }
   const frame = sprites[creatureId]?.[0];
   const loreCtx = loreSprite.getContext('2d');
@@ -345,8 +433,9 @@ function drawEntities(now: number): void {
     if (!frames) continue;
     const frame = frames[Math.abs(Math.floor(now / 180 + entity.seed)) % frames.length];
     const size = Math.round(Math.min(88, Math.max(32, 18 * camera.s)));
+    const bounce = now < entity.bounceUntil ? Math.sin(((entity.bounceUntil - now) / 700) * Math.PI) * 6 : 0;
     entity.sx = sx;
-    entity.sy = sy;
+    entity.sy = sy - bounce;
     entity.size = size;
     if (sx < -90 || sy < -90 || sx > viewW + 90 || sy > viewH + 90) continue;
     ctx.save();
@@ -358,15 +447,68 @@ function drawEntities(now: number): void {
       ctx.drawImage(frame, sx - size / 2 - 4, sy - size / 2, size, size);
       ctx.globalCompositeOperation = 'source-over';
     }
-    ctx.drawImage(frame, sx - size / 2, sy - size / 2, size, size);
+    ctx.drawImage(frame, entity.sx - size / 2, entity.sy - size / 2, size, size);
     ctx.restore();
-    if (entity.order.ascended) strokeRing(sx, sy, size * 0.55, '#d6ff3f');
-    if (age < 1100) strokeRing(sx, sy, (age / 1100) * size * 0.7, '#3dfff2');
+    const mood = moodOf(entity.order.trend.tweet_count);
+    if (entity.order.ascended || mood > 0.72) strokeRing(sx, entity.sy, size * (0.5 + mood * 0.15), '#d6ff3f');
+    if (age < 1100) strokeRing(sx, entity.sy, (age / 1100) * size * (mood > 0.72 ? 1 : 0.7), '#3dfff2');
+    if (entity.uid === selectedUid) strokeRing(sx, entity.sy, size * 0.72, '#ff2bd6');
+  }
+}
+
+function maybeBanter(now: number): void {
+  if (now < nextBanter || entities.length < 2) return;
+  nextBanter = now + 8000;
+  const quiet = entities.filter((entity) => entity.lineUntil < now && entity.sx > 0 && entity.sx < viewW);
+  if (quiet.length < 2) return;
+  let bestA = quiet[0];
+  let bestB = quiet[1];
+  let best = Infinity;
+  for (let i = 0; i < quiet.length; i++) {
+    for (let j = i + 1; j < quiet.length; j++) {
+      const dist = Math.hypot(quiet[i].sx - quiet[j].sx, quiet[i].sy - quiet[j].sy);
+      if (dist < best && dist < 220 && quiet[i].order.creatureId !== quiet[j].order.creatureId) {
+        best = dist;
+        bestA = quiet[i];
+        bestB = quiet[j];
+      }
+    }
+  }
+  if (best === Infinity) return;
+  const otherName = CREATURE_BY_ID.get(bestB.order.creatureId)?.name ?? 'someone';
+  const nameA = CREATURE_BY_ID.get(bestA.order.creatureId)?.name ?? 'someone';
+  utter(bestA, quipFor(bestA.order, 'meet', `meet|${now}|a`, otherName), 5200);
+  utter(bestB, quipFor(bestB.order, 'meet', `meet|${now}|b`, nameA), 5200);
+  summonLog.unshift(`⟡ ${nameA} to ${otherName}, about ${bestA.order.trend.name}`);
+  if (summonLog.length > 14) summonLog.length = 14;
+  refreshTicker();
+}
+
+function syncBubbles(now: number): void {
+  const speaking = entities.filter((entity) => entity.line && entity.lineUntil > now && entity.sx > -20 && entity.sx < viewW + 20);
+  const keep = new Set(speaking.map((entity) => entity.uid));
+  for (const child of [...bubbles.children]) {
+    const id = Number((child as HTMLElement).dataset.uid);
+    if (!keep.has(id)) child.remove();
+  }
+  for (const entity of speaking.slice(0, 4)) {
+    let node = bubbles.querySelector<HTMLElement>(`[data-uid="${entity.uid}"]`);
+    if (!node) {
+      node = document.createElement('p');
+      node.className = 'bubble';
+      node.dataset.uid = String(entity.uid);
+      bubbles.append(node);
+    }
+    node.textContent = entity.line;
+    const top = Math.min(viewH - 72, Math.max(128, entity.sy - entity.size * 0.72));
+    node.style.left = `${Math.min(viewW - 24, Math.max(24, entity.sx))}px`;
+    node.style.top = `${top}px`;
   }
 }
 
 function frame(now: number): void {
   maintain(now);
+  maybeBanter(now);
   earth.render(now, new Date());
   ctx.imageSmoothingEnabled = false;
   const destW = Math.max(1, Math.round(MAP_W * camera.s));
@@ -378,7 +520,8 @@ function frame(now: number): void {
   ctx.fillRect(0, 0, viewW, viewH);
   ctx.drawImage(earth.canvas, dx, dy, destW, destH);
   drawEntities(now);
-  statEntities.textContent = `${entities.length} entities`;
+  syncBubbles(now);
+  statEntities.textContent = `${entities.length} on the map`;
   canvas.dataset.cx = camera.cx.toFixed(2);
   canvas.dataset.cy = camera.cy.toFixed(2);
   canvas.dataset.cs = camera.s.toFixed(4);
@@ -549,7 +692,26 @@ document.querySelector('#btn-crt')?.addEventListener('click', (event) => {
 });
 bestiarySearch.addEventListener('input', renderBestiary);
 bestiaryRegion.addEventListener('change', renderBestiary);
-bestiarySeen.addEventListener('change', renderBestiary);
+bestiaryState.addEventListener('change', renderBestiary);
+document.querySelector('#lore-again')?.addEventListener('click', () => {
+  if (loreCreatureId) openLore(loreCreatureId, loreOrder, 'say');
+});
+document.querySelector('#lore-share')?.addEventListener('click', async (event) => {
+  if (!loreCreatureId) return;
+  const url = new URL(location.href);
+  url.hash = `lore/${loreCreatureId}`;
+  history.replaceState(null, '', url);
+  const button = event.currentTarget as HTMLButtonElement;
+  try {
+    await navigator.clipboard.writeText(url.toString());
+    button.textContent = 'Copied';
+  } catch {
+    button.textContent = 'Link set';
+  }
+  window.setTimeout(() => {
+    button.textContent = 'Copy link';
+  }, 1600);
+});
 
 window.addEventListener('keydown', (event) => {
   if (event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement) return;
@@ -568,7 +730,27 @@ window.addEventListener('keydown', (event) => {
   else if (event.key === '+' || event.key === '=') zoomAt(viewW / 2, viewH / 2, 1.2);
   else if (event.key === '-' || event.key === '_') zoomAt(viewW / 2, viewH / 2, 1 / 1.2);
   else if (event.key === '0') fit();
+  else if (event.key === '[' || event.key === 'ArrowLeft') cycleEntity(-1);
+  else if (event.key === ']' || event.key === 'ArrowRight') cycleEntity(1);
+  else if (event.key === 'Enter') {
+    const current = entities.find((entity) => entity.uid === selectedUid);
+    if (current) openLore(current.order.creatureId, current.order, 'pet');
+  }
 });
+
+function visibleEntities(): Live[] {
+  return entities.filter((entity) => entity.sx > 24 && entity.sx < viewW - 24 && entity.sy > 80 && entity.sy < viewH - 48);
+}
+
+function cycleEntity(direction: number): void {
+  const list = visibleEntities();
+  if (!list.length) return;
+  const found = list.findIndex((entity) => entity.uid === selectedUid);
+  const index = found < 0 ? 0 : found;
+  const next = list[(index + direction + list.length) % list.length];
+  selectedUid = next.uid;
+  openLore(next.order.creatureId, next.order, 'none');
+}
 
 function escapeHtml(value: string): string {
   return value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char] ?? char);
@@ -603,6 +785,7 @@ function applyHash(): void {
   else if (hash.startsWith('place/')) focusRegion(decodeURIComponent(hash.slice(6)));
 }
 
+paintCodex();
 resize();
 window.addEventListener('hashchange', applyHash);
 void refreshTrends().then(() => {

@@ -148,6 +148,9 @@ const reopened = await page.$eval('#lore', (el) => ({
 }));
 assert(!reopened.hidden && reopened.name === again.name, `reopen failed: ${JSON.stringify(reopened)}`);
 await page.screenshot({ path: '/opt/cursor/artifacts/lore-after-click.png' });
+await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2 });
+await new Promise((resolve) => setTimeout(resolve, 400));
+await page.screenshot({ path: '/opt/cursor/artifacts/lore-mobile.png' });
 
 if (errors.length) throw new Error(errors.join('\n'));
 console.log(`test-input: ok (clicked ${again.name})`);

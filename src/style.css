@@ -108,10 +108,29 @@ h2 { margin: 0; font-size: 13px; color: var(--cyan); }
   padding: 12px; max-height: min(78dvh, 640px); overflow: auto;
 }
 #lore-sprite { width: 96px; height: 96px; image-rendering: pixelated; background: #07051a; border: 3px solid var(--line); }
-#lore-myth, #lore-nano, #lore-summon { font-size: 15px; line-height: 1.45; }
+#lore-myth, #lore-nano, #lore-summon, .quip { font-size: 15px; line-height: 1.45; }
+.quip {
+  margin: 10px 0;
+  padding: 8px 10px;
+  border-left: 4px solid var(--magenta);
+  color: var(--lime);
+}
+.lore-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+#bubbles { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; }
+.bubble {
+  position: absolute;
+  max-width: min(240px, 70vw);
+  margin: 0;
+  transform: translate(-50%, -100%);
+  padding: 6px 8px;
+  background: rgba(7, 5, 26, 0.94);
+  color: var(--lime);
+  border: 2px solid var(--cyan);
+  font-size: 13px;
+  line-height: 1.35;
+}
 #lore-nano { color: var(--cyan); }
 #lore-summon a { color: var(--lime); }
-.lore-actions { display: flex; }
 
 #ticker {
   position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; height: 40px;

@@ -22,7 +22,7 @@
         </div>
         <div class="hud-stats" aria-live="polite">
           <span id="stat-entities">0 entities</span>
-          <span id="stat-seen">0 seen</span>
+          <span id="stat-codex">Codex 0</span>
         </div>
         <nav class="tools" aria-label="Map tools">
           <button type="button" id="btn-bestiary" aria-pressed="false">Bestiary</button>
@@ -35,6 +35,7 @@
         </nav>
       </header>
       <p id="hover" hidden></p>
+      <div id="bubbles" aria-live="polite"></div>
       <aside id="bestiary" class="panel" hidden>
         <div class="panel-head">
           <h2>Bestiary</h2>
@@ -43,7 +44,12 @@
         <div class="filters">
           <input id="bestiary-search" type="search" placeholder="Search creatures" aria-label="Search creatures" />
           <select id="bestiary-region" aria-label="Filter by region"></select>
-          <label class="check"><input id="bestiary-seen" type="checkbox" /> Seen</label>
+          <select id="bestiary-state" aria-label="Filter by discovery">
+            <option value="">Every entity</option>
+            <option value="codex">In your codex</option>
+            <option value="missing">Not yet filed</option>
+            <option value="live">On the map now</option>
+          </select>
         </div>
         <ul id="bestiary-list"></ul>
       </aside>
@@ -56,11 +62,14 @@
           <button type="button" id="lore-close" aria-label="Close lore">×</button>
         </div>
         <canvas id="lore-sprite" width="32" height="32"></canvas>
+        <blockquote id="lore-quip" class="quip"></blockquote>
         <p id="lore-myth"></p>
         <p id="lore-nano"></p>
         <p id="lore-summon" class="multi"></p>
         <p class="lore-actions">
           <button type="button" id="lore-focus">Show on map</button>
+          <button type="button" id="lore-again">Another line</button>
+          <button type="button" id="lore-share">Copy link</button>
         </p>
       </article>
       <footer id="ticker" aria-live="polite">
