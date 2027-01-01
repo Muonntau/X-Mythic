@@ -40,8 +40,8 @@ Deep links: `#bestiary`, `#lore/kitsune`, `#place/japan`.
 The token stays on the server.
 
 1. `scripts/fetch-trends.mjs` reads `X_BEARER_TOKEN` and calls `GET https://api.x.com/2/trends/by/woeid/{woeid}` with `max_trends=20` and `trend.fields=trend_name,tweet_count`. Regions are fetched one at a time, with a short delay. A failure on one WOEID is recorded and the rest continue. If the token is missing, the script prints a skip line and exits 0.
-2. `.github/workflows/trends.yml` runs every 15 minutes and on `workflow_dispatch`. It commits `public/data/trends.json` only when the file changed. That push runs the Pages workflow.
-3. The page loads `./data/trends.json` and polls it every three minutes. **LIVE** means a fresh pull from the Action (`source` is `x-api-v2` and `generated_at` is under 30 minutes old). **SNAPSHOT** means the shipped seed, or data older than that window.
+2. `.github/workflows/trends.yml` runs daily at 12:03 pm US Central and on `workflow_dispatch`. It commits `public/data/trends.json` only when the file changed. The job then calls the Pages workflow on the updated branch. Configure X_BEARER_TOKEN in Actions secrets before scheduling.
+3. The page loads `./data/trends.json` and polls it every three minutes. **LIVE** means a fresh pull from the Action (`source` is `x-api-v2` and `generated_at` is under 24 hours old). **SNAPSHOT** means the shipped seed, or data older than that window.
 
 `tweet_count` is `null` when X omits it. The API only returns a count at or above about 1,000 posts in 24 hours. The card shows an em dash for those trends, and they do not add to a region's volume.
 

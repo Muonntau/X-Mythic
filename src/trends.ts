@@ -64,7 +64,7 @@ export function freshness(data: TrendFile, now = Date.now()): { mode: 'LIVE' | '
   const ageMs = now - Date.parse(data.generated_at);
   const source = (data.source ?? '').toLowerCase();
   const marked = source.includes('snapshot') || source.includes('sample') || source.includes('seed');
-  const stale = !Number.isFinite(ageMs) || ageMs > 30 * 60 * 1000 || ageMs < 0;
+  const stale = !Number.isFinite(ageMs) || ageMs >= 24 * 60 * 60 * 1000 || ageMs < 0;
   return { mode: marked || stale ? 'SNAPSHOT' : 'LIVE', ageMs: Number.isFinite(ageMs) ? Math.max(0, ageMs) : 0 };
 }
 

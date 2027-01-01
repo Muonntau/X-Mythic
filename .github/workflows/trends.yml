@@ -2,7 +2,8 @@ name: Fetch X trends
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '3 12 * * *'
+      timezone: 'America/Chicago'
   workflow_dispatch:
 
 permissions:
@@ -14,6 +15,9 @@ concurrency:
 
 jobs:
   fetch:
+    if: github.ref == 'refs/heads/main'
+    outputs:
+      snapshot: ${{ steps.commit.outputs.snapshot }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -21,17 +25,19 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - name: Fetch trends
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
-        run: node scripts/fetch-trends.mjs
-      - name: Commit snapshot
         run: |
-          if [ -z "${X_BEARER_TOKEN}" ]; then
-            echo "X_BEARER_TOKEN not set; nothing to commit."
-            exit 0
+          if [ -z "${X_BEARER_TOKEN//[[:space:]]/}" ]; then
+            echo "::error::Add X_BEARER_TOKEN to repository Actions secrets."
+            exit 1
           fi
+          node scripts/fetch-trends.mjs
+      - name: Commit snapshot
+        id: commit
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data/trends.json
@@ -41,5 +47,13 @@ jobs:
           fi
           git commit -m "chore: update X trends snapshot"
           git push
-        env:
-          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          echo "snapshot=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: fetch
+    if: needs.fetch.outputs.snapshot != ''
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
