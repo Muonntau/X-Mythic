@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T02:14:30Z",
-  "source": "x-api-v2 trends/by/woeid snapshot",
+  "generated_at": "2027-01-01T10:33:08Z",
+  "source": "x-api-v2",
   "regions": {
     "worldwide": {
       "woeid": 1,
@@ -8,104 +8,104 @@
       "country_code": "",
       "trends": [
         {
-          "name": "#GranHermanoCHV",
-          "tweet_count": 5572,
-          "url": "https://x.com/search?q=%23GranHermanoCHV"
+          "name": "#格付けチェック",
+          "tweet_count": 33940,
+          "url": "https://x.com/search?q=%23%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF"
         },
         {
-          "name": "#CorridaDasBlogueiras8",
-          "tweet_count": 27400,
-          "url": "https://x.com/search?q=%23CorridaDasBlogueiras8"
+          "name": "#星野リゾート旅みくじ",
+          "tweet_count": 15673,
+          "url": "https://x.com/search?q=%23%E6%98%9F%E9%87%8E%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E6%97%85%E3%81%BF%E3%81%8F%E3%81%98"
         },
         {
-          "name": "#ShopeeInstantMart50Persen",
+          "name": "開運のカギ",
+          "tweet_count": 15118,
+          "url": "https://x.com/search?q=%E9%96%8B%E9%81%8B%E3%81%AE%E3%82%AB%E3%82%AE"
+        },
+        {
+          "name": "新年の運だめし",
+          "tweet_count": 22557,
+          "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E3%81%A0%E3%82%81%E3%81%97"
+        },
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "#アメリカ横断ウルトラクイズ",
+          "tweet_count": 33928,
+          "url": "https://x.com/search?q=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA"
+        },
+        {
+          "name": "DAIGO",
+          "tweet_count": 11944,
+          "url": "https://x.com/search?q=DAIGO"
+        },
+        {
+          "name": "#バナナサンド",
+          "tweet_count": 12009,
+          "url": "https://x.com/search?q=%23%E3%83%90%E3%83%8A%E3%83%8A%E3%82%B5%E3%83%B3%E3%83%89"
+        },
+        {
+          "name": "新年早々",
+          "tweet_count": 358072,
+          "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E6%97%A9%E3%80%85"
+        },
+        {
+          "name": "#スマ格",
+          "tweet_count": 2785,
+          "url": "https://x.com/search?q=%23%E3%82%B9%E3%83%9E%E6%A0%BC"
+        },
+        {
+          "name": "GACKT様",
+          "tweet_count": 7210,
+          "url": "https://x.com/search?q=GACKT%E6%A7%98"
+        },
+        {
+          "name": "新年の運試し",
+          "tweet_count": 193798,
+          "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E8%A9%A6%E3%81%97"
+        },
+        {
+          "name": "JEOLEE PICTURE PERFECT",
+          "tweet_count": 2721,
+          "url": "https://x.com/search?q=JEOLEE%20PICTURE%20PERFECT"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "弦楽オーケストラ",
+          "tweet_count": 1738,
+          "url": "https://x.com/search?q=%E5%BC%A6%E6%A5%BD%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9"
+        },
+        {
+          "name": "ダメンジャーズ",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23ShopeeInstantMart50Persen"
+          "url": "https://x.com/search?q=%E3%83%80%E3%83%A1%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA"
         },
         {
-          "name": "#ウエルシアからのクリスマス",
-          "tweet_count": 5122,
-          "url": "https://x.com/search?q=%23%E3%82%A6%E3%82%A8%E3%83%AB%E3%82%B7%E3%82%A2%E3%81%8B%E3%82%89%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9"
+          "name": "joonie",
+          "tweet_count": 4023,
+          "url": "https://x.com/search?q=joonie"
         },
         {
-          "name": "#サンタさんに一言",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93%E3%81%AB%E4%B8%80%E8%A8%80"
+          "name": "ハモリ我慢",
+          "tweet_count": 8682,
+          "url": "https://x.com/search?q=%E3%83%8F%E3%83%A2%E3%83%AA%E6%88%91%E6%85%A2"
         },
         {
-          "name": "Alex Pretti",
-          "tweet_count": 74600,
-          "url": "https://x.com/search?q=Alex%20Pretti"
+          "name": "FORCEBOOK LAG EP10",
+          "tweet_count": 2154,
+          "url": "https://x.com/search?q=FORCEBOOK%20LAG%20EP10"
         },
         {
-          "name": "Rotten Tomatoes",
-          "tweet_count": 28500,
-          "url": "https://x.com/search?q=Rotten%20Tomatoes"
-        },
-        {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
-        },
-        {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
-        },
-        {
-          "name": "りくりゅう",
-          "tweet_count": 13359,
-          "url": "https://x.com/search?q=%E3%82%8A%E3%81%8F%E3%82%8A%E3%82%85%E3%81%86"
-        },
-        {
-          "name": "1 Jam Tiba",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=1%20Jam%20Tiba"
-        },
-        {
-          "name": "Budiman Sudjatmiko",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Budiman%20Sudjatmiko"
-        },
-        {
-          "name": "Diskon 50%",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Diskon%2050%25"
-        },
-        {
-          "name": "Minnesota",
-          "tweet_count": 76236,
-          "url": "https://x.com/search?q=Minnesota"
-        },
-        {
-          "name": "Marvel",
-          "tweet_count": 212095,
-          "url": "https://x.com/search?q=Marvel"
-        },
-        {
-          "name": "NCAA",
-          "tweet_count": 26197,
-          "url": "https://x.com/search?q=NCAA"
-        },
-        {
-          "name": "Gratis Voucher Kalau Telat",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Gratis%20Voucher%20Kalau%20Telat"
-        },
-        {
-          "name": "RASHEA UNANG pHIRITo",
-          "tweet_count": 21637,
-          "url": "https://x.com/search?q=RASHEA%20UNANG%20pHIRITo"
-        },
-        {
-          "name": "vingadores",
-          "tweet_count": 27546,
-          "url": "https://x.com/search?q=vingadores"
-        },
-        {
-          "name": "Bastian",
-          "tweet_count": 5671,
-          "url": "https://x.com/search?q=Bastian"
+          "name": "Welcome to 2027",
+          "tweet_count": 50281,
+          "url": "https://x.com/search?q=Welcome%20to%202027"
         }
       ]
     },
@@ -115,104 +115,104 @@
       "country_code": "US",
       "trends": [
         {
-          "name": "Alex Pretti",
-          "tweet_count": 74600,
-          "url": "https://x.com/search?q=Alex%20Pretti"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "NCAA",
-          "tweet_count": 26425,
-          "url": "https://x.com/search?q=NCAA"
+          "name": "#PValley",
+          "tweet_count": 17160,
+          "url": "https://x.com/search?q=%23PValley"
         },
         {
-          "name": "Rotten Tomatoes",
-          "tweet_count": 28500,
-          "url": "https://x.com/search?q=Rotten%20Tomatoes"
+          "name": "Ravens",
+          "tweet_count": 53622,
+          "url": "https://x.com/search?q=Ravens"
         },
         {
-          "name": "Minnesota",
-          "tweet_count": 76236,
-          "url": "https://x.com/search?q=Minnesota"
+          "name": "Bengals",
+          "tweet_count": 77571,
+          "url": "https://x.com/search?q=Bengals"
         },
         {
-          "name": "Tulsa",
-          "tweet_count": 5843,
-          "url": "https://x.com/search?q=Tulsa"
+          "name": "Feliz Año Nuevo",
+          "tweet_count": 501116,
+          "url": "https://x.com/search?q=Feliz%20A%C3%B1o%20Nuevo"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "Baylor",
+          "tweet_count": 14964,
+          "url": "https://x.com/search?q=Baylor"
         },
         {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
+          "name": "#californiatwt",
+          "tweet_count": 1208,
+          "url": "https://x.com/search?q=%23californiatwt"
         },
         {
-          "name": "Jesus Ochoa",
-          "tweet_count": 27447,
-          "url": "https://x.com/search?q=Jesus%20Ochoa"
+          "name": "joon",
+          "tweet_count": 10754,
+          "url": "https://x.com/search?q=joon"
         },
         {
-          "name": "Terrence Brown",
+          "name": "Burrow",
+          "tweet_count": 32425,
+          "url": "https://x.com/search?q=Burrow"
+        },
+        {
+          "name": "Chase",
+          "tweet_count": 92827,
+          "url": "https://x.com/search?q=Chase"
+        },
+        {
+          "name": "Pynk",
+          "tweet_count": 1706,
+          "url": "https://x.com/search?q=Pynk"
+        },
+        {
+          "name": "Terricka",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Terrence%20Brown"
+          "url": "https://x.com/search?q=Terricka"
         },
         {
-          "name": "Infinity Vision",
-          "tweet_count": 5683,
-          "url": "https://x.com/search?q=Infinity%20Vision"
+          "name": "West Coast",
+          "tweet_count": 7558,
+          "url": "https://x.com/search?q=West%20Coast"
         },
         {
-          "name": "Kennesaw State",
-          "tweet_count": 2144,
-          "url": "https://x.com/search?q=Kennesaw%20State"
+          "name": "#WhoDey",
+          "tweet_count": 5931,
+          "url": "https://x.com/search?q=%23WhoDey"
         },
         {
-          "name": "#WWENXT",
-          "tweet_count": 3165,
-          "url": "https://x.com/search?q=%23WWENXT"
+          "name": "Goodbye 2026",
+          "tweet_count": 89789,
+          "url": "https://x.com/search?q=Goodbye%202026"
         },
         {
-          "name": "Kaitlan",
-          "tweet_count": 10828,
-          "url": "https://x.com/search?q=Kaitlan"
+          "name": "Brissett",
+          "tweet_count": 7411,
+          "url": "https://x.com/search?q=Brissett"
         },
         {
-          "name": "Paul McNeil",
+          "name": "#RockinEve",
+          "tweet_count": 6913,
+          "url": "https://x.com/search?q=%23RockinEve"
+        },
+        {
+          "name": "Cedes",
+          "tweet_count": 1144,
+          "url": "https://x.com/search?q=Cedes"
+        },
+        {
+          "name": "Woddy",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Paul%20McNeil"
+          "url": "https://x.com/search?q=Woddy"
         },
         {
-          "name": "Skenes",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Skenes"
-        },
-        {
-          "name": "Castellanos",
-          "tweet_count": 13909,
-          "url": "https://x.com/search?q=Castellanos"
-        },
-        {
-          "name": "Narnia",
-          "tweet_count": 45796,
-          "url": "https://x.com/search?q=Narnia"
-        },
-        {
-          "name": "Matt Able",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Matt%20Able"
-        },
-        {
-          "name": "Shatner",
-          "tweet_count": 6758,
-          "url": "https://x.com/search?q=Shatner"
-        },
-        {
-          "name": "Marvel",
-          "tweet_count": 212691,
-          "url": "https://x.com/search?q=Marvel"
+          "name": "#SuperHistoricStorm",
+          "tweet_count": 15736,
+          "url": "https://x.com/search?q=%23SuperHistoricStorm"
         }
       ]
     },
@@ -222,99 +222,54 @@
       "country_code": "CA",
       "trends": [
         {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "Alex Pretti",
-          "tweet_count": 74600,
-          "url": "https://x.com/search?q=Alex%20Pretti"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "Greenland",
-          "tweet_count": 4432,
-          "url": "https://x.com/search?q=Greenland"
+          "name": "Welcome to 2027",
+          "tweet_count": 50281,
+          "url": "https://x.com/search?q=Welcome%20to%202027"
         },
         {
-          "name": "Dune",
-          "tweet_count": 119428,
-          "url": "https://x.com/search?q=Dune"
+          "name": "Bengals",
+          "tweet_count": 77571,
+          "url": "https://x.com/search?q=Bengals"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "Here's to 2027",
+          "tweet_count": 25673,
+          "url": "https://x.com/search?q=Here's%20to%202027"
         },
         {
-          "name": "Bill C-22",
-          "tweet_count": 5033,
-          "url": "https://x.com/search?q=Bill%20C-22"
+          "name": "Ravens",
+          "tweet_count": 53622,
+          "url": "https://x.com/search?q=Ravens"
         },
         {
-          "name": "Secret Wars",
-          "tweet_count": 22544,
-          "url": "https://x.com/search?q=Secret%20Wars"
+          "name": "Bonne Année",
+          "tweet_count": 144525,
+          "url": "https://x.com/search?q=Bonne%20Ann%C3%A9e"
         },
         {
-          "name": "Marvel",
-          "tweet_count": 212691,
-          "url": "https://x.com/search?q=Marvel"
+          "name": "Hope 2027",
+          "tweet_count": 89968,
+          "url": "https://x.com/search?q=Hope%202027"
         },
         {
-          "name": "Endgame",
-          "tweet_count": 31863,
-          "url": "https://x.com/search?q=Endgame"
+          "name": "Cheers",
+          "tweet_count": 136149,
+          "url": "https://x.com/search?q=Cheers"
         },
         {
-          "name": "Jamal Murray",
-          "tweet_count": 1773,
-          "url": "https://x.com/search?q=Jamal%20Murray"
-        },
-        {
-          "name": "Noël",
-          "tweet_count": 90560,
-          "url": "https://x.com/search?q=No%C3%ABl"
-        },
-        {
-          "name": "Karlsson",
-          "tweet_count": 2947,
-          "url": "https://x.com/search?q=Karlsson"
-        },
-        {
-          "name": "Narnia",
-          "tweet_count": 45796,
-          "url": "https://x.com/search?q=Narnia"
-        },
-        {
-          "name": "Brazil",
-          "tweet_count": 63271,
-          "url": "https://x.com/search?q=Brazil"
-        },
-        {
-          "name": "Meloni",
-          "tweet_count": 79110,
-          "url": "https://x.com/search?q=Meloni"
-        },
-        {
-          "name": "Scott Reid",
-          "tweet_count": 4311,
-          "url": "https://x.com/search?q=Scott%20Reid"
-        },
-        {
-          "name": "Lula",
-          "tweet_count": 380696,
-          "url": "https://x.com/search?q=Lula"
-        },
-        {
-          "name": "Kory",
-          "tweet_count": 8246,
-          "url": "https://x.com/search?q=Kory"
-        },
-        {
-          "name": "SAAQ",
+          "name": "CUSMA",
           "tweet_count": null,
-          "url": "https://x.com/search?q=SAAQ"
+          "url": "https://x.com/search?q=CUSMA"
         }
       ]
     },
@@ -324,104 +279,99 @@
       "country_code": "MX",
       "trends": [
         {
-          "name": "Brian",
-          "tweet_count": 153647,
-          "url": "https://x.com/search?q=Brian"
+          "name": "Feliz Año Nuevo",
+          "tweet_count": 501116,
+          "url": "https://x.com/search?q=Feliz%20A%C3%B1o%20Nuevo"
         },
         {
-          "name": "ALDO CON PERSIL",
-          "tweet_count": 4217,
-          "url": "https://x.com/search?q=ALDO%20CON%20PERSIL"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "ODETTE X SOCIALITEEN AWARDS",
-          "tweet_count": 1457,
-          "url": "https://x.com/search?q=ODETTE%20X%20SOCIALITEEN%20AWARDS"
+          "name": "Bienvenido 2027",
+          "tweet_count": 7483,
+          "url": "https://x.com/search?q=Bienvenido%202027"
         },
         {
-          "name": "Declaración de Doral",
+          "name": "Hola 2027",
+          "tweet_count": 7204,
+          "url": "https://x.com/search?q=Hola%202027"
+        },
+        {
+          "name": "Jugador 2026",
+          "tweet_count": 4505,
+          "url": "https://x.com/search?q=Jugador%202026"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Este 2027",
+          "tweet_count": 83185,
+          "url": "https://x.com/search?q=Este%202027"
+        },
+        {
+          "name": "Gracias 2026",
+          "tweet_count": 24756,
+          "url": "https://x.com/search?q=Gracias%202026"
+        },
+        {
+          "name": "Adiós 2026",
+          "tweet_count": 15825,
+          "url": "https://x.com/search?q=Adi%C3%B3s%202026"
+        },
+        {
+          "name": "El 2026",
+          "tweet_count": 92693,
+          "url": "https://x.com/search?q=El%202026"
+        },
+        {
+          "name": "Bendiciones",
+          "tweet_count": 37391,
+          "url": "https://x.com/search?q=Bendiciones"
+        },
+        {
+          "name": "#Mamawards2026",
+          "tweet_count": 1085,
+          "url": "https://x.com/search?q=%23Mamawards2026"
+        },
+        {
+          "name": "Que 2027",
+          "tweet_count": 101211,
+          "url": "https://x.com/search?q=Que%202027"
+        },
+        {
+          "name": "Que Dios",
+          "tweet_count": 19344,
+          "url": "https://x.com/search?q=Que%20Dios"
+        },
+        {
+          "name": "LOS AMO",
+          "tweet_count": 28609,
+          "url": "https://x.com/search?q=LOS%20AMO"
+        },
+        {
+          "name": "Abrazos",
+          "tweet_count": 12145,
+          "url": "https://x.com/search?q=Abrazos"
+        },
+        {
+          "name": "Bengals",
+          "tweet_count": 77571,
+          "url": "https://x.com/search?q=Bengals"
+        },
+        {
+          "name": "Ravens",
+          "tweet_count": 53622,
+          "url": "https://x.com/search?q=Ravens"
+        },
+        {
+          "name": "Ángel de la Independencia",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Declaraci%C3%B3n%20de%20Doral"
-        },
-        {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
-        },
-        {
-          "name": "Cuba",
-          "tweet_count": 177855,
-          "url": "https://x.com/search?q=Cuba"
-        },
-        {
-          "name": "Marvel",
-          "tweet_count": 212095,
-          "url": "https://x.com/search?q=Marvel"
-        },
-        {
-          "name": "Santiaguito",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Santiaguito"
-        },
-        {
-          "name": "Malinalco",
-          "tweet_count": 3309,
-          "url": "https://x.com/search?q=Malinalco"
-        },
-        {
-          "name": "Rotten Tomatoes",
-          "tweet_count": 28500,
-          "url": "https://x.com/search?q=Rotten%20Tomatoes"
-        },
-        {
-          "name": "Lydia Cacho",
-          "tweet_count": 1840,
-          "url": "https://x.com/search?q=Lydia%20Cacho"
-        },
-        {
-          "name": "Los Chapitos",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Los%20Chapitos"
-        },
-        {
-          "name": "Vaquer",
-          "tweet_count": 7238,
-          "url": "https://x.com/search?q=Vaquer"
-        },
-        {
-          "name": "Brunetta",
-          "tweet_count": 1293,
-          "url": "https://x.com/search?q=Brunetta"
-        },
-        {
-          "name": "#ConvoyEnChilango",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23ConvoyEnChilango"
-        },
-        {
-          "name": "Energía",
-          "tweet_count": 49035,
-          "url": "https://x.com/search?q=Energ%C3%ADa"
-        },
-        {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
-        },
-        {
-          "name": "Macedonio Alcalá",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Macedonio%20Alcal%C3%A1"
-        },
-        {
-          "name": "José Antonio Cruz Medina",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Jos%C3%A9%20Antonio%20Cruz%20Medina"
-        },
-        {
-          "name": "#ExatlónMéxico",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23Exatl%C3%B3nM%C3%A9xico"
+          "url": "https://x.com/search?q=%C3%81ngel%20de%20la%20Independencia"
         }
       ]
     },
@@ -431,104 +381,104 @@
       "country_code": "BR",
       "trends": [
         {
-          "name": "#CorridaDasBlogueiras8",
-          "tweet_count": 27400,
-          "url": "https://x.com/search?q=%23CorridaDasBlogueiras8"
+          "name": "Feliz Ano Novo",
+          "tweet_count": 640687,
+          "url": "https://x.com/search?q=Feliz%20Ano%20Novo"
         },
         {
-          "name": "Gabriel",
-          "tweet_count": 191328,
-          "url": "https://x.com/search?q=Gabriel"
+          "name": "Feliz 2027",
+          "tweet_count": 209537,
+          "url": "https://x.com/search?q=Feliz%202027"
         },
         {
-          "name": "#QuemAmaCuida",
-          "tweet_count": 10348,
-          "url": "https://x.com/search?q=%23QuemAmaCuida"
+          "name": "#SuperHistoricStorm",
+          "tweet_count": 15736,
+          "url": "https://x.com/search?q=%23SuperHistoricStorm"
         },
         {
-          "name": "Talitah",
-          "tweet_count": 8588,
-          "url": "https://x.com/search?q=Talitah"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "#LavaçãoNaFazenda",
+          "name": "Que 2027",
+          "tweet_count": 101211,
+          "url": "https://x.com/search?q=Que%202027"
+        },
+        {
+          "name": "Copacabana",
+          "tweet_count": 17117,
+          "url": "https://x.com/search?q=Copacabana"
+        },
+        {
+          "name": "pedro sampaio",
+          "tweet_count": 5558,
+          "url": "https://x.com/search?q=pedro%20sampaio"
+        },
+        {
+          "name": "Começando 2027",
+          "tweet_count": 1744,
+          "url": "https://x.com/search?q=Come%C3%A7ando%202027"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Felizzz",
+          "tweet_count": 2489,
+          "url": "https://x.com/search?q=Felizzz"
+        },
+        {
+          "name": "Comecei 2027",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23Lava%C3%A7%C3%A3oNaFazenda"
+          "url": "https://x.com/search?q=Comecei%202027"
         },
         {
-          "name": "vingadores",
-          "tweet_count": 27546,
-          "url": "https://x.com/search?q=vingadores"
-        },
-        {
-          "name": "Marvel",
-          "tweet_count": 212095,
-          "url": "https://x.com/search?q=Marvel"
-        },
-        {
-          "name": "Adriana",
-          "tweet_count": 42804,
-          "url": "https://x.com/search?q=Adriana"
-        },
-        {
-          "name": "#ThinkOfEternity",
-          "tweet_count": 7487,
-          "url": "https://x.com/search?q=%23ThinkOfEternity"
-        },
-        {
-          "name": "barbara",
-          "tweet_count": 51556,
-          "url": "https://x.com/search?q=barbara"
-        },
-        {
-          "name": "#ReageDiaTV",
+          "name": "#showdaviradanaglobo",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23ReageDiaTV"
+          "url": "https://x.com/search?q=%23showdaviradanaglobo"
         },
         {
-          "name": "Rotten Tomatoes",
-          "tweet_count": 28500,
-          "url": "https://x.com/search?q=Rotten%20Tomatoes"
+          "name": "#vem2028",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23vem2028"
         },
         {
-          "name": "Jheny",
-          "tweet_count": 2582,
-          "url": "https://x.com/search?q=Jheny"
+          "name": "Balneário Camboriú",
+          "tweet_count": 1466,
+          "url": "https://x.com/search?q=Balne%C3%A1rio%20Cambori%C3%BA"
         },
         {
-          "name": "Thalita",
-          "tweet_count": 2398,
-          "url": "https://x.com/search?q=Thalita"
+          "name": "Dia 1",
+          "tweet_count": 11114,
+          "url": "https://x.com/search?q=Dia%201"
         },
         {
-          "name": "Steffone",
-          "tweet_count": 1742,
-          "url": "https://x.com/search?q=Steffone"
+          "name": "1 de Janeiro",
+          "tweet_count": 14727,
+          "url": "https://x.com/search?q=1%20de%20Janeiro"
         },
         {
-          "name": "ANITTA X TETO",
-          "tweet_count": 5580,
-          "url": "https://x.com/search?q=ANITTA%20X%20TETO"
+          "name": "VAI CORINTHIANS",
+          "tweet_count": 2069,
+          "url": "https://x.com/search?q=VAI%20CORINTHIANS"
         },
         {
-          "name": "Supergirl",
-          "tweet_count": 17403,
-          "url": "https://x.com/search?q=Supergirl"
+          "name": "Pra 2027",
+          "tweet_count": 53126,
+          "url": "https://x.com/search?q=Pra%202027"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "2027 É NOSSO",
+          "tweet_count": 4855,
+          "url": "https://x.com/search?q=2027%20%C3%89%20NOSSO"
         },
         {
-          "name": "Nárnia",
-          "tweet_count": 45892,
-          "url": "https://x.com/search?q=N%C3%A1rnia"
-        },
-        {
-          "name": "Alia",
-          "tweet_count": 15048,
-          "url": "https://x.com/search?q=Alia"
+          "name": "Um 2027",
+          "tweet_count": 34039,
+          "url": "https://x.com/search?q=Um%202027"
         }
       ]
     },
@@ -538,104 +488,49 @@
       "country_code": "AR",
       "trends": [
         {
-          "name": "#GranHermanoCHV",
-          "tweet_count": 5572,
-          "url": "https://x.com/search?q=%23GranHermanoCHV"
+          "name": "Feliz 2027",
+          "tweet_count": 209537,
+          "url": "https://x.com/search?q=Feliz%202027"
         },
         {
-          "name": "Iría",
-          "tweet_count": 30198,
-          "url": "https://x.com/search?q=Ir%C3%ADa"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "El FMI",
-          "tweet_count": 5787,
-          "url": "https://x.com/search?q=El%20FMI"
+          "name": "Bienvenido 2027",
+          "tweet_count": 7483,
+          "url": "https://x.com/search?q=Bienvenido%202027"
         },
         {
-          "name": "Juan Román Riquelme",
-          "tweet_count": 2227,
-          "url": "https://x.com/search?q=Juan%20Rom%C3%A1n%20Riquelme"
+          "name": "Hola 2027",
+          "tweet_count": 7204,
+          "url": "https://x.com/search?q=Hola%202027"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "Chau 2026",
+          "tweet_count": 9719,
+          "url": "https://x.com/search?q=Chau%202026"
         },
         {
-          "name": "Pablo Nogués",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Pablo%20Nogu%C3%A9s"
+          "name": "Este 2027",
+          "tweet_count": 83185,
+          "url": "https://x.com/search?q=Este%202027"
         },
         {
-          "name": "Bessent",
-          "tweet_count": 8090,
-          "url": "https://x.com/search?q=Bessent"
+          "name": "Fernet",
+          "tweet_count": 10730,
+          "url": "https://x.com/search?q=Fernet"
         },
         {
-          "name": "Kudelka",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Kudelka"
+          "name": "Viva Perón",
+          "tweet_count": 2262,
+          "url": "https://x.com/search?q=Viva%20Per%C3%B3n"
         },
         {
-          "name": "Tita",
-          "tweet_count": 20358,
-          "url": "https://x.com/search?q=Tita"
-        },
-        {
-          "name": "Losada",
-          "tweet_count": 1560,
-          "url": "https://x.com/search?q=Losada"
-        },
-        {
-          "name": "#EsMiSueño",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23EsMiSue%C3%B1o"
-        },
-        {
-          "name": "Eva de Dominici",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Eva%20de%20Dominici"
-        },
-        {
-          "name": "Bottero",
-          "tweet_count": 4994,
-          "url": "https://x.com/search?q=Bottero"
-        },
-        {
-          "name": "Boero",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Boero"
-        },
-        {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
-        },
-        {
-          "name": "TyC Sports",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=TyC%20Sports"
-        },
-        {
-          "name": "Toto",
-          "tweet_count": 28354,
-          "url": "https://x.com/search?q=Toto"
-        },
-        {
-          "name": "Narnia",
-          "tweet_count": 45796,
-          "url": "https://x.com/search?q=Narnia"
-        },
-        {
-          "name": "#integracionlivie",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23integracionlivie"
-        },
-        {
-          "name": "#K4OSXMOVISTAR",
-          "tweet_count": 1076,
-          "url": "https://x.com/search?q=%23K4OSXMOVISTAR"
+          "name": "El 2027",
+          "tweet_count": 159541,
+          "url": "https://x.com/search?q=El%202027"
         }
       ]
     },
@@ -645,99 +540,64 @@
       "country_code": "GB",
       "trends": [
         {
-          "name": "Dune 3",
-          "tweet_count": 26736,
-          "url": "https://x.com/search?q=Dune%203"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "Rotten Tomatoes",
-          "tweet_count": 28500,
-          "url": "https://x.com/search?q=Rotten%20Tomatoes"
+          "name": "Cheltenham",
+          "tweet_count": 2181,
+          "url": "https://x.com/search?q=Cheltenham"
         },
         {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
+          "name": "Punjabi",
+          "tweet_count": 5862,
+          "url": "https://x.com/search?q=Punjabi"
         },
         {
-          "name": "Bradford",
-          "tweet_count": 24561,
-          "url": "https://x.com/search?q=Bradford"
-        },
-        {
-          "name": "Clayton",
-          "tweet_count": 12703,
-          "url": "https://x.com/search?q=Clayton"
-        },
-        {
-          "name": "#bcafc",
-          "tweet_count": 1266,
-          "url": "https://x.com/search?q=%23bcafc"
-        },
-        {
-          "name": "#pufc",
+          "name": "#snow",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23pufc"
+          "url": "https://x.com/search?q=%23snow"
         },
         {
-          "name": "#drfc",
+          "name": "Khan",
+          "tweet_count": 225737,
+          "url": "https://x.com/search?q=Khan"
+        },
+        {
+          "name": "Dolly Parton",
+          "tweet_count": 2288,
+          "url": "https://x.com/search?q=Dolly%20Parton"
+        },
+        {
+          "name": "Fireworks",
+          "tweet_count": 355277,
+          "url": "https://x.com/search?q=Fireworks"
+        },
+        {
+          "name": "Storm Eric",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23drfc"
+          "url": "https://x.com/search?q=Storm%20Eric"
         },
         {
-          "name": "Cherki",
-          "tweet_count": 24745,
-          "url": "https://x.com/search?q=Cherki"
+          "name": "Lisa",
+          "tweet_count": 219546,
+          "url": "https://x.com/search?q=Lisa"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "Traitors",
+          "tweet_count": 16724,
+          "url": "https://x.com/search?q=Traitors"
         },
         {
-          "name": "Denis",
-          "tweet_count": 33085,
-          "url": "https://x.com/search?q=Denis"
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
         },
         {
-          "name": "Secret Wars",
-          "tweet_count": 22544,
-          "url": "https://x.com/search?q=Secret%20Wars"
-        },
-        {
-          "name": "Marvel",
-          "tweet_count": 212095,
-          "url": "https://x.com/search?q=Marvel"
-        },
-        {
-          "name": "Archie",
-          "tweet_count": 16448,
-          "url": "https://x.com/search?q=Archie"
-        },
-        {
-          "name": "Savage",
-          "tweet_count": 36155,
-          "url": "https://x.com/search?q=Savage"
-        },
-        {
-          "name": "IMAX",
-          "tweet_count": 16586,
-          "url": "https://x.com/search?q=IMAX"
-        },
-        {
-          "name": "#colu",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23colu"
-        },
-        {
-          "name": "Posh",
-          "tweet_count": 3641,
-          "url": "https://x.com/search?q=Posh"
-        },
-        {
-          "name": "Khelif",
-          "tweet_count": 4492,
-          "url": "https://x.com/search?q=Khelif"
+          "name": "Auld Lang Syne",
+          "tweet_count": 11452,
+          "url": "https://x.com/search?q=Auld%20Lang%20Syne"
         }
       ]
     },
@@ -747,104 +607,84 @@
       "country_code": "FR",
       "trends": [
         {
-          "name": "#AvengersDoomsday",
-          "tweet_count": 167402,
-          "url": "https://x.com/search?q=%23AvengersDoomsday"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "Lisnard",
-          "tweet_count": 107412,
-          "url": "https://x.com/search?q=Lisnard"
+          "name": "Bonne Année",
+          "tweet_count": 144525,
+          "url": "https://x.com/search?q=Bonne%20Ann%C3%A9e"
         },
         {
-          "name": "UGREEN NASync",
-          "tweet_count": 3393,
-          "url": "https://x.com/search?q=UGREEN%20NASync"
+          "name": "Que 2027",
+          "tweet_count": 101211,
+          "url": "https://x.com/search?q=Que%202027"
         },
         {
-          "name": "Ginette Kolinka",
-          "tweet_count": 19650,
-          "url": "https://x.com/search?q=Ginette%20Kolinka"
+          "name": "Meilleurs Vœux",
+          "tweet_count": 12511,
+          "url": "https://x.com/search?q=Meilleurs%20V%C5%93ux"
         },
         {
-          "name": "Dune 3",
-          "tweet_count": 27036,
-          "url": "https://x.com/search?q=Dune%203"
+          "name": "Lulu",
+          "tweet_count": 75652,
+          "url": "https://x.com/search?q=Lulu"
         },
         {
-          "name": "Radio Nova",
-          "tweet_count": 14960,
-          "url": "https://x.com/search?q=Radio%20Nova"
+          "name": "En 2027",
+          "tweet_count": 153471,
+          "url": "https://x.com/search?q=En%202027"
         },
         {
-          "name": "#PepeChicken",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23PepeChicken"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "#JustDance",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23JustDance"
+          "name": "Montataire",
+          "tweet_count": 4621,
+          "url": "https://x.com/search?q=Montataire"
         },
         {
-          "name": "Cancelo",
-          "tweet_count": 43354,
-          "url": "https://x.com/search?q=Cancelo"
+          "name": "Montana",
+          "tweet_count": 27099,
+          "url": "https://x.com/search?q=Montana"
         },
         {
-          "name": "Charlie",
-          "tweet_count": 119046,
-          "url": "https://x.com/search?q=Charlie"
+          "name": "Thierry",
+          "tweet_count": 18495,
+          "url": "https://x.com/search?q=Thierry"
         },
         {
-          "name": "Marvel",
-          "tweet_count": 212095,
-          "url": "https://x.com/search?q=Marvel"
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
         },
         {
-          "name": "Trump",
-          "tweet_count": 1401927,
-          "url": "https://x.com/search?q=Trump"
+          "name": "Allah Akbar",
+          "tweet_count": 16314,
+          "url": "https://x.com/search?q=Allah%20Akbar"
         },
         {
-          "name": "Lavrov",
-          "tweet_count": 77064,
-          "url": "https://x.com/search?q=Lavrov"
+          "name": "Bataclan",
+          "tweet_count": 1511,
+          "url": "https://x.com/search?q=Bataclan"
         },
         {
-          "name": "Pétain",
-          "tweet_count": 4994,
-          "url": "https://x.com/search?q=P%C3%A9tain"
+          "name": "Pour 2027",
+          "tweet_count": 21930,
+          "url": "https://x.com/search?q=Pour%202027"
         },
         {
-          "name": "Barré",
-          "tweet_count": 13886,
-          "url": "https://x.com/search?q=Barr%C3%A9"
+          "name": "Éric",
+          "tweet_count": 149064,
+          "url": "https://x.com/search?q=%C3%89ric"
         },
         {
-          "name": "Badinter",
-          "tweet_count": 1592,
-          "url": "https://x.com/search?q=Badinter"
-        },
-        {
-          "name": "Hommage National",
-          "tweet_count": 8723,
-          "url": "https://x.com/search?q=Hommage%20National"
-        },
-        {
-          "name": "Landri",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Landri"
-        },
-        {
-          "name": "L'arcom",
-          "tweet_count": 4758,
-          "url": "https://x.com/search?q=L%27arcom"
-        },
-        {
-          "name": "Jour 15",
-          "tweet_count": 6337,
-          "url": "https://x.com/search?q=Jour%2015"
+          "name": "Dégage",
+          "tweet_count": 3450,
+          "url": "https://x.com/search?q=D%C3%A9gage"
         }
       ]
     },
@@ -854,104 +694,99 @@
       "country_code": "ES",
       "trends": [
         {
-          "name": "#GHVIPLímite1",
-          "tweet_count": 2053,
-          "url": "https://x.com/search?q=%23GHVIPL%C3%ADmite1"
-        },
-        {
-          "name": "#GHVIP16D",
+          "name": "#ConciertoDeAñoNuevo",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23GHVIP16D"
+          "url": "https://x.com/search?q=%23ConciertoDeA%C3%B1oNuevo"
         },
         {
-          "name": "#CasaGemelosVIP2",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23CasaGemelosVIP2"
+          "name": "Madre de Dios",
+          "tweet_count": 5859,
+          "url": "https://x.com/search?q=Madre%20de%20Dios"
         },
         {
-          "name": "Zaragoza",
-          "tweet_count": 53197,
-          "url": "https://x.com/search?q=Zaragoza"
+          "name": "Lérida",
+          "tweet_count": 3977,
+          "url": "https://x.com/search?q=L%C3%A9rida"
         },
         {
-          "name": "Antequera",
-          "tweet_count": 4391,
-          "url": "https://x.com/search?q=Antequera"
+          "name": "Santa María",
+          "tweet_count": 3707,
+          "url": "https://x.com/search?q=Santa%20Mar%C3%ADa"
         },
         {
-          "name": "Cartagena",
-          "tweet_count": 8369,
-          "url": "https://x.com/search?q=Cartagena"
+          "name": "Viena",
+          "tweet_count": 1952,
+          "url": "https://x.com/search?q=Viena"
         },
         {
-          "name": "Cancelo",
-          "tweet_count": 43354,
-          "url": "https://x.com/search?q=Cancelo"
+          "name": "namjoon",
+          "tweet_count": 108009,
+          "url": "https://x.com/search?q=namjoon"
         },
         {
-          "name": "Villarreal",
-          "tweet_count": 9645,
-          "url": "https://x.com/search?q=Villarreal"
+          "name": "Lorca",
+          "tweet_count": 10111,
+          "url": "https://x.com/search?q=Lorca"
         },
         {
-          "name": "Fran González",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Fran%20Gonz%C3%A1lez"
+          "name": "Horizonte",
+          "tweet_count": 3817,
+          "url": "https://x.com/search?q=Horizonte"
         },
         {
-          "name": "Karmele",
-          "tweet_count": 3116,
-          "url": "https://x.com/search?q=Karmele"
+          "name": "#GHVIP1E",
+          "tweet_count": 1023,
+          "url": "https://x.com/search?q=%23GHVIP1E"
         },
         {
-          "name": "Pipi",
-          "tweet_count": 14595,
-          "url": "https://x.com/search?q=Pipi"
+          "name": "Mota",
+          "tweet_count": 13988,
+          "url": "https://x.com/search?q=Mota"
         },
         {
-          "name": "#Codigo10",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23Codigo10"
+          "name": "El 1",
+          "tweet_count": 30802,
+          "url": "https://x.com/search?q=El%201"
         },
         {
-          "name": "Katrin",
-          "tweet_count": 3038,
-          "url": "https://x.com/search?q=Katrin"
+          "name": "London",
+          "tweet_count": 102089,
+          "url": "https://x.com/search?q=London"
         },
         {
-          "name": "Copa",
-          "tweet_count": 72044,
-          "url": "https://x.com/search?q=Copa"
+          "name": "Lleida",
+          "tweet_count": 4040,
+          "url": "https://x.com/search?q=Lleida"
         },
         {
-          "name": "Blanca Romero",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Blanca%20Romero"
+          "name": "#CachitosNochevieja",
+          "tweet_count": 3442,
+          "url": "https://x.com/search?q=%23CachitosNochevieja"
         },
         {
-          "name": "Carlos Lozano",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Carlos%20Lozano"
+          "name": "Antena 3",
+          "tweet_count": 3074,
+          "url": "https://x.com/search?q=Antena%203"
         },
         {
-          "name": "Stassin",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Stassin"
+          "name": "Bon Any",
+          "tweet_count": 14657,
+          "url": "https://x.com/search?q=Bon%20Any"
         },
         {
-          "name": "Arturo",
-          "tweet_count": 41095,
-          "url": "https://x.com/search?q=Arturo"
+          "name": "Chicote",
+          "tweet_count": 5372,
+          "url": "https://x.com/search?q=Chicote"
         },
         {
-          "name": "Dune 3",
-          "tweet_count": 27036,
-          "url": "https://x.com/search?q=Dune%203"
+          "name": "Pedroche",
+          "tweet_count": 11135,
+          "url": "https://x.com/search?q=Pedroche"
         },
         {
-          "name": "Kitchen",
-          "tweet_count": 92151,
-          "url": "https://x.com/search?q=Kitchen"
+          "name": "Elisa",
+          "tweet_count": 20321,
+          "url": "https://x.com/search?q=Elisa"
         }
       ]
     },
@@ -961,104 +796,74 @@
       "country_code": "DE",
       "trends": [
         {
-          "name": "#Lanz",
-          "tweet_count": 1134,
-          "url": "https://x.com/search?q=%23Lanz"
+          "name": "Frohes",
+          "tweet_count": 27887,
+          "url": "https://x.com/search?q=Frohes"
         },
         {
-          "name": "Vögel",
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Neujahrstag",
           "tweet_count": null,
-          "url": "https://x.com/search?q=V%C3%B6gel"
+          "url": "https://x.com/search?q=Neujahrstag"
         },
         {
-          "name": "Merz",
-          "tweet_count": 104287,
-          "url": "https://x.com/search?q=Merz"
+          "name": "Gesundes",
+          "tweet_count": 5792,
+          "url": "https://x.com/search?q=Gesundes"
         },
         {
-          "name": "Scheine",
-          "tweet_count": 1987,
-          "url": "https://x.com/search?q=Scheine"
+          "name": "Jahr 2027",
+          "tweet_count": 10256,
+          "url": "https://x.com/search?q=Jahr%202027"
         },
         {
-          "name": "Wagenknecht",
-          "tweet_count": 1215,
-          "url": "https://x.com/search?q=Wagenknecht"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "Lawrow",
-          "tweet_count": 13223,
-          "url": "https://x.com/search?q=Lawrow"
-        },
-        {
-          "name": "Polen",
-          "tweet_count": 4551,
-          "url": "https://x.com/search?q=Polen"
-        },
-        {
-          "name": "Trump",
-          "tweet_count": 1400574,
-          "url": "https://x.com/search?q=Trump"
-        },
-        {
-          "name": "Banknoten",
-          "tweet_count": 3185,
-          "url": "https://x.com/search?q=Banknoten"
-        },
-        {
-          "name": "#bauersuchtfrau",
+          "name": "Kater",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23bauersuchtfrau"
+          "url": "https://x.com/search?q=Kater"
         },
         {
-          "name": "#dasperfektedinner",
+          "name": "Zustände",
+          "tweet_count": 1069,
+          "url": "https://x.com/search?q=Zust%C3%A4nde"
+        },
+        {
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
+        },
+        {
+          "name": "#Remigration",
+          "tweet_count": 1145,
+          "url": "https://x.com/search?q=%23Remigration"
+        },
+        {
+          "name": "Januar 2027",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23dasperfektedinner"
+          "url": "https://x.com/search?q=Januar%202027"
         },
         {
-          "name": "#AvengersDoomsday",
-          "tweet_count": 167402,
-          "url": "https://x.com/search?q=%23AvengersDoomsday"
+          "name": "Lieben Dank",
+          "tweet_count": 1239,
+          "url": "https://x.com/search?q=Lieben%20Dank"
         },
         {
-          "name": "Notaufnahme",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Notaufnahme"
+          "name": "Momente",
+          "tweet_count": 1363,
+          "url": "https://x.com/search?q=Momente"
         },
         {
-          "name": "Gleichstellung",
-          "tweet_count": 1489,
-          "url": "https://x.com/search?q=Gleichstellung"
-        },
-        {
-          "name": "#TEZOSTUESDAY",
-          "tweet_count": 3148,
-          "url": "https://x.com/search?q=%23TEZOSTUESDAY"
-        },
-        {
-          "name": "Design",
-          "tweet_count": 148664,
-          "url": "https://x.com/search?q=Design"
-        },
-        {
-          "name": "Putin",
-          "tweet_count": 248958,
-          "url": "https://x.com/search?q=Putin"
-        },
-        {
-          "name": "Lavrov",
-          "tweet_count": 77064,
-          "url": "https://x.com/search?q=Lavrov"
-        },
-        {
-          "name": "Motive",
-          "tweet_count": 5750,
-          "url": "https://x.com/search?q=Motive"
-        },
-        {
-          "name": "Regierungserklärung",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Regierungserkl%C3%A4rung"
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
         }
       ]
     },
@@ -1068,104 +873,69 @@
       "country_code": "IT",
       "trends": [
         {
-          "name": "#veritànascoste",
+          "name": "Buon Anno",
+          "tweet_count": 47073,
+          "url": "https://x.com/search?q=Buon%20Anno"
+        },
+        {
+          "name": "#1gennaio",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23verit%C3%A0nascoste"
+          "url": "https://x.com/search?q=%231gennaio"
         },
         {
-          "name": "#dimartedi",
+          "name": "Buon 2027",
+          "tweet_count": 9830,
+          "url": "https://x.com/search?q=Buon%202027"
+        },
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Tanti",
+          "tweet_count": 7615,
+          "url": "https://x.com/search?q=Tanti"
+        },
+        {
+          "name": "Felice",
+          "tweet_count": 8607,
+          "url": "https://x.com/search?q=Felice"
+        },
+        {
+          "name": "Augurissimi",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23dimartedi"
+          "url": "https://x.com/search?q=Augurissimi"
         },
         {
-          "name": "#Peppermanshow",
-          "tweet_count": 1331,
-          "url": "https://x.com/search?q=%23Peppermanshow"
+          "name": "Che il 2027",
+          "tweet_count": 2173,
+          "url": "https://x.com/search?q=Che%20il%202027"
         },
         {
-          "name": "Putin",
-          "tweet_count": 248958,
-          "url": "https://x.com/search?q=Putin"
+          "name": "Mattarella",
+          "tweet_count": 7758,
+          "url": "https://x.com/search?q=Mattarella"
         },
         {
-          "name": "De Stefano",
-          "tweet_count": 3782,
-          "url": "https://x.com/search?q=De%20Stefano"
+          "name": "Presidente",
+          "tweet_count": 253715,
+          "url": "https://x.com/search?q=Presidente"
         },
         {
-          "name": "#juvemonza",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23juvemonza"
+          "name": "Auguroni",
+          "tweet_count": 1208,
+          "url": "https://x.com/search?q=Auguroni"
         },
         {
-          "name": "#15dicembre",
-          "tweet_count": 2116,
-          "url": "https://x.com/search?q=%2315dicembre"
-        },
-        {
-          "name": "Conte",
-          "tweet_count": 22900,
-          "url": "https://x.com/search?q=Conte"
-        },
-        {
-          "name": "Spalletti",
-          "tweet_count": 3354,
-          "url": "https://x.com/search?q=Spalletti"
-        },
-        {
-          "name": "Milo",
-          "tweet_count": 37770,
-          "url": "https://x.com/search?q=Milo"
-        },
-        {
-          "name": "Meloni",
-          "tweet_count": 79110,
-          "url": "https://x.com/search?q=Meloni"
-        },
-        {
-          "name": "Ingrosso",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Ingrosso"
-        },
-        {
-          "name": "Trump",
-          "tweet_count": 1401927,
-          "url": "https://x.com/search?q=Trump"
-        },
-        {
-          "name": "Zurlo",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Zurlo"
-        },
-        {
-          "name": "Ucraina",
-          "tweet_count": 7222,
-          "url": "https://x.com/search?q=Ucraina"
-        },
-        {
-          "name": "Russia",
-          "tweet_count": 201807,
-          "url": "https://x.com/search?q=Russia"
-        },
-        {
-          "name": "Gatti",
-          "tweet_count": 2087,
-          "url": "https://x.com/search?q=Gatti"
-        },
-        {
-          "name": "FIGC",
-          "tweet_count": 2313,
-          "url": "https://x.com/search?q=FIGC"
-        },
-        {
-          "name": "Lavrov",
-          "tweet_count": 77064,
-          "url": "https://x.com/search?q=Lavrov"
-        },
-        {
-          "name": "Patuanelli",
-          "tweet_count": 1100,
-          "url": "https://x.com/search?q=Patuanelli"
+          "name": "Paola",
+          "tweet_count": 24387,
+          "url": "https://x.com/search?q=Paola"
         }
       ]
     },
@@ -1175,104 +945,104 @@
       "country_code": "RU",
       "trends": [
         {
-          "name": "мерц",
-          "tweet_count": 4130,
-          "url": "https://x.com/search?q=%D0%BC%D0%B5%D1%80%D1%86"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "Лавров",
-          "tweet_count": 2543,
-          "url": "https://x.com/search?q=%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2"
+          "name": "С Новым Годом",
+          "tweet_count": 40598,
+          "url": "https://x.com/search?q=%D0%A1%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%BC%20%D0%93%D0%BE%D0%B4%D0%BE%D0%BC"
         },
         {
-          "name": "New Year",
-          "tweet_count": 124280,
-          "url": "https://x.com/search?q=New%20Year"
+          "name": "Взаимно",
+          "tweet_count": 1480,
+          "url": "https://x.com/search?q=%D0%92%D0%B7%D0%B0%D0%B8%D0%BC%D0%BD%D0%BE"
         },
         {
-          "name": "NATO",
-          "tweet_count": 49137,
-          "url": "https://x.com/search?q=NATO"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "например",
-          "tweet_count": 1646,
-          "url": "https://x.com/search?q=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80"
-        },
-        {
-          "name": "майами",
-          "tweet_count": 1193,
-          "url": "https://x.com/search?q=%D0%BC%D0%B0%D0%B9%D0%B0%D0%BC%D0%B8"
-        },
-        {
-          "name": "ChatGPT",
-          "tweet_count": 91872,
-          "url": "https://x.com/search?q=ChatGPT"
-        },
-        {
-          "name": "ахах",
+          "name": "Пошел",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D0%B0%D1%85%D0%B0%D1%85"
+          "url": "https://x.com/search?q=%D0%9F%D0%BE%D1%88%D0%B5%D0%BB"
         },
         {
-          "name": "Anthropic",
-          "tweet_count": 50005,
-          "url": "https://x.com/search?q=Anthropic"
+          "name": "#ArtSummary2026",
+          "tweet_count": 8324,
+          "url": "https://x.com/search?q=%23ArtSummary2026"
         },
         {
-          "name": "знаю",
-          "tweet_count": 4817,
-          "url": "https://x.com/search?q=%D0%B7%D0%BD%D0%B0%D1%8E"
+          "name": "Новый Год",
+          "tweet_count": 23407,
+          "url": "https://x.com/search?q=%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%93%D0%BE%D0%B4"
         },
         {
-          "name": "USAID",
-          "tweet_count": 39170,
-          "url": "https://x.com/search?q=USAID"
+          "name": "Merry Christmas",
+          "tweet_count": 86385,
+          "url": "https://x.com/search?q=Merry%20Christmas"
         },
         {
-          "name": "#сказка",
+          "name": "Дед Мороз",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0"
+          "url": "https://x.com/search?q=%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7"
         },
         {
-          "name": "Украину",
-          "tweet_count": 1520,
-          "url": "https://x.com/search?q=%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%83"
+          "name": "#нюдсочетверг",
+          "tweet_count": 1879,
+          "url": "https://x.com/search?q=%23%D0%BD%D1%8E%D0%B4%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3"
         },
         {
-          "name": "#mrpuzzles",
-          "tweet_count": 21830,
-          "url": "https://x.com/search?q=%23mrpuzzles"
-        },
-        {
-          "name": "сибирь",
+          "name": "Ленин",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%8C"
+          "url": "https://x.com/search?q=%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD"
         },
         {
-          "name": "Японию",
+          "name": "Moscow",
+          "tweet_count": 13133,
+          "url": "https://x.com/search?q=Moscow"
+        },
+        {
+          "name": "польша",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8E"
+          "url": "https://x.com/search?q=%D0%BF%D0%BE%D0%BB%D1%8C%D1%88%D0%B0"
         },
         {
-          "name": "база",
+          "name": "Думаю",
+          "tweet_count": 3405,
+          "url": "https://x.com/search?q=%D0%94%D1%83%D0%BC%D0%B0%D1%8E"
+        },
+        {
+          "name": "грок",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D0%B1%D0%B0%D0%B7%D0%B0"
+          "url": "https://x.com/search?q=%D0%B3%D1%80%D0%BE%D0%BA"
         },
         {
-          "name": "Рождество",
+          "name": "Короче",
+          "tweet_count": 1227,
+          "url": "https://x.com/search?q=%D0%9A%D0%BE%D1%80%D0%BE%D1%87%D0%B5"
+        },
+        {
+          "name": "Здоровья",
+          "tweet_count": 3649,
+          "url": "https://x.com/search?q=%D0%97%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D1%8F"
+        },
+        {
+          "name": "Германия",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
+          "url": "https://x.com/search?q=%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F"
         },
         {
-          "name": "Путина",
-          "tweet_count": 3382,
-          "url": "https://x.com/search?q=%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0"
+          "name": "брат",
+          "tweet_count": 2553,
+          "url": "https://x.com/search?q=%D0%B1%D1%80%D0%B0%D1%82"
         },
         {
-          "name": "благодарю",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%80%D1%8E"
+          "name": "Soviet",
+          "tweet_count": 18880,
+          "url": "https://x.com/search?q=Soviet"
         }
       ]
     },
@@ -1282,104 +1052,104 @@
       "country_code": "TR",
       "trends": [
         {
-          "name": "#iskadiyebiri",
+          "name": "#NeDemekKademeYok",
+          "tweet_count": 8135,
+          "url": "https://x.com/search?q=%23NeDemekKademeYok"
+        },
+        {
+          "name": "#FondaTamAnaParaYoksaAKPBitti",
+          "tweet_count": 6366,
+          "url": "https://x.com/search?q=%23FondaTamAnaParaYoksaAKPBitti"
+        },
+        {
+          "name": "#HasanDoganFonzedeSeniBekliyo",
+          "tweet_count": 5851,
+          "url": "https://x.com/search?q=%23HasanDoganFonzedeSeniBekliyo"
+        },
+        {
+          "name": "#FeelGaza",
+          "tweet_count": 5041,
+          "url": "https://x.com/search?q=%23FeelGaza"
+        },
+        {
+          "name": "#GazzeyiHisset",
+          "tweet_count": 7761,
+          "url": "https://x.com/search?q=%23GazzeyiHisset"
+        },
+        {
+          "name": "Hayırlı Cumalar",
+          "tweet_count": 9717,
+          "url": "https://x.com/search?q=Hay%C4%B1rl%C4%B1%20Cumalar"
+        },
+        {
+          "name": "Galata Köprüsü",
+          "tweet_count": 6247,
+          "url": "https://x.com/search?q=Galata%20K%C3%B6pr%C3%BCs%C3%BC"
+        },
+        {
+          "name": "Başınız",
+          "tweet_count": 1697,
+          "url": "https://x.com/search?q=Ba%C5%9F%C4%B1n%C4%B1z"
+        },
+        {
+          "name": "Bilal Erdoğan",
+          "tweet_count": 3326,
+          "url": "https://x.com/search?q=Bilal%20Erdo%C4%9Fan"
+        },
+        {
+          "name": "Bakara",
+          "tweet_count": 1721,
+          "url": "https://x.com/search?q=Bakara"
+        },
+        {
+          "name": "Eren",
+          "tweet_count": 42179,
+          "url": "https://x.com/search?q=Eren"
+        },
+        {
+          "name": "Galata",
+          "tweet_count": 27628,
+          "url": "https://x.com/search?q=Galata"
+        },
+        {
+          "name": "Mescid-i Aksa",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23iskadiyebiri"
+          "url": "https://x.com/search?q=Mescid-i%20Aksa"
         },
         {
-          "name": "#YanındayızKerem",
+          "name": "İnsanlık İttifakı",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23Yan%C4%B1nday%C4%B1zKerem"
+          "url": "https://x.com/search?q=%C4%B0nsanl%C4%B1k%20%C4%B0ttifak%C4%B1"
         },
         {
-          "name": "#KüreselLiderErdoğan",
+          "name": "Milli İrade Platformu",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23K%C3%BCreselLiderErdo%C4%9Fan"
+          "url": "https://x.com/search?q=Milli%20%C4%B0rade%20Platformu"
         },
         {
-          "name": "#LetChildrenNotFreeze",
-          "tweet_count": 7052,
-          "url": "https://x.com/search?q=%23LetChildrenNotFreeze"
-        },
-        {
-          "name": "Çocuklar Üşümesin",
+          "name": "Feyyaz Yiğit",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%C3%87ocuklar%20%C3%9C%C5%9F%C3%BCmesin"
+          "url": "https://x.com/search?q=Feyyaz%20Yi%C4%9Fit"
         },
         {
-          "name": "#TuzluKahve",
-          "tweet_count": 1447,
-          "url": "https://x.com/search?q=%23TuzluKahve"
-        },
-        {
-          "name": "Liderler Zirvesi",
-          "tweet_count": 9592,
-          "url": "https://x.com/search?q=Liderler%20Zirvesi"
-        },
-        {
-          "name": "GAZZE'YE BAKIN",
+          "name": "Ali Badwan",
           "tweet_count": null,
-          "url": "https://x.com/search?q=GAZZE%27YE%20BAKIN"
+          "url": "https://x.com/search?q=Ali%20Badwan"
         },
         {
-          "name": "Fenerbahçe Tarfin",
-          "tweet_count": 1345,
-          "url": "https://x.com/search?q=Fenerbah%C3%A7e%20Tarfin"
+          "name": "namjoon",
+          "tweet_count": 108009,
+          "url": "https://x.com/search?q=namjoon"
         },
         {
-          "name": "Made in EU",
-          "tweet_count": 2899,
-          "url": "https://x.com/search?q=Made%20in%20EU"
+          "name": "Cumamız Mübarek Olsun",
+          "tweet_count": 1170,
+          "url": "https://x.com/search?q=Cumam%C4%B1z%20M%C3%BCbarek%20Olsun"
         },
         {
-          "name": "Tel Aviv",
-          "tweet_count": 12969,
-          "url": "https://x.com/search?q=Tel%20Aviv"
-        },
-        {
-          "name": "Osman",
-          "tweet_count": 28516,
-          "url": "https://x.com/search?q=Osman"
-        },
-        {
-          "name": "Thor",
-          "tweet_count": 60755,
-          "url": "https://x.com/search?q=Thor"
-        },
-        {
-          "name": "Büyü",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=B%C3%BCy%C3%BC"
-        },
-        {
-          "name": "#SusuzYaz",
-          "tweet_count": 16074,
-          "url": "https://x.com/search?q=%23SusuzYaz"
-        },
-        {
-          "name": "#AKPartiFonzedeyiDuy",
-          "tweet_count": 11406,
-          "url": "https://x.com/search?q=%23AKPartiFonzedeyiDuy"
-        },
-        {
-          "name": "#CevapBekliyorum",
-          "tweet_count": 6819,
-          "url": "https://x.com/search?q=%23CevapBekliyorum"
-        },
-        {
-          "name": "#MehmedFetihlerSultanı",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23MehmedFetihlerSultan%C4%B1"
-        },
-        {
-          "name": "#RESPECTNAMJOON",
-          "tweet_count": 100302,
-          "url": "https://x.com/search?q=%23RESPECTNAMJOON"
-        },
-        {
-          "name": "#AnneYarısı",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23AnneYar%C4%B1s%C4%B1"
+          "name": "Bakü Ceyhan",
+          "tweet_count": 1093,
+          "url": "https://x.com/search?q=Bak%C3%BC%20Ceyhan"
         }
       ]
     },
@@ -1389,104 +1159,104 @@
       "country_code": "EG",
       "trends": [
         {
-          "name": "#قلوبنا_معاك_يابيبو",
-          "tweet_count": 11180,
-          "url": "https://x.com/search?q=%23%D9%82%D9%84%D9%88%D8%A8%D9%86%D8%A7_%D9%85%D8%B9%D8%A7%D9%83_%D9%8A%D8%A7%D8%A8%D9%8A%D8%A8%D9%88"
+          "name": "السنه الجديده",
+          "tweet_count": 10054,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%B3%D9%86%D9%87%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D9%87"
         },
         {
-          "name": "ترامب",
-          "tweet_count": 38356,
-          "url": "https://x.com/search?q=%D8%AA%D8%B1%D8%A7%D9%85%D8%A8"
+          "name": "السنه الجديده",
+          "tweet_count": 10054,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%B3%D9%86%D9%87%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D9%87"
         },
         {
-          "name": "محمود الخطيب",
-          "tweet_count": 7128,
-          "url": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "حامل اللقب",
+          "name": "العام الجديد",
+          "tweet_count": 37674,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF"
+        },
+        {
+          "name": "#جمعه_مباركه",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%AD%D8%A7%D9%85%D9%84%20%D8%A7%D9%84%D9%84%D9%82%D8%A8"
+          "url": "https://x.com/search?q=%23%D8%AC%D9%85%D8%B9%D9%87_%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%87"
         },
         {
-          "name": "#قمه_العشرين",
+          "name": "#SheikhZayedFestival",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D9%82%D9%85%D9%87_%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86"
+          "url": "https://x.com/search?q=%23SheikhZayedFestival"
         },
         {
-          "name": "اليوم الثلاثاء",
-          "tweet_count": 6267,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1"
-        },
-        {
-          "name": "الزمالك",
-          "tweet_count": 5134,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83"
-        },
-        {
-          "name": "#الرخصه_المهنيه",
-          "tweet_count": 1840,
-          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D9%87_%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D9%87"
-        },
-        {
-          "name": "الكارت الذهبي",
+          "name": "الاسره الكريمه",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AA%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A"
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%A7%D8%B3%D8%B1%D9%87%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%D9%87"
         },
         {
-          "name": "15 ديسمبر 2026",
-          "tweet_count": 2269,
-          "url": "https://x.com/search?q=15%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%202026"
+          "name": "هابي نيو يير",
+          "tweet_count": 3717,
+          "url": "https://x.com/search?q=%D9%87%D8%A7%D8%A8%D9%8A%20%D9%86%D9%8A%D9%88%20%D9%8A%D9%8A%D8%B1"
         },
         {
-          "name": "كاس ملك",
-          "tweet_count": 3319,
-          "url": "https://x.com/search?q=%D9%83%D8%A7%D8%B3%20%D9%85%D9%84%D9%83"
+          "name": "#مهرجان_الشيخ_زايد",
+          "tweet_count": 1502,
+          "url": "https://x.com/search?q=%23%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B2%D8%A7%D9%8A%D8%AF"
         },
         {
-          "name": "#AvengersDoomsday",
-          "tweet_count": 167402,
-          "url": "https://x.com/search?q=%23AvengersDoomsday"
-        },
-        {
-          "name": "#عبدالله_الغامدي",
-          "tweet_count": 3602,
-          "url": "https://x.com/search?q=%23%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%BA%D8%A7%D9%85%D8%AF%D9%8A"
-        },
-        {
-          "name": "هيثم حسن",
+          "name": "كاس مصر",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D9%87%D9%8A%D8%AB%D9%85%20%D8%AD%D8%B3%D9%86"
+          "url": "https://x.com/search?q=%D9%83%D8%A7%D8%B3%20%D9%85%D8%B5%D8%B1"
         },
         {
-          "name": "الاستقبال الرسمي",
+          "name": "#日本レコード大賞",
+          "tweet_count": 33730,
+          "url": "https://x.com/search?q=%23%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E"
+        },
+        {
+          "name": "جديد سعيد",
+          "tweet_count": 1954,
+          "url": "https://x.com/search?q=%D8%AC%D8%AF%D9%8A%D8%AF%20%D8%B3%D8%B9%D9%8A%D8%AF"
+        },
+        {
+          "name": "#ももいろ歌合戦",
+          "tweet_count": 93365,
+          "url": "https://x.com/search?q=%23%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E6%AD%8C%E5%90%88%E6%88%A6"
+        },
+        {
+          "name": "دار الاميرات",
+          "tweet_count": 1183,
+          "url": "https://x.com/search?q=%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA"
+        },
+        {
+          "name": "مترو برازيل",
+          "tweet_count": 1278,
+          "url": "https://x.com/search?q=%D9%85%D8%AA%D8%B1%D9%88%20%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84"
+        },
+        {
+          "name": "انبي",
+          "tweet_count": 3658,
+          "url": "https://x.com/search?q=%D8%A7%D9%86%D8%A8%D9%8A"
+        },
+        {
+          "name": "علي الجميع",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A"
+          "url": "https://x.com/search?q=%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9"
         },
         {
-          "name": "الشفاء العاجل",
-          "tweet_count": 1891,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AC%D9%84"
+          "name": "محمد",
+          "tweet_count": 359409,
+          "url": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D8%AF"
         },
         {
-          "name": "سموحة",
+          "name": "الالعاب الناريه",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%B3%D9%85%D9%88%D8%AD%D8%A9"
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D9%87"
         },
         {
-          "name": "ميامي الامريكيه",
-          "tweet_count": 1844,
-          "url": "https://x.com/search?q=%D9%85%D9%8A%D8%A7%D9%85%D9%8A%20%D8%A7%D9%84%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D9%87"
-        },
-        {
-          "name": "مجدي يعقوب",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%D9%85%D8%AC%D8%AF%D9%8A%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8"
-        },
-        {
-          "name": "خالد صالح",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B5%D8%A7%D9%84%D8%AD"
+          "name": "اليوم الخميس",
+          "tweet_count": 3479,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3"
         }
       ]
     },
@@ -1496,104 +1266,104 @@
       "country_code": "NG",
       "trends": [
         {
-          "name": "Cancelo",
-          "tweet_count": 43354,
-          "url": "https://x.com/search?q=Cancelo"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "Gboom",
-          "tweet_count": 2106,
-          "url": "https://x.com/search?q=Gboom"
+          "name": "Welcome to 2027",
+          "tweet_count": 50281,
+          "url": "https://x.com/search?q=Welcome%20to%202027"
         },
         {
-          "name": "Bradford",
-          "tweet_count": 24594,
-          "url": "https://x.com/search?q=Bradford"
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
         },
         {
-          "name": "Rayan Cherki",
-          "tweet_count": 10003,
-          "url": "https://x.com/search?q=Rayan%20Cherki"
-        },
-        {
-          "name": "Gabriel Jesus",
-          "tweet_count": 17336,
-          "url": "https://x.com/search?q=Gabriel%20Jesus"
-        },
-        {
-          "name": "Sacramento, CA",
+          "name": "#SpendaWrapped",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Sacramento%2C%20CA"
+          "url": "https://x.com/search?q=%23SpendaWrapped"
         },
         {
-          "name": "Real Zaragoza",
-          "tweet_count": 17273,
-          "url": "https://x.com/search?q=Real%20Zaragoza"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "Favezy",
-          "tweet_count": 5803,
-          "url": "https://x.com/search?q=Favezy"
+          "name": "Relay",
+          "tweet_count": 6358,
+          "url": "https://x.com/search?q=Relay"
         },
         {
-          "name": "Shuffle",
-          "tweet_count": 4681,
-          "url": "https://x.com/search?q=Shuffle"
+          "name": "Cheers",
+          "tweet_count": 136149,
+          "url": "https://x.com/search?q=Cheers"
         },
         {
-          "name": "BlackRock",
-          "tweet_count": 7850,
-          "url": "https://x.com/search?q=BlackRock"
+          "name": "#Hello2027",
+          "tweet_count": 12038,
+          "url": "https://x.com/search?q=%23Hello2027"
         },
         {
-          "name": "Turtle Wrapped",
-          "tweet_count": 1528,
-          "url": "https://x.com/search?q=Turtle%20Wrapped"
-        },
-        {
-          "name": "Rico Lewis",
-          "tweet_count": 1944,
-          "url": "https://x.com/search?q=Rico%20Lewis"
-        },
-        {
-          "name": "GehGeh",
-          "tweet_count": 6012,
-          "url": "https://x.com/search?q=GehGeh"
-        },
-        {
-          "name": "Santa Techriz",
+          "name": "#Day01MiniPayHoliday",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Santa%20Techriz"
+          "url": "https://x.com/search?q=%23Day01MiniPayHoliday"
         },
         {
-          "name": "Ait Nouri",
-          "tweet_count": 7225,
-          "url": "https://x.com/search?q=Ait%20Nouri"
+          "name": "Jimoh Ibrahim",
+          "tweet_count": 5930,
+          "url": "https://x.com/search?q=Jimoh%20Ibrahim"
         },
         {
-          "name": "Foden",
-          "tweet_count": 5102,
-          "url": "https://x.com/search?q=Foden"
+          "name": "#NSPPD",
+          "tweet_count": 2259,
+          "url": "https://x.com/search?q=%23NSPPD"
         },
         {
-          "name": "Copa del Rey",
-          "tweet_count": 17027,
-          "url": "https://x.com/search?q=Copa%20del%20Rey"
+          "name": "#NewBeginnings",
+          "tweet_count": 7320,
+          "url": "https://x.com/search?q=%23NewBeginnings"
         },
         {
-          "name": "Amupitan",
-          "tweet_count": 2569,
-          "url": "https://x.com/search?q=Amupitan"
+          "name": "Naira Marley",
+          "tweet_count": 4390,
+          "url": "https://x.com/search?q=Naira%20Marley"
         },
         {
-          "name": "Ikwerre",
-          "tweet_count": 1071,
-          "url": "https://x.com/search?q=Ikwerre"
+          "name": "Jummah Mubarak",
+          "tweet_count": 1908,
+          "url": "https://x.com/search?q=Jummah%20Mubarak"
         },
         {
-          "name": "Gbolaji",
-          "tweet_count": 7661,
-          "url": "https://x.com/search?q=Gbolaji"
+          "name": "Starting 2027",
+          "tweet_count": 38257,
+          "url": "https://x.com/search?q=Starting%202027"
+        },
+        {
+          "name": "Clipur",
+          "tweet_count": 4854,
+          "url": "https://x.com/search?q=Clipur"
+        },
+        {
+          "name": "Ameen",
+          "tweet_count": 25589,
+          "url": "https://x.com/search?q=Ameen"
+        },
+        {
+          "name": "Saul",
+          "tweet_count": 21675,
+          "url": "https://x.com/search?q=Saul"
+        },
+        {
+          "name": "EL ROI",
+          "tweet_count": 3267,
+          "url": "https://x.com/search?q=EL%20ROI"
+        },
+        {
+          "name": "Milly",
+          "tweet_count": 21047,
+          "url": "https://x.com/search?q=Milly"
         }
       ]
     },
@@ -1603,104 +1373,104 @@
       "country_code": "KE",
       "trends": [
         {
-          "name": "#ThinkOfEternity",
-          "tweet_count": 7487,
-          "url": "https://x.com/search?q=%23ThinkOfEternity"
+          "name": "#SuperHistoricStorm",
+          "tweet_count": 15736,
+          "url": "https://x.com/search?q=%23SuperHistoricStorm"
         },
         {
-          "name": "#HeedToTheClarion",
-          "tweet_count": 5904,
-          "url": "https://x.com/search?q=%23HeedToTheClarion"
-        },
-        {
-          "name": "The Lord",
-          "tweet_count": 125022,
-          "url": "https://x.com/search?q=The%20Lord"
-        },
-        {
-          "name": "register and win",
+          "name": "#TheRecord",
           "tweet_count": null,
-          "url": "https://x.com/search?q=register%20and%20win"
+          "url": "https://x.com/search?q=%23TheRecord"
+        },
+        {
+          "name": "Ruto Delivers",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Ruto%20Delivers"
+        },
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "#GovBarasaCupFinals",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23GovBarasaCupFinals"
+        },
+        {
+          "name": "Italanyi Delivers",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Italanyi%20Delivers"
+        },
+        {
+          "name": "Kakamega County Bonanza",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Kakamega%20County%20Bonanza"
+        },
+        {
+          "name": "#2027NiMwakaWaRuto",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%232027NiMwakaWaRuto"
+        },
+        {
+          "name": "Mumias Sports Complex",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Mumias%20Sports%20Complex"
+        },
+        {
+          "name": "#happy2027withKalonzo",
+          "tweet_count": 1438,
+          "url": "https://x.com/search?q=%23happy2027withKalonzo"
         },
         {
           "name": "Jesus",
-          "tweet_count": 478844,
+          "tweet_count": 409978,
           "url": "https://x.com/search?q=Jesus"
         },
         {
-          "name": "coachella gardens",
-          "tweet_count": 1023,
-          "url": "https://x.com/search?q=coachella%20gardens"
+          "name": "The Lord",
+          "tweet_count": 51054,
+          "url": "https://x.com/search?q=The%20Lord"
         },
         {
-          "name": "#afrohousequeen",
+          "name": "Messiah",
+          "tweet_count": 12154,
+          "url": "https://x.com/search?q=Messiah"
+        },
+        {
+          "name": "Kalonzo Musyoka",
+          "tweet_count": 2378,
+          "url": "https://x.com/search?q=Kalonzo%20Musyoka"
+        },
+        {
+          "name": "Menengai 9",
+          "tweet_count": 2195,
+          "url": "https://x.com/search?q=Menengai%209"
+        },
+        {
+          "name": "Cripples",
+          "tweet_count": 1299,
+          "url": "https://x.com/search?q=Cripples"
+        },
+        {
+          "name": "Museveni",
+          "tweet_count": 2621,
+          "url": "https://x.com/search?q=Museveni"
+        },
+        {
+          "name": "Ugandan",
+          "tweet_count": 5050,
+          "url": "https://x.com/search?q=Ugandan"
+        },
+        {
+          "name": "Emmanuel",
+          "tweet_count": 99716,
+          "url": "https://x.com/search?q=Emmanuel"
+        },
+        {
+          "name": "#WhereStarsCallHome",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23afrohousequeen"
-        },
-        {
-          "name": "africa trade investment",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=africa%20trade%20investment"
-        },
-        {
-          "name": "#kanguherandfriends",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23kanguherandfriends"
-        },
-        {
-          "name": "#rutoattheg20",
-          "tweet_count": 1139,
-          "url": "https://x.com/search?q=%23rutoattheg20"
-        },
-        {
-          "name": "jetbet",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=jetbet"
-        },
-        {
-          "name": "govbarasa protects heritage",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=govbarasa%20protects%20heritage"
-        },
-        {
-          "name": "access to health data",
-          "tweet_count": 1333,
-          "url": "https://x.com/search?q=access%20to%20health%20data"
-        },
-        {
-          "name": "kenrail towers",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=kenrail%20towers"
-        },
-        {
-          "name": "Miami",
-          "tweet_count": 250474,
-          "url": "https://x.com/search?q=Miami"
-        },
-        {
-          "name": "wsr shines atg20",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=wsr%20shines%20atg20"
-        },
-        {
-          "name": "ni william",
-          "tweet_count": 1215,
-          "url": "https://x.com/search?q=ni%20william"
-        },
-        {
-          "name": "kenya shines globally",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=kenya%20shines%20globally"
-        },
-        {
-          "name": "Trump",
-          "tweet_count": 1401927,
-          "url": "https://x.com/search?q=Trump"
-        },
-        {
-          "name": "ruto leads",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=ruto%20leads"
+          "url": "https://x.com/search?q=%23WhereStarsCallHome"
         }
       ]
     },
@@ -1710,104 +1480,104 @@
       "country_code": "ZA",
       "trends": [
         {
-          "name": "Brandy",
-          "tweet_count": 13190,
-          "url": "https://x.com/search?q=Brandy"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "South Africa",
-          "tweet_count": 66787,
-          "url": "https://x.com/search?q=South%20Africa"
+          "name": "AGOA",
+          "tweet_count": 5869,
+          "url": "https://x.com/search?q=AGOA"
         },
         {
-          "name": "South Africa",
-          "tweet_count": 66787,
-          "url": "https://x.com/search?q=South%20Africa"
-        },
-        {
-          "name": "#CoronaSunsets",
+          "name": "#OTT4Me",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23CoronaSunsets"
+          "url": "https://x.com/search?q=%23OTT4Me"
+        },
+        {
+          "name": "Afriforum",
+          "tweet_count": 5748,
+          "url": "https://x.com/search?q=Afriforum"
+        },
+        {
+          "name": "Ukhozi",
+          "tweet_count": 2000,
+          "url": "https://x.com/search?q=Ukhozi"
+        },
+        {
+          "name": "Cuba",
+          "tweet_count": 1150546,
+          "url": "https://x.com/search?q=Cuba"
+        },
+        {
+          "name": "King Misuzulu",
+          "tweet_count": 1504,
+          "url": "https://x.com/search?q=King%20Misuzulu"
+        },
+        {
+          "name": "Queen Ntokozo",
+          "tweet_count": 1571,
+          "url": "https://x.com/search?q=Queen%20Ntokozo"
+        },
+        {
+          "name": "#TheLiberationMovieSA",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23TheLiberationMovieSA"
+        },
+        {
+          "name": "#nyewithtelkom",
+          "tweet_count": 1788,
+          "url": "https://x.com/search?q=%23nyewithtelkom"
+        },
+        {
+          "name": "#PossibleBeginsHere",
+          "tweet_count": 1013,
+          "url": "https://x.com/search?q=%23PossibleBeginsHere"
+        },
+        {
+          "name": "DJ Zinhle",
+          "tweet_count": 1620,
+          "url": "https://x.com/search?q=DJ%20Zinhle"
+        },
+        {
+          "name": "#ItsGoTyme",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23ItsGoTyme"
+        },
+        {
+          "name": "Prince Lungelo",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Prince%20Lungelo"
+        },
+        {
+          "name": "Dobsonville",
+          "tweet_count": 2938,
+          "url": "https://x.com/search?q=Dobsonville"
+        },
+        {
+          "name": "Brown Mogotsi",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Brown%20Mogotsi"
+        },
+        {
+          "name": "Secunda",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Secunda"
         },
         {
           "name": "Trump",
-          "tweet_count": 1401927,
+          "tweet_count": 1434558,
           "url": "https://x.com/search?q=Trump"
         },
         {
-          "name": "Kehlani",
-          "tweet_count": 2660,
-          "url": "https://x.com/search?q=Kehlani"
+          "name": "Goodbye 2026",
+          "tweet_count": 89789,
+          "url": "https://x.com/search?q=Goodbye%202026"
         },
         {
-          "name": "#hwbtwt",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23hwbtwt"
-        },
-        {
-          "name": "TS Galaxy",
-          "tweet_count": 1935,
-          "url": "https://x.com/search?q=TS%20Galaxy"
-        },
-        {
-          "name": "#LoveDialdirect",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23LoveDialdirect"
-        },
-        {
-          "name": "#hollychristmas",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23hollychristmas"
-        },
-        {
-          "name": "#DatanairePayday",
-          "tweet_count": 2343,
-          "url": "https://x.com/search?q=%23DatanairePayday"
-        },
-        {
-          "name": "Lula",
-          "tweet_count": 380696,
-          "url": "https://x.com/search?q=Lula"
-        },
-        {
-          "name": "chislett",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=chislett"
-        },
-        {
-          "name": "Doomsday",
-          "tweet_count": 677075,
-          "url": "https://x.com/search?q=Doomsday"
-        },
-        {
-          "name": "canal walk",
-          "tweet_count": 1084,
-          "url": "https://x.com/search?q=canal%20walk"
-        },
-        {
-          "name": "Da Cruz",
-          "tweet_count": 5317,
-          "url": "https://x.com/search?q=Da%20Cruz"
-        },
-        {
-          "name": "Cherki",
-          "tweet_count": 24863,
-          "url": "https://x.com/search?q=Cherki"
-        },
-        {
-          "name": "wedge up and lime",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=wedge%20up%20and%20lime"
-        },
-        {
-          "name": "LetsDoSummer",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=LetsDoSummer"
-        },
-        {
-          "name": "Kaizer Chiefs",
-          "tweet_count": 6484,
-          "url": "https://x.com/search?q=Kaizer%20Chiefs"
+          "name": "Dinangwe",
+          "tweet_count": 1852,
+          "url": "https://x.com/search?q=Dinangwe"
         }
       ]
     },
@@ -1817,104 +1587,104 @@
       "country_code": "SA",
       "trends": [
         {
-          "name": "#قمه_العشرين_في_السعوديه_2030",
-          "tweet_count": 3749,
-          "url": "https://x.com/search?q=%23%D9%82%D9%85%D9%87_%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%87_2030"
+          "name": "#يوم_الجمعه",
+          "tweet_count": 2518,
+          "url": "https://x.com/search?q=%23%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%87"
         },
         {
-          "name": "#كلمه_ولو_جبرخاطرر",
+          "name": "محمد",
+          "tweet_count": 359409,
+          "url": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D8%AF"
+        },
+        {
+          "name": "#الصلاه_علي_النبي_تفرج_الهم",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D9%83%D9%84%D9%85%D9%87_%D9%88%D9%84%D9%88_%D8%AC%D8%A8%D8%B1%D8%AE%D8%A7%D8%B7%D8%B1%D8%B1"
+          "url": "https://x.com/search?q=%23%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D9%87_%D8%B9%D9%84%D9%8A_%D8%A7%D9%84%D9%86%D8%A8%D9%8A_%D8%AA%D9%81%D8%B1%D8%AC_%D8%A7%D9%84%D9%87%D9%85"
         },
         {
-          "name": "#٢٠٣٠_بلا_نقاب77",
+          "name": "#امواتكم_يفرحون_بالدعاء_لهم",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D9%A2%D9%A0%D9%A3%D9%A0_%D8%A8%D9%84%D8%A7_%D9%86%D9%82%D8%A7%D8%A877"
+          "url": "https://x.com/search?q=%23%D8%A7%D9%85%D9%88%D8%A7%D8%AA%D9%83%D9%85_%D9%8A%D9%81%D8%B1%D8%AD%D9%88%D9%86_%D8%A8%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1_%D9%84%D9%87%D9%85"
         },
         {
-          "name": "#كلام_من_القلب",
-          "tweet_count": 1284,
-          "url": "https://x.com/search?q=%23%D9%83%D9%84%D8%A7%D9%85_%D9%85%D9%86_%D8%A7%D9%84%D9%82%D9%84%D8%A8"
-        },
-        {
-          "name": "#نبدا_الرقميه",
+          "name": "علي النبي",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D9%86%D8%A8%D8%AF%D8%A7_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D9%87"
+          "url": "https://x.com/search?q=%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A"
         },
         {
-          "name": "المره الثانيه",
-          "tweet_count": 8757,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%85%D8%B1%D9%87%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D9%87"
-        },
-        {
-          "name": "ريان شرقي",
+          "name": "#جمعه_مباركه",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%B1%D9%8A%D8%A7%D9%86%20%D8%B4%D8%B1%D9%82%D9%8A"
+          "url": "https://x.com/search?q=%23%D8%AC%D9%85%D8%B9%D9%87_%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%87"
         },
         {
-          "name": "المحافظ المداره",
+          "name": "سلم علي",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D9%87"
+          "url": "https://x.com/search?q=%D8%B3%D9%84%D9%85%20%D8%B9%D9%84%D9%8A"
         },
         {
-          "name": "ايفان توني",
-          "tweet_count": 4200,
-          "url": "https://x.com/search?q=%D8%A7%D9%8A%D9%81%D8%A7%D9%86%20%D8%AA%D9%88%D9%86%D9%8A"
-        },
-        {
-          "name": "غانم",
-          "tweet_count": 3424,
-          "url": "https://x.com/search?q=%D8%BA%D8%A7%D9%86%D9%85"
-        },
-        {
-          "name": "والبحرين",
-          "tweet_count": 35472,
-          "url": "https://x.com/search?q=%D9%88%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86"
-        },
-        {
-          "name": "سيدي محمد بن سلمان",
-          "tweet_count": 1836,
-          "url": "https://x.com/search?q=%D8%B3%D9%8A%D8%AF%D9%8A%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%B3%D9%84%D9%85%D8%A7%D9%86"
-        },
-        {
-          "name": "كاس ملك",
-          "tweet_count": 3319,
-          "url": "https://x.com/search?q=%D9%83%D8%A7%D8%B3%20%D9%85%D9%84%D9%83"
-        },
-        {
-          "name": "16 ديسمبر",
-          "tweet_count": 2400,
-          "url": "https://x.com/search?q=16%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1"
-        },
-        {
-          "name": "تولي الحكم",
+          "name": "اليوم الفضيل",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%AA%D9%88%D9%84%D9%8A%20%D8%A7%D9%84%D8%AD%D9%83%D9%85"
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%81%D8%B6%D9%8A%D9%84"
         },
         {
-          "name": "فاز الاهلي",
-          "tweet_count": 1593,
-          "url": "https://x.com/search?q=%D9%81%D8%A7%D8%B2%20%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A"
-        },
-        {
-          "name": "المحافل الدوليه",
+          "name": "ماهر المعيقلي",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D9%84%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D9%87"
+          "url": "https://x.com/search?q=%D9%85%D8%A7%D9%87%D8%B1%20%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D9%82%D9%84%D9%8A"
         },
         {
-          "name": "#نساء_تعز",
+          "name": "#صلوا_عليه_وسلموا_تسليما_صلي",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D9%86%D8%B3%D8%A7%D8%A1_%D8%AA%D8%B9%D8%B2"
+          "url": "https://x.com/search?q=%23%D8%B5%D9%84%D9%88%D8%A7_%D8%B9%D9%84%D9%8A%D9%87_%D9%88%D8%B3%D9%84%D9%85%D9%88%D8%A7_%D8%AA%D8%B3%D9%84%D9%8A%D9%85%D8%A7_%D8%B5%D9%84%D9%8A"
         },
         {
-          "name": "#معتقلات_المنازل77",
-          "tweet_count": 1106,
-          "url": "https://x.com/search?q=%23%D9%85%D8%B9%D8%AA%D9%82%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%8477"
-        },
-        {
-          "name": "#شاعر_الرايه",
+          "name": "نور مابين الجمعتين",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%D8%B4%D8%A7%D8%B9%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D9%87"
+          "url": "https://x.com/search?q=%D9%86%D9%88%D8%B1%20%D9%85%D8%A7%D8%A8%D9%8A%D9%86%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%AA%D9%8A%D9%86"
+        },
+        {
+          "name": "صالح الاعمال",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B5%D8%A7%D9%84%D8%AD%20%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84"
+        },
+        {
+          "name": "اليوم المبارك",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83"
+        },
+        {
+          "name": "براس السنه",
+          "tweet_count": 1501,
+          "url": "https://x.com/search?q=%D8%A8%D8%B1%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D9%87"
+        },
+        {
+          "name": "علي الحبيب",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8"
+        },
+        {
+          "name": "علي ابراهيم",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%B9%D9%84%D9%8A%20%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85"
+        },
+        {
+          "name": "نور دايم",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D9%86%D9%88%D8%B1%20%D8%AF%D8%A7%D9%8A%D9%85"
+        },
+        {
+          "name": "اليوم الوطني",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A"
+        },
+        {
+          "name": "1 يناير 2027",
+          "tweet_count": 2897,
+          "url": "https://x.com/search?q=1%20%D9%8A%D9%86%D8%A7%D9%8A%D8%B1%202027"
+        },
+        {
+          "name": "حميد مجيد",
+          "tweet_count": 3528,
+          "url": "https://x.com/search?q=%D8%AD%D9%85%D9%8A%D8%AF%20%D9%85%D8%AC%D9%8A%D8%AF"
         }
       ]
     },
@@ -1924,104 +1694,104 @@
       "country_code": "IN",
       "trends": [
         {
-          "name": "#VijayDiwas",
+          "name": "#GoaRocks",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23VijayDiwas"
+          "url": "https://x.com/search?q=%23GoaRocks"
         },
         {
-          "name": "गणपति बप्पा",
-          "tweet_count": 2102,
-          "url": "https://x.com/search?q=%E0%A4%97%E0%A4%A3%E0%A4%AA%E0%A4%A4%E0%A4%BF%20%E0%A4%AC%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%BE"
-        },
-        {
-          "name": "भारतीय सेना",
-          "tweet_count": 1112,
-          "url": "https://x.com/search?q=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%B8%E0%A5%87%E0%A4%A8%E0%A4%BE"
-        },
-        {
-          "name": "#GodMorningWednesday",
+          "name": "#HBDSuhelBoss",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23GodMorningWednesday"
+          "url": "https://x.com/search?q=%23HBDSuhelBoss"
         },
         {
-          "name": "#FreeEyeCamp",
+          "name": "#हैप्पी_बर्थडे_सुहेल",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23FreeEyeCamp"
+          "url": "https://x.com/search?q=%23%E0%A4%B9%E0%A5%88%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A5%80_%E0%A4%AC%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%A1%E0%A5%87_%E0%A4%B8%E0%A5%81%E0%A4%B9%E0%A5%87%E0%A4%B2"
         },
         {
-          "name": "#विजय_दिवस",
+          "name": "#जन्मदिन_मुबारक_सुहेल",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A4%AF_%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%B8"
+          "url": "https://x.com/search?q=%23%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A4%BF%E0%A4%A8_%E0%A4%AE%E0%A5%81%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95_%E0%A4%B8%E0%A5%81%E0%A4%B9%E0%A5%87%E0%A4%B2"
         },
         {
-          "name": "Rotten Tomatoes",
-          "tweet_count": 28500,
-          "url": "https://x.com/search?q=Rotten%20Tomatoes"
+          "name": "#LoveAndWar",
+          "tweet_count": 1652,
+          "url": "https://x.com/search?q=%23LoveAndWar"
         },
         {
-          "name": "पाक युद्ध",
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "YOU CAN IMAGINE",
+          "tweet_count": 43039,
+          "url": "https://x.com/search?q=YOU%20CAN%20IMAGINE"
+        },
+        {
+          "name": "joonie",
+          "tweet_count": 4023,
+          "url": "https://x.com/search?q=joonie"
+        },
+        {
+          "name": "उत्तम स्वास्थ्य",
+          "tweet_count": 8065,
+          "url": "https://x.com/search?q=%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%AE%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF"
+        },
+        {
+          "name": "सुहेल बॉस",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%AA%E0%A4%BE%E0%A4%95%20%E0%A4%AF%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7"
+          "url": "https://x.com/search?q=%E0%A4%B8%E0%A5%81%E0%A4%B9%E0%A5%87%E0%A4%B2%20%E0%A4%AC%E0%A5%89%E0%A4%B8"
         },
         {
-          "name": "भगवान श्री गणेश",
+          "name": "Chris Jordan",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6"
+          "url": "https://x.com/search?q=Chris%20Jordan"
         },
         {
-          "name": "भगवान गणेश",
+          "name": "Goa Tourism",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%BE%E0%A4%A8%20%E0%A4%97%E0%A4%A3%E0%A5%87%E0%A4%B6"
+          "url": "https://x.com/search?q=Goa%20Tourism"
         },
         {
-          "name": "भारतीय सशस्त्र",
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
+        },
+        {
+          "name": "पुरानी सरकार",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%B8%E0%A4%B6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0"
+          "url": "https://x.com/search?q=%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A5%80%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0"
         },
         {
-          "name": "#1971War",
+          "name": "Sydney Sixers",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%231971War"
+          "url": "https://x.com/search?q=Sydney%20Sixers"
         },
         {
-          "name": "मंगल मूर्ति",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%AE%E0%A4%82%E0%A4%97%E0%A4%B2%20%E0%A4%AE%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF"
+          "name": "QAZI NEEDS BETTER TEAM",
+          "tweet_count": 3891,
+          "url": "https://x.com/search?q=QAZI%20NEEDS%20BETTER%20TEAM"
         },
         {
-          "name": "परमवीर चक्र",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%AA%E0%A4%B0%E0%A4%AE%E0%A4%B5%E0%A5%80%E0%A4%B0%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0"
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
         },
         {
-          "name": "Cancelo",
-          "tweet_count": 43354,
-          "url": "https://x.com/search?q=Cancelo"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "QAZI SLAYED MEDIA ROUND",
-          "tweet_count": 24203,
-          "url": "https://x.com/search?q=QAZI%20SLAYED%20MEDIA%20ROUND"
+          "name": "Ranbir Kapoor",
+          "tweet_count": 1540,
+          "url": "https://x.com/search?q=Ranbir%20Kapoor"
         },
         {
-          "name": "एकता कपूर",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%E0%A4%8F%E0%A4%95%E0%A4%A4%E0%A4%BE%20%E0%A4%95%E0%A4%AA%E0%A5%82%E0%A4%B0"
-        },
-        {
-          "name": "Chhattisgarh",
-          "tweet_count": 20182,
-          "url": "https://x.com/search?q=Chhattisgarh"
-        },
-        {
-          "name": "Livingstone",
-          "tweet_count": 7978,
-          "url": "https://x.com/search?q=Livingstone"
-        },
-        {
-          "name": "Dune 3",
-          "tweet_count": 27036,
-          "url": "https://x.com/search?q=Dune%203"
+          "name": "Renegades",
+          "tweet_count": 1231,
+          "url": "https://x.com/search?q=Renegades"
         }
       ]
     },
@@ -2031,104 +1801,104 @@
       "country_code": "JP",
       "trends": [
         {
-          "name": "#ウエルシアからのクリスマス",
-          "tweet_count": 5122,
-          "url": "https://x.com/search?q=%23%E3%82%A6%E3%82%A8%E3%83%AB%E3%82%B7%E3%82%A2%E3%81%8B%E3%82%89%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9"
+          "name": "#格付けチェック",
+          "tweet_count": 38393,
+          "url": "https://x.com/search?q=%23%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF"
         },
         {
-          "name": "#サンタさんに一言",
+          "name": "#星野リゾート旅みくじ",
+          "tweet_count": 15673,
+          "url": "https://x.com/search?q=%23%E6%98%9F%E9%87%8E%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E6%97%85%E3%81%BF%E3%81%8F%E3%81%98"
+        },
+        {
+          "name": "開運のカギ",
+          "tweet_count": 15118,
+          "url": "https://x.com/search?q=%E9%96%8B%E9%81%8B%E3%81%AE%E3%82%AB%E3%82%AE"
+        },
+        {
+          "name": "新年の運だめし",
+          "tweet_count": 22557,
+          "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E3%81%A0%E3%82%81%E3%81%97"
+        },
+        {
+          "name": "#アメリカ横断ウルトラクイズ",
+          "tweet_count": 33928,
+          "url": "https://x.com/search?q=%23%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA"
+        },
+        {
+          "name": "DAIGO",
+          "tweet_count": 17321,
+          "url": "https://x.com/search?q=DAIGO"
+        },
+        {
+          "name": "#バナナサンド",
+          "tweet_count": 12009,
+          "url": "https://x.com/search?q=%23%E3%83%90%E3%83%8A%E3%83%8A%E3%82%B5%E3%83%B3%E3%83%89"
+        },
+        {
+          "name": "GACKT様",
+          "tweet_count": 7210,
+          "url": "https://x.com/search?q=GACKT%E6%A7%98"
+        },
+        {
+          "name": "#スマ格",
+          "tweet_count": 2785,
+          "url": "https://x.com/search?q=%23%E3%82%B9%E3%83%9E%E6%A0%BC"
+        },
+        {
+          "name": "新年早々",
+          "tweet_count": 358072,
+          "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E6%97%A9%E3%80%85"
+        },
+        {
+          "name": "新年の運試し",
+          "tweet_count": 193798,
+          "url": "https://x.com/search?q=%E6%96%B0%E5%B9%B4%E3%81%AE%E9%81%8B%E8%A9%A6%E3%81%97"
+        },
+        {
+          "name": "弦楽オーケストラ",
+          "tweet_count": 1738,
+          "url": "https://x.com/search?q=%E5%BC%A6%E6%A5%BD%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9"
+        },
+        {
+          "name": "ダメンジャーズ",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93%E3%81%AB%E4%B8%80%E8%A8%80"
+          "url": "https://x.com/search?q=%E3%83%80%E3%83%A1%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA"
         },
         {
-          "name": "#女皇の招集令",
-          "tweet_count": 1562,
-          "url": "https://x.com/search?q=%23%E5%A5%B3%E7%9A%87%E3%81%AE%E6%8B%9B%E9%9B%86%E4%BB%A4"
+          "name": "ハモリ我慢",
+          "tweet_count": 8682,
+          "url": "https://x.com/search?q=%E3%83%8F%E3%83%A2%E3%83%AA%E6%88%91%E6%85%A2"
         },
         {
-          "name": "#第2弾オニオングラタン風グラコロ発売",
-          "tweet_count": 6929,
-          "url": "https://x.com/search?q=%23%E7%AC%AC2%E5%BC%BE%E3%82%AA%E3%83%8B%E3%82%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%BF%E3%83%B3%E9%A2%A8%E3%82%B0%E3%83%A9%E3%82%B3%E3%83%AD%E7%99%BA%E5%A3%B2"
-        },
-        {
-          "name": "りくりゅう",
-          "tweet_count": 13359,
-          "url": "https://x.com/search?q=%E3%82%8A%E3%81%8F%E3%82%8A%E3%82%85%E3%81%86"
-        },
-        {
-          "name": "#ネピアの大感謝祭2026",
+          "name": "ダンシング獅子舞",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%E3%83%8D%E3%83%94%E3%82%A2%E3%81%AE%E5%A4%A7%E6%84%9F%E8%AC%9D%E7%A5%AD2026"
+          "url": "https://x.com/search?q=%E3%83%80%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0%E7%8D%85%E5%AD%90%E8%88%9E"
         },
         {
-          "name": "シュレッダー",
-          "tweet_count": 2676,
-          "url": "https://x.com/search?q=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%83%80%E3%83%BC"
+          "name": "どろんこクイズ",
+          "tweet_count": 1096,
+          "url": "https://x.com/search?q=%E3%81%A9%E3%82%8D%E3%82%93%E3%81%93%E3%82%AF%E3%82%A4%E3%82%BA"
         },
         {
-          "name": "Steamリプレイ",
-          "tweet_count": 4660,
-          "url": "https://x.com/search?q=Steam%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4"
+          "name": "正月早々",
+          "tweet_count": 21729,
+          "url": "https://x.com/search?q=%E6%AD%A3%E6%9C%88%E6%97%A9%E3%80%85"
         },
         {
-          "name": "週の真ん中",
-          "tweet_count": 4145,
-          "url": "https://x.com/search?q=%E9%80%B1%E3%81%AE%E7%9C%9F%E3%82%93%E4%B8%AD"
+          "name": "吉兆全開",
+          "tweet_count": 15881,
+          "url": "https://x.com/search?q=%E5%90%89%E5%85%86%E5%85%A8%E9%96%8B"
         },
         {
-          "name": "電話創業の日",
-          "tweet_count": 4144,
-          "url": "https://x.com/search?q=%E9%9B%BB%E8%A9%B1%E5%89%B5%E6%A5%AD%E3%81%AE%E6%97%A5"
+          "name": "高校生の方",
+          "tweet_count": 2561,
+          "url": "https://x.com/search?q=%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%AE%E6%96%B9"
         },
         {
-          "name": "自由の女神",
-          "tweet_count": 4145,
-          "url": "https://x.com/search?q=%E8%87%AA%E7%94%B1%E3%81%AE%E5%A5%B3%E7%A5%9E"
-        },
-        {
-          "name": "最強開運日",
-          "tweet_count": 10537,
-          "url": "https://x.com/search?q=%E6%9C%80%E5%BC%B7%E9%96%8B%E9%81%8B%E6%97%A5"
-        },
-        {
-          "name": "原神メンテ",
-          "tweet_count": 4472,
-          "url": "https://x.com/search?q=%E5%8E%9F%E7%A5%9E%E3%83%A1%E3%83%B3%E3%83%86"
-        },
-        {
-          "name": "一粒万倍日",
-          "tweet_count": 37353,
-          "url": "https://x.com/search?q=%E4%B8%80%E7%B2%92%E4%B8%87%E5%80%8D%E6%97%A5"
-        },
-        {
-          "name": "カナリィ",
-          "tweet_count": 1209,
-          "url": "https://x.com/search?q=%E3%82%AB%E3%83%8A%E3%83%AA%E3%82%A3"
-        },
-        {
-          "name": "紙の記念日",
-          "tweet_count": 4144,
-          "url": "https://x.com/search?q=%E7%B4%99%E3%81%AE%E8%A8%98%E5%BF%B5%E6%97%A5"
-        },
-        {
-          "name": "蒸し大豆",
-          "tweet_count": 4367,
-          "url": "https://x.com/search?q=%E8%92%B8%E3%81%97%E5%A4%A7%E8%B1%86"
-        },
-        {
-          "name": "原神アプデ",
-          "tweet_count": 5982,
-          "url": "https://x.com/search?q=%E5%8E%9F%E7%A5%9E%E3%82%A2%E3%83%97%E3%83%87"
-        },
-        {
-          "name": "最強運気",
-          "tweet_count": 4609,
-          "url": "https://x.com/search?q=%E6%9C%80%E5%BC%B7%E9%81%8B%E6%B0%97"
-        },
-        {
-          "name": "ルール破り",
-          "tweet_count": 5865,
-          "url": "https://x.com/search?q=%E3%83%AB%E3%83%BC%E3%83%AB%E7%A0%B4%E3%82%8A"
+          "name": "赤瓦の集落",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%E8%B5%A4%E7%93%A6%E3%81%AE%E9%9B%86%E8%90%BD"
         }
       ]
     },
@@ -2138,104 +1908,104 @@
       "country_code": "KR",
       "trends": [
         {
-          "name": "둠스데이",
-          "tweet_count": 4181,
-          "url": "https://x.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
+          "name": "새해 첫날",
+          "tweet_count": 10074,
+          "url": "https://x.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
         },
         {
-          "name": "#ThinkOfEternity",
-          "tweet_count": 7487,
-          "url": "https://x.com/search?q=%23ThinkOfEternity"
+          "name": "#SuperHistoricStorm",
+          "tweet_count": 15736,
+          "url": "https://x.com/search?q=%23SuperHistoricStorm"
         },
         {
-          "name": "유우시온",
-          "tweet_count": 4157,
-          "url": "https://x.com/search?q=%EC%9C%A0%EC%9A%B0%EC%8B%9C%EC%98%A8"
+          "name": "#새해_트친소",
+          "tweet_count": 6391,
+          "url": "https://x.com/search?q=%23%EC%83%88%ED%95%B4_%ED%8A%B8%EC%B9%9C%EC%86%8C"
         },
         {
-          "name": "꼬들 1810",
+          "name": "#포켓몬오미쿠지",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EA%BC%AC%EB%93%A4%201810"
+          "url": "https://x.com/search?q=%23%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%98%A4%EB%AF%B8%EC%BF%A0%EC%A7%80"
         },
         {
-          "name": "모두의 AI",
+          "name": "예쁜 나이",
+          "tweet_count": 7034,
+          "url": "https://x.com/search?q=%EC%98%88%EC%81%9C%20%EB%82%98%EC%9D%B4"
+        },
+        {
+          "name": "이트친과 영혼",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EB%AA%A8%EB%91%90%EC%9D%98%20AI"
+          "url": "https://x.com/search?q=%EC%9D%B4%ED%8A%B8%EC%B9%9C%EA%B3%BC%20%EC%98%81%ED%98%BC"
         },
         {
-          "name": "아시아나",
-          "tweet_count": 2509,
-          "url": "https://x.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98"
-        },
-        {
-          "name": "네이버 버드",
+          "name": "순수체급 이트친",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EB%B2%84%EB%93%9C"
+          "url": "https://x.com/search?q=%EC%88%9C%EC%88%98%EC%B2%B4%EA%B8%89%20%EC%9D%B4%ED%8A%B8%EC%B9%9C"
         },
         {
-          "name": "#동의안한성관계는_범죄다",
-          "tweet_count": 10323,
-          "url": "https://x.com/search?q=%23%EB%8F%99%EC%9D%98%EC%95%88%ED%95%9C%EC%84%B1%EA%B4%80%EA%B3%84%EB%8A%94_%EB%B2%94%EC%A3%84%EB%8B%A4"
-        },
-        {
-          "name": "#HAPPY_XIADAY",
-          "tweet_count": 4472,
-          "url": "https://x.com/search?q=%23HAPPY_XIADAY"
-        },
-        {
-          "name": "#저항아닌_동의기준",
-          "tweet_count": 10240,
-          "url": "https://x.com/search?q=%23%EC%A0%80%ED%95%AD%EC%95%84%EB%8B%8C_%EB%8F%99%EC%9D%98%EA%B8%B0%EC%A4%80"
-        },
-        {
-          "name": "실버팰리스",
-          "tweet_count": 5769,
-          "url": "https://x.com/search?q=%EC%8B%A4%EB%B2%84%ED%8C%B0%EB%A6%AC%EC%8A%A4"
-        },
-        {
-          "name": "엔비디아",
+          "name": "서로 트친",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84"
+          "url": "https://x.com/search?q=%EC%84%9C%EB%A1%9C%20%ED%8A%B8%EC%B9%9C"
         },
         {
-          "name": "남대문시장",
+          "name": "새해 기념",
+          "tweet_count": 25349,
+          "url": "https://x.com/search?q=%EC%83%88%ED%95%B4%20%EA%B8%B0%EB%85%90"
+        },
+        {
+          "name": "유니 오하",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5"
+          "url": "https://x.com/search?q=%EC%9C%A0%EB%8B%88%20%EC%98%A4%ED%95%98"
         },
         {
-          "name": "#문대야생일축하해",
+          "name": "부키도 새해",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23%EB%AC%B8%EB%8C%80%EC%95%BC%EC%83%9D%EC%9D%BC%EC%B6%95%ED%95%98%ED%95%B4"
+          "url": "https://x.com/search?q=%EB%B6%80%ED%82%A4%EB%8F%84%20%EC%83%88%ED%95%B4"
         },
         {
-          "name": "꼬들 1809",
+          "name": "새해 선물",
+          "tweet_count": 3118,
+          "url": "https://x.com/search?q=%EC%83%88%ED%95%B4%20%EC%84%A0%EB%AC%BC"
+        },
+        {
+          "name": "새해맞이",
+          "tweet_count": 17165,
+          "url": "https://x.com/search?q=%EC%83%88%ED%95%B4%EB%A7%9E%EC%9D%B4"
+        },
+        {
+          "name": "#그림러_X친소",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EA%BC%AC%EB%93%A4%201809"
+          "url": "https://x.com/search?q=%23%EA%B7%B8%EB%A6%BC%EB%9F%AC_X%EC%B9%9C%EC%86%8C"
         },
         {
-          "name": "동의기준즉시입법",
-          "tweet_count": 4145,
-          "url": "https://x.com/search?q=%EB%8F%99%EC%9D%98%EA%B8%B0%EC%A4%80%EC%A6%89%EC%8B%9C%EC%9E%85%EB%B2%95"
-        },
-        {
-          "name": "보이스키링",
-          "tweet_count": 4145,
-          "url": "https://x.com/search?q=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%82%A4%EB%A7%81"
-        },
-        {
-          "name": "주의 중간",
+          "name": "랄프로렌",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%EC%A3%BC%EC%9D%98%20%EC%A4%91%EA%B0%84"
+          "url": "https://x.com/search?q=%EB%9E%84%ED%94%84%EB%A1%9C%EB%A0%8C"
         },
         {
-          "name": "성적자기결정권침해",
-          "tweet_count": 4141,
-          "url": "https://x.com/search?q=%EC%84%B1%EC%A0%81%EC%9E%90%EA%B8%B0%EA%B2%B0%EC%A0%95%EA%B6%8C%EC%B9%A8%ED%95%B4"
+          "name": "원태민 로이",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EC%9B%90%ED%83%9C%EB%AF%BC%20%EB%A1%9C%EC%9D%B4"
         },
         {
-          "name": "출판업계",
-          "tweet_count": 4702,
-          "url": "https://x.com/search?q=%EC%B6%9C%ED%8C%90%EC%97%85%EA%B3%84"
+          "name": "홍나현 레이몬드",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%ED%99%8D%EB%82%98%ED%98%84%20%EB%A0%88%EC%9D%B4%EB%AA%AC%EB%93%9C"
+        },
+        {
+          "name": "폴라 교환",
+          "tweet_count": 1809,
+          "url": "https://x.com/search?q=%ED%8F%B4%EB%9D%BC%20%EA%B5%90%ED%99%98"
+        },
+        {
+          "name": "도현선배",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EB%8F%84%ED%98%84%EC%84%A0%EB%B0%B0"
+        },
+        {
+          "name": "스물다섯살",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%EC%8A%A4%EB%AC%BC%EB%8B%A4%EC%84%AF%EC%82%B4"
         }
       ]
     },
@@ -2245,104 +2015,104 @@
       "country_code": "PH",
       "trends": [
         {
-          "name": "RASHEA UNANG pHIRITo",
-          "tweet_count": 21637,
-          "url": "https://x.com/search?q=RASHEA%20UNANG%20pHIRITo"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "CUPIDS ALWAYS TUES JEOLEE",
-          "tweet_count": 33061,
-          "url": "https://x.com/search?q=CUPIDS%20ALWAYS%20TUES%20JEOLEE"
+          "name": "OH MY GAN ITS SHEA",
+          "tweet_count": 1455,
+          "url": "https://x.com/search?q=OH%20MY%20GAN%20ITS%20SHEA"
         },
         {
-          "name": "WE GoTUEr BACK JEO",
-          "tweet_count": 16568,
-          "url": "https://x.com/search?q=WE%20GoTUEr%20BACK%20JEO"
+          "name": "TWOosing YOU RASHEA",
+          "tweet_count": 1465,
+          "url": "https://x.com/search?q=TWOosing%20YOU%20RASHEA"
         },
         {
-          "name": "#PinoyBigBoycottDay24",
-          "tweet_count": 11538,
-          "url": "https://x.com/search?q=%23PinoyBigBoycottDay24"
+          "name": "namjoon",
+          "tweet_count": 108009,
+          "url": "https://x.com/search?q=namjoon"
         },
         {
-          "name": "BBS PRIMO",
-          "tweet_count": 91701,
-          "url": "https://x.com/search?q=BBS%20PRIMO"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "#BBSRealtimeLivestream",
-          "tweet_count": 19012,
-          "url": "https://x.com/search?q=%23BBSRealtimeLivestream"
+          "name": "#SB19_NYEAtThe5th",
+          "tweet_count": 28918,
+          "url": "https://x.com/search?q=%23SB19_NYEAtThe5th"
         },
         {
-          "name": "#BeTransparentKapamilya",
-          "tweet_count": 6448,
-          "url": "https://x.com/search?q=%23BeTransparentKapamilya"
+          "name": "Hello 2027",
+          "tweet_count": 97715,
+          "url": "https://x.com/search?q=Hello%202027"
         },
         {
-          "name": "PBB EXTRA MANIPULATION",
-          "tweet_count": 13296,
-          "url": "https://x.com/search?q=PBB%20EXTRA%20MANIPULATION"
+          "name": "Welcome 2027",
+          "tweet_count": 126376,
+          "url": "https://x.com/search?q=Welcome%202027"
         },
         {
-          "name": "ethancredible icct day",
-          "tweet_count": 11244,
-          "url": "https://x.com/search?q=ethancredible%20icct%20day"
+          "name": "ethan idolpick breillboard",
+          "tweet_count": 1590,
+          "url": "https://x.com/search?q=ethan%20idolpick%20breillboard"
         },
         {
-          "name": "#HearUsOutDominos",
-          "tweet_count": 8492,
-          "url": "https://x.com/search?q=%23HearUsOutDominos"
+          "name": "#EUGENE",
+          "tweet_count": 4624,
+          "url": "https://x.com/search?q=%23EUGENE"
         },
         {
-          "name": "ANG TUEhimik NI GEHLEE",
-          "tweet_count": 26225,
-          "url": "https://x.com/search?q=ANG%20TUEhimik%20NI%20GEHLEE"
+          "name": "#NasaanSiGehlee",
+          "tweet_count": 12871,
+          "url": "https://x.com/search?q=%23NasaanSiGehlee"
         },
         {
-          "name": "#imixueethan",
-          "tweet_count": 8876,
-          "url": "https://x.com/search?q=%23imixueethan"
+          "name": "#ICONSIAMxLingOrm2027",
+          "tweet_count": 763429,
+          "url": "https://x.com/search?q=%23ICONSIAMxLingOrm2027"
         },
         {
-          "name": "makinig kayo gma",
-          "tweet_count": 2563,
-          "url": "https://x.com/search?q=makinig%20kayo%20gma"
+          "name": "wonwoo",
+          "tweet_count": 90623,
+          "url": "https://x.com/search?q=wonwoo"
         },
         {
-          "name": "sixtraordinary day for jeo",
-          "tweet_count": 6362,
-          "url": "https://x.com/search?q=sixtraordinary%20day%20for%20jeo"
+          "name": "dustbia wrapped 2026",
+          "tweet_count": 7605,
+          "url": "https://x.com/search?q=dustbia%20wrapped%202026"
         },
         {
-          "name": "APERFECT MARRIAGE SCREENING",
-          "tweet_count": 31869,
-          "url": "https://x.com/search?q=APERFECT%20MARRIAGE%20SCREENING"
+          "name": "AKIN YAN",
+          "tweet_count": 25334,
+          "url": "https://x.com/search?q=AKIN%20YAN"
         },
         {
-          "name": "jeolee our sweet comfort",
-          "tweet_count": 1652,
-          "url": "https://x.com/search?q=jeolee%20our%20sweet%20comfort"
+          "name": "#CTWxTheeWave",
+          "tweet_count": 19601,
+          "url": "https://x.com/search?q=%23CTWxTheeWave"
         },
         {
-          "name": "KAI ON A MARVEL MISSION",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=KAI%20ON%20A%20MARVEL%20MISSION"
+          "name": "Cheers to 2027",
+          "tweet_count": 13179,
+          "url": "https://x.com/search?q=Cheers%20to%202027"
         },
         {
-          "name": "AMD FULL TRAILER OUT",
-          "tweet_count": 9019,
-          "url": "https://x.com/search?q=AMD%20FULL%20TRAILER%20OUT"
+          "name": "Goodbye 2026",
+          "tweet_count": 89767,
+          "url": "https://x.com/search?q=Goodbye%202026"
         },
         {
-          "name": "sevenights til jeoday",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=sevenights%20til%20jeoday"
+          "name": "Bangkok",
+          "tweet_count": 2219610,
+          "url": "https://x.com/search?q=Bangkok"
         },
         {
-          "name": "dustin in bench guada",
-          "tweet_count": 5903,
-          "url": "https://x.com/search?q=dustin%20in%20bench%20guada"
+          "name": "Our Forever WINTER Star",
+          "tweet_count": 31189,
+          "url": "https://x.com/search?q=Our%20Forever%20WINTER%20Star"
         }
       ]
     },
@@ -2352,79 +2122,99 @@
       "country_code": "ID",
       "trends": [
         {
-          "name": "#ShopeeInstantMart50Persen",
+          "name": "namjoon",
+          "tweet_count": 108009,
+          "url": "https://x.com/search?q=namjoon"
+        },
+        {
+          "name": "#EndfieldNewYearGreetings",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23ShopeeInstantMart50Persen"
+          "url": "https://x.com/search?q=%23EndfieldNewYearGreetings"
         },
         {
-          "name": "#TransformasiEkonomiDesa",
+          "name": "#ArknightsEndfield",
+          "tweet_count": 17214,
+          "url": "https://x.com/search?q=%23ArknightsEndfield"
+        },
+        {
+          "name": "#MySiblingsRomance2",
+          "tweet_count": 8389,
+          "url": "https://x.com/search?q=%23MySiblingsRomance2"
+        },
+        {
+          "name": "Yuho",
+          "tweet_count": 10387,
+          "url": "https://x.com/search?q=Yuho"
+        },
+        {
+          "name": "#Chapter32",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23TransformasiEkonomiDesa"
+          "url": "https://x.com/search?q=%23Chapter32"
         },
         {
-          "name": "Budiman Sudjatmiko",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Budiman%20Sudjatmiko"
+          "name": "Jumatan",
+          "tweet_count": 1642,
+          "url": "https://x.com/search?q=Jumatan"
         },
         {
-          "name": "Diskon 50%",
-          "tweet_count": 1230,
-          "url": "https://x.com/search?q=Diskon%2050%25"
+          "name": "Udah 2027",
+          "tweet_count": 2916,
+          "url": "https://x.com/search?q=Udah%202027"
         },
         {
-          "name": "Gratis Voucher Kalau Telat",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Gratis%20Voucher%20Kalau%20Telat"
+          "name": "#MyNewYearFortune",
+          "tweet_count": 2006,
+          "url": "https://x.com/search?q=%23MyNewYearFortune"
         },
         {
-          "name": "Liga Desa",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Liga%20Desa"
+          "name": "Mengawali 2027",
+          "tweet_count": 1738,
+          "url": "https://x.com/search?q=Mengawali%202027"
         },
         {
-          "name": "#DzolimPadaGusYaqut",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=%23DzolimPadaGusYaqut"
+          "name": "Starting 2027",
+          "tweet_count": 38257,
+          "url": "https://x.com/search?q=Starting%202027"
         },
         {
-          "name": "Diskresi Bukan Korupsi",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Diskresi%20Bukan%20Korupsi"
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
         },
         {
-          "name": "Kriminalisasi Kebijakan",
-          "tweet_count": null,
-          "url": "https://x.com/search?q=Kriminalisasi%20Kebijakan"
+          "name": "Happi",
+          "tweet_count": 10272,
+          "url": "https://x.com/search?q=Happi"
         },
         {
-          "name": "#AvengersDoomsday",
-          "tweet_count": 167402,
-          "url": "https://x.com/search?q=%23AvengersDoomsday"
+          "name": "jaehyun",
+          "tweet_count": 70272,
+          "url": "https://x.com/search?q=jaehyun"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
         },
         {
-          "name": "Trump",
-          "tweet_count": 1401927,
-          "url": "https://x.com/search?q=Trump"
+          "name": "Di 2027",
+          "tweet_count": 33320,
+          "url": "https://x.com/search?q=Di%202027"
         },
         {
-          "name": "Jaehee",
-          "tweet_count": 32497,
-          "url": "https://x.com/search?q=Jaehee"
+          "name": "#My2026onX",
+          "tweet_count": 9159,
+          "url": "https://x.com/search?q=%23My2026onX"
         },
         {
-          "name": "Dune",
-          "tweet_count": 119428,
-          "url": "https://x.com/search?q=Dune"
+          "name": "#HappyNewYear",
+          "tweet_count": 193797,
+          "url": "https://x.com/search?q=%23HappyNewYear"
         },
         {
-          "name": "Kin ID",
-          "tweet_count": 1243,
-          "url": "https://x.com/search?q=Kin%20ID"
+          "name": "#SilverPalace",
+          "tweet_count": 85798,
+          "url": "https://x.com/search?q=%23SilverPalace"
         }
       ]
     },
@@ -2434,104 +2224,104 @@
       "country_code": "AU",
       "trends": [
         {
-          "name": "Fraser Island",
-          "tweet_count": 1056,
-          "url": "https://x.com/search?q=Fraser%20Island"
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
         },
         {
-          "name": "Bondi",
-          "tweet_count": 18015,
-          "url": "https://x.com/search?q=Bondi"
+          "name": "Cuba",
+          "tweet_count": 1150546,
+          "url": "https://x.com/search?q=Cuba"
         },
         {
-          "name": "Albo",
-          "tweet_count": 14558,
-          "url": "https://x.com/search?q=Albo"
-        },
-        {
-          "name": "Putin",
-          "tweet_count": 248958,
-          "url": "https://x.com/search?q=Putin"
-        },
-        {
-          "name": "K'gari",
-          "tweet_count": 4189,
-          "url": "https://x.com/search?q=K%27gari"
-        },
-        {
-          "name": "Guinness",
-          "tweet_count": 5533,
-          "url": "https://x.com/search?q=Guinness"
-        },
-        {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
-        },
-        {
-          "name": "Skydive",
-          "tweet_count": 51417,
-          "url": "https://x.com/search?q=Skydive"
-        },
-        {
-          "name": "Meloni",
-          "tweet_count": 79110,
-          "url": "https://x.com/search?q=Meloni"
-        },
-        {
-          "name": "#adlvbri",
+          "name": "#WSWvMAC",
           "tweet_count": null,
-          "url": "https://x.com/search?q=%23adlvbri"
+          "url": "https://x.com/search?q=%23WSWvMAC"
         },
         {
-          "name": "#AvengersDoomsday",
-          "tweet_count": 167402,
-          "url": "https://x.com/search?q=%23AvengersDoomsday"
+          "name": "Renegades",
+          "tweet_count": 1231,
+          "url": "https://x.com/search?q=Renegades"
         },
         {
-          "name": "Lavrov",
-          "tweet_count": 77064,
-          "url": "https://x.com/search?q=Lavrov"
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
         },
         {
-          "name": "NSW One Nation",
+          "name": "joon",
+          "tweet_count": 10754,
+          "url": "https://x.com/search?q=joon"
+        },
+        {
+          "name": "#BBL16",
+          "tweet_count": 2690,
+          "url": "https://x.com/search?q=%23BBL16"
+        },
+        {
+          "name": "#ABCNYE",
           "tweet_count": null,
-          "url": "https://x.com/search?q=NSW%20One%20Nation"
+          "url": "https://x.com/search?q=%23ABCNYE"
         },
         {
-          "name": "Albanese",
-          "tweet_count": 12776,
-          "url": "https://x.com/search?q=Albanese"
+          "name": "UNICEF",
+          "tweet_count": 63307,
+          "url": "https://x.com/search?q=UNICEF"
         },
         {
-          "name": "Ukraine",
-          "tweet_count": 235342,
-          "url": "https://x.com/search?q=Ukraine"
-        },
-        {
-          "name": "RSPCA",
+          "name": "Vegemite",
           "tweet_count": null,
-          "url": "https://x.com/search?q=RSPCA"
+          "url": "https://x.com/search?q=Vegemite"
         },
         {
-          "name": "Jodie",
-          "tweet_count": 3260,
-          "url": "https://x.com/search?q=Jodie"
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
         },
         {
-          "name": "#WWERaw",
-          "tweet_count": 11787,
-          "url": "https://x.com/search?q=%23WWERaw"
+          "name": "Happy NY",
+          "tweet_count": 4339,
+          "url": "https://x.com/search?q=Happy%20NY"
         },
         {
-          "name": "Alex Pretti",
-          "tweet_count": 74600,
-          "url": "https://x.com/search?q=Alex%20Pretti"
-        },
-        {
-          "name": "Port Arthur",
+          "name": "Chris Jordan",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Port%20Arthur"
+          "url": "https://x.com/search?q=Chris%20Jordan"
+        },
+        {
+          "name": "Nick Minchin",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Nick%20Minchin"
+        },
+        {
+          "name": "Forde",
+          "tweet_count": 1178,
+          "url": "https://x.com/search?q=Forde"
+        },
+        {
+          "name": "Costello",
+          "tweet_count": 3391,
+          "url": "https://x.com/search?q=Costello"
+        },
+        {
+          "name": "Fireworks",
+          "tweet_count": 355277,
+          "url": "https://x.com/search?q=Fireworks"
+        },
+        {
+          "name": "Sixers",
+          "tweet_count": 7979,
+          "url": "https://x.com/search?q=Sixers"
+        },
+        {
+          "name": "Pope",
+          "tweet_count": 93420,
+          "url": "https://x.com/search?q=Pope"
+        },
+        {
+          "name": "Margot",
+          "tweet_count": 8077,
+          "url": "https://x.com/search?q=Margot"
         }
       ]
     },
@@ -2541,19 +2331,79 @@
       "country_code": "NZ",
       "trends": [
         {
-          "name": "Pike River",
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Cuba",
+          "tweet_count": 1150546,
+          "url": "https://x.com/search?q=Cuba"
+        },
+        {
+          "name": "Happy NY",
+          "tweet_count": 4339,
+          "url": "https://x.com/search?q=Happy%20NY"
+        },
+        {
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
+        },
+        {
+          "name": "Bradbury",
           "tweet_count": null,
-          "url": "https://x.com/search?q=Pike%20River"
+          "url": "https://x.com/search?q=Bradbury"
         },
         {
-          "name": "Aslan",
-          "tweet_count": 63508,
-          "url": "https://x.com/search?q=Aslan"
+          "name": "Welcome to 2027",
+          "tweet_count": 50281,
+          "url": "https://x.com/search?q=Welcome%20to%202027"
         },
         {
-          "name": "Julia Filippo",
-          "tweet_count": 1091,
-          "url": "https://x.com/search?q=Julia%20Filippo"
+          "name": "Macca",
+          "tweet_count": 3307,
+          "url": "https://x.com/search?q=Macca"
+        },
+        {
+          "name": "Hope 2027",
+          "tweet_count": 90264,
+          "url": "https://x.com/search?q=Hope%202027"
+        },
+        {
+          "name": "Optimus",
+          "tweet_count": 54902,
+          "url": "https://x.com/search?q=Optimus"
+        },
+        {
+          "name": "Here's to 2027",
+          "tweet_count": 25659,
+          "url": "https://x.com/search?q=Here's%20to%202027"
+        },
+        {
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
+        },
+        {
+          "name": "Moses",
+          "tweet_count": 30095,
+          "url": "https://x.com/search?q=Moses"
+        },
+        {
+          "name": "#NBL27",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23NBL27"
+        },
+        {
+          "name": "Sarah",
+          "tweet_count": 124470,
+          "url": "https://x.com/search?q=Sarah"
         },
         {
           "name": "Hipkins",
@@ -2561,84 +2411,1015 @@
           "url": "https://x.com/search?q=Hipkins"
         },
         {
-          "name": "#AvengersDoomsday",
-          "tweet_count": 167402,
-          "url": "https://x.com/search?q=%23AvengersDoomsday"
+          "name": "Pope",
+          "tweet_count": 93205,
+          "url": "https://x.com/search?q=Pope"
         },
         {
-          "name": "Mitchell",
-          "tweet_count": 45201,
-          "url": "https://x.com/search?q=Mitchell"
+          "name": "Auckland",
+          "tweet_count": 17695,
+          "url": "https://x.com/search?q=Auckland"
         },
         {
-          "name": "Burnham",
-          "tweet_count": 133942,
-          "url": "https://x.com/search?q=Burnham"
+          "name": "Scotland",
+          "tweet_count": 30366,
+          "url": "https://x.com/search?q=Scotland"
         },
         {
-          "name": "john campbell",
+          "name": "Harvard",
+          "tweet_count": 18941,
+          "url": "https://x.com/search?q=Harvard"
+        }
+      ]
+    },
+    "china": {
+      "woeid": 23424781,
+      "name": "China",
+      "country_code": "",
+      "trends": [],
+      "error": "No location metadata returned for WOEID 23424781; response repeated the worldwide trend list, treated as unavailable"
+    },
+    "thailand": {
+      "woeid": 23424960,
+      "name": "Thailand",
+      "country_code": "TH",
+      "trends": [
+        {
+          "name": "#LoversAndGangstersEP10",
+          "tweet_count": 2407,
+          "url": "https://x.com/search?q=%23LoversAndGangstersEP10"
+        },
+        {
+          "name": "FORCEBOOK LAG EP10",
+          "tweet_count": 2154,
+          "url": "https://x.com/search?q=FORCEBOOK%20LAG%20EP10"
+        },
+        {
+          "name": "#YearEndParty2026withLYKN",
+          "tweet_count": 4311,
+          "url": "https://x.com/search?q=%23YearEndParty2026withLYKN"
+        },
+        {
+          "name": "#ปีใหม่ไปต่อกับบ้านดูมันดิ",
+          "tweet_count": 3746,
+          "url": "https://x.com/search?q=%23%E0%B8%9B%E0%B8%B5%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%9B%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B4"
+        },
+        {
+          "name": "#BUS_HNY2027",
+          "tweet_count": 24969,
+          "url": "https://x.com/search?q=%23BUS_HNY2027"
+        },
+        {
+          "name": "#48thDbCard",
+          "tweet_count": 2898,
+          "url": "https://x.com/search?q=%2348thDbCard"
+        },
+        {
+          "name": "DEXX",
+          "tweet_count": 787141,
+          "url": "https://x.com/search?q=DEXX"
+        },
+        {
+          "name": "BRIGHTER DAYS CHARLOTTE01",
+          "tweet_count": 2639,
+          "url": "https://x.com/search?q=BRIGHTER%20DAYS%20CHARLOTTE01"
+        },
+        {
+          "name": "Tesla",
+          "tweet_count": 106150,
+          "url": "https://x.com/search?q=Tesla"
+        },
+        {
+          "name": "WISHING CB A WONDERFUL YEAR",
+          "tweet_count": 3942,
+          "url": "https://x.com/search?q=WISHING%20CB%20A%20WONDERFUL%20YEAR"
+        },
+        {
+          "name": "#chageeimaginesongwat",
           "tweet_count": null,
-          "url": "https://x.com/search?q=john%20campbell"
+          "url": "https://x.com/search?q=%23chageeimaginesongwat"
         },
         {
-          "name": "Gods",
-          "tweet_count": 28558,
-          "url": "https://x.com/search?q=Gods"
+          "name": "#HALO",
+          "tweet_count": 21918,
+          "url": "https://x.com/search?q=%23HALO"
         },
         {
-          "name": "Talent",
-          "tweet_count": 79334,
-          "url": "https://x.com/search?q=Talent"
+          "name": "#MarkTuan",
+          "tweet_count": 6705,
+          "url": "https://x.com/search?q=%23MarkTuan"
         },
         {
-          "name": "Syria",
-          "tweet_count": 15807,
-          "url": "https://x.com/search?q=Syria"
+          "name": "#ตี๋ตี๋ป๋อไปต่อกับวาวา",
+          "tweet_count": 14935,
+          "url": "https://x.com/search?q=%23%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B8%9B%E0%B9%8B%E0%B8%AD%E0%B9%84%E0%B8%9B%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%A7%E0%B8%B2%E0%B8%A7%E0%B8%B2"
         },
         {
-          "name": "James Gunn",
-          "tweet_count": 6161,
-          "url": "https://x.com/search?q=James%20Gunn"
-        },
-        {
-          "name": "Peak",
-          "tweet_count": 149057,
-          "url": "https://x.com/search?q=Peak"
-        },
-        {
-          "name": "Qazi",
-          "tweet_count": 162772,
-          "url": "https://x.com/search?q=Qazi"
-        },
-        {
-          "name": "PTSD",
-          "tweet_count": 11753,
-          "url": "https://x.com/search?q=PTSD"
-        },
-        {
-          "name": "Joseph",
-          "tweet_count": 157569,
-          "url": "https://x.com/search?q=Joseph"
-        },
-        {
-          "name": "Spotify",
-          "tweet_count": 160024,
-          "url": "https://x.com/search?q=Spotify"
-        },
-        {
-          "name": "waitangi tribunal",
+          "name": "#LSM99asia",
           "tweet_count": null,
-          "url": "https://x.com/search?q=waitangi%20tribunal"
+          "url": "https://x.com/search?q=%23LSM99asia"
         },
         {
-          "name": "Boris",
-          "tweet_count": 28248,
-          "url": "https://x.com/search?q=Boris"
+          "name": "#WINWIN",
+          "tweet_count": 3737,
+          "url": "https://x.com/search?q=%23WINWIN"
         },
         {
-          "name": "Steven",
-          "tweet_count": 96135,
-          "url": "https://x.com/search?q=Steven"
+          "name": "#maxky_rp",
+          "tweet_count": 7135,
+          "url": "https://x.com/search?q=%23maxky_rp"
+        },
+        {
+          "name": "#SNF4Mhappiness2027",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23SNF4Mhappiness2027"
+        },
+        {
+          "name": "#SMYLE",
+          "tweet_count": 7650,
+          "url": "https://x.com/search?q=%23SMYLE"
+        },
+        {
+          "name": "#DongSicheng",
+          "tweet_count": 3908,
+          "url": "https://x.com/search?q=%23DongSicheng"
+        }
+      ]
+    },
+    "norway": {
+      "woeid": 23424910,
+      "name": "Norway",
+      "country_code": "NO",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "godt nyttår",
+          "tweet_count": 1373,
+          "url": "https://x.com/search?q=godt%20nytt%C3%A5r"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Cuba",
+          "tweet_count": 1150546,
+          "url": "https://x.com/search?q=Cuba"
+        },
+        {
+          "name": "Takk",
+          "tweet_count": 1369,
+          "url": "https://x.com/search?q=Takk"
+        },
+        {
+          "name": "hamar",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=hamar"
+        },
+        {
+          "name": "Goodbye 2026",
+          "tweet_count": 89767,
+          "url": "https://x.com/search?q=Goodbye%202026"
+        },
+        {
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
+        },
+        {
+          "name": "Mings",
+          "tweet_count": 3698,
+          "url": "https://x.com/search?q=Mings"
+        },
+        {
+          "name": "Mac Allister",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Mac%20Allister"
+        },
+        {
+          "name": "Nyoni",
+          "tweet_count": 11076,
+          "url": "https://x.com/search?q=Nyoni"
+        },
+        {
+          "name": "Tsimikas",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Tsimikas"
+        },
+        {
+          "name": "Maguire",
+          "tweet_count": 9293,
+          "url": "https://x.com/search?q=Maguire"
+        },
+        {
+          "name": "Muhammed",
+          "tweet_count": 27936,
+          "url": "https://x.com/search?q=Muhammed"
+        },
+        {
+          "name": "Rashford",
+          "tweet_count": 19321,
+          "url": "https://x.com/search?q=Rashford"
+        },
+        {
+          "name": "Jungkook",
+          "tweet_count": 182004,
+          "url": "https://x.com/search?q=Jungkook"
+        },
+        {
+          "name": "vålerenga",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=v%C3%A5lerenga"
+        },
+        {
+          "name": "Villa",
+          "tweet_count": 46569,
+          "url": "https://x.com/search?q=Villa"
+        },
+        {
+          "name": "#PremierLeague",
+          "tweet_count": 2656,
+          "url": "https://x.com/search?q=%23PremierLeague"
+        },
+        {
+          "name": "Saudi Arabia",
+          "tweet_count": 14109,
+          "url": "https://x.com/search?q=Saudi%20Arabia"
+        }
+      ]
+    },
+    "sweden": {
+      "woeid": 23424954,
+      "name": "Sweden",
+      "country_code": "SE",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Detsamma",
+          "tweet_count": 1424,
+          "url": "https://x.com/search?q=Detsamma"
+        },
+        {
+          "name": "Kuba",
+          "tweet_count": 21670,
+          "url": "https://x.com/search?q=Kuba"
+        },
+        {
+          "name": "Ivanhoe",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Ivanhoe"
+        },
+        {
+          "name": "#ESC250",
+          "tweet_count": 7231,
+          "url": "https://x.com/search?q=%23ESC250"
+        },
+        {
+          "name": "Cuba",
+          "tweet_count": 1150546,
+          "url": "https://x.com/search?q=Cuba"
+        },
+        {
+          "name": "Gustav III",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Gustav%20III"
+        },
+        {
+          "name": "Grok 5",
+          "tweet_count": 62835,
+          "url": "https://x.com/search?q=Grok%205"
+        },
+        {
+          "name": "Godmorgon",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Godmorgon"
+        },
+        {
+          "name": "Mings",
+          "tweet_count": 3698,
+          "url": "https://x.com/search?q=Mings"
+        },
+        {
+          "name": "Uzbekistan",
+          "tweet_count": 1690,
+          "url": "https://x.com/search?q=Uzbekistan"
+        },
+        {
+          "name": "Lennart",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Lennart"
+        },
+        {
+          "name": "Gabriel",
+          "tweet_count": 190032,
+          "url": "https://x.com/search?q=Gabriel"
+        },
+        {
+          "name": "Skansen",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Skansen"
+        },
+        {
+          "name": "Palmer",
+          "tweet_count": 24763,
+          "url": "https://x.com/search?q=Palmer"
+        },
+        {
+          "name": "Rashford",
+          "tweet_count": 19321,
+          "url": "https://x.com/search?q=Rashford"
+        },
+        {
+          "name": "King",
+          "tweet_count": 696618,
+          "url": "https://x.com/search?q=King"
+        },
+        {
+          "name": "Önskar",
+          "tweet_count": 1225,
+          "url": "https://x.com/search?q=%C3%96nskar"
+        },
+        {
+          "name": "Sunderland",
+          "tweet_count": 12758,
+          "url": "https://x.com/search?q=Sunderland"
+        },
+        {
+          "name": "Nyoni",
+          "tweet_count": 11076,
+          "url": "https://x.com/search?q=Nyoni"
+        }
+      ]
+    },
+    "ireland": {
+      "woeid": 23424803,
+      "name": "Ireland",
+      "country_code": "IE",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "#Hootenanny",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23Hootenanny"
+        },
+        {
+          "name": "Cheltenham",
+          "tweet_count": 2181,
+          "url": "https://x.com/search?q=Cheltenham"
+        },
+        {
+          "name": "Cuba",
+          "tweet_count": 1150546,
+          "url": "https://x.com/search?q=Cuba"
+        },
+        {
+          "name": "Wishing",
+          "tweet_count": 508203,
+          "url": "https://x.com/search?q=Wishing"
+        },
+        {
+          "name": "Philip",
+          "tweet_count": 28379,
+          "url": "https://x.com/search?q=Philip"
+        },
+        {
+          "name": "Chiesa",
+          "tweet_count": 7987,
+          "url": "https://x.com/search?q=Chiesa"
+        },
+        {
+          "name": "Mings",
+          "tweet_count": 3698,
+          "url": "https://x.com/search?q=Mings"
+        },
+        {
+          "name": "As 2026",
+          "tweet_count": 40187,
+          "url": "https://x.com/search?q=As%202026"
+        },
+        {
+          "name": "Barcola",
+          "tweet_count": 4477,
+          "url": "https://x.com/search?q=Barcola"
+        },
+        {
+          "name": "Mainoo",
+          "tweet_count": 15103,
+          "url": "https://x.com/search?q=Mainoo"
+        },
+        {
+          "name": "happy birthday joan",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=happy%20birthday%20joan"
+        },
+        {
+          "name": "UNICEF",
+          "tweet_count": 63307,
+          "url": "https://x.com/search?q=UNICEF"
+        },
+        {
+          "name": "Luke",
+          "tweet_count": 80210,
+          "url": "https://x.com/search?q=Luke"
+        },
+        {
+          "name": "Manzambi",
+          "tweet_count": 1823,
+          "url": "https://x.com/search?q=Manzambi"
+        },
+        {
+          "name": "Alex Scott",
+          "tweet_count": 4671,
+          "url": "https://x.com/search?q=Alex%20Scott"
+        },
+        {
+          "name": "Many Happy Returns",
+          "tweet_count": 2010,
+          "url": "https://x.com/search?q=Many%20Happy%20Returns"
+        },
+        {
+          "name": "Trey",
+          "tweet_count": 29182,
+          "url": "https://x.com/search?q=Trey"
+        },
+        {
+          "name": "Ukraine",
+          "tweet_count": 173711,
+          "url": "https://x.com/search?q=Ukraine"
+        },
+        {
+          "name": "Steps",
+          "tweet_count": 59053,
+          "url": "https://x.com/search?q=Steps"
+        }
+      ]
+    },
+    "greece": {
+      "woeid": 23424833,
+      "name": "Greece",
+      "country_code": "GR",
+      "trends": [
+        {
+          "name": "Καλη Χρονια",
+          "tweet_count": 2596,
+          "url": "https://x.com/search?q=%CE%9A%CE%B1%CE%BB%CE%B7%20%CE%A7%CF%81%CE%BF%CE%BD%CE%B9%CE%B1"
+        },
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Το 2027",
+          "tweet_count": 8408,
+          "url": "https://x.com/search?q=%CE%A4%CE%BF%202027"
+        },
+        {
+          "name": "Υγεια",
+          "tweet_count": 1911,
+          "url": "https://x.com/search?q=%CE%A5%CE%B3%CE%B5%CE%B9%CE%B1"
+        },
+        {
+          "name": "Καλη Πρωτοχρονια",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%9A%CE%B1%CE%BB%CE%B7%20%CE%A0%CF%81%CF%89%CF%84%CE%BF%CF%87%CF%81%CE%BF%CE%BD%CE%B9%CE%B1"
+        },
+        {
+          "name": "Βιεννης",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%92%CE%B9%CE%B5%CE%BD%CE%BD%CE%B7%CF%82"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Ευχομαι",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%95%CF%85%CF%87%CE%BF%CE%BC%CE%B1%CE%B9"
+        },
+        {
+          "name": "Επισης",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%95%CF%80%CE%B9%CF%83%CE%B7%CF%82"
+        },
+        {
+          "name": "Κουβα",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%9A%CE%BF%CF%85%CE%B2%CE%B1"
+        },
+        {
+          "name": "#spitimetomega",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23spitimetomega"
+        },
+        {
+          "name": "#ESC250",
+          "tweet_count": 7231,
+          "url": "https://x.com/search?q=%23ESC250"
+        },
+        {
+          "name": "#thechasegr",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23thechasegr"
+        },
+        {
+          "name": "Λενα",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%9B%CE%B5%CE%BD%CE%B1"
+        },
+        {
+          "name": "Μητσοτακη",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%9C%CE%B7%CF%84%CF%83%CE%BF%CF%84%CE%B1%CE%BA%CE%B7"
+        },
+        {
+          "name": "Αμην",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%91%CE%BC%CE%B7%CE%BD"
+        },
+        {
+          "name": "Ευτυχισμενο",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%95%CF%85%CF%84%CF%85%CF%87%CE%B9%CF%83%CE%BC%CE%B5%CE%BD%CE%BF"
+        },
+        {
+          "name": "συλλυπητηρια",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CF%83%CF%85%CE%BB%CE%BB%CF%85%CF%80%CE%B7%CF%84%CE%B7%CF%81%CE%B9%CE%B1"
+        },
+        {
+          "name": "καστορια",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%BA%CE%B1%CF%83%CF%84%CE%BF%CF%81%CE%B9%CE%B1"
+        },
+        {
+          "name": "Ευχαριστω",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%CE%95%CF%85%CF%87%CE%B1%CF%81%CE%B9%CF%83%CF%84%CF%89"
+        }
+      ]
+    },
+    "peru": {
+      "woeid": 23424919,
+      "name": "Peru",
+      "country_code": "PE",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Feliz Año Nuevo",
+          "tweet_count": 501116,
+          "url": "https://x.com/search?q=Feliz%20A%C3%B1o%20Nuevo"
+        },
+        {
+          "name": "Gallese",
+          "tweet_count": 3189,
+          "url": "https://x.com/search?q=Gallese"
+        },
+        {
+          "name": "namjoon",
+          "tweet_count": 108009,
+          "url": "https://x.com/search?q=namjoon"
+        },
+        {
+          "name": "Gracias 2026",
+          "tweet_count": 24756,
+          "url": "https://x.com/search?q=Gracias%202026"
+        },
+        {
+          "name": "Este 2027",
+          "tweet_count": 83185,
+          "url": "https://x.com/search?q=Este%202027"
+        },
+        {
+          "name": "El 2026",
+          "tweet_count": 92693,
+          "url": "https://x.com/search?q=El%202026"
+        },
+        {
+          "name": "Ureña",
+          "tweet_count": 2494,
+          "url": "https://x.com/search?q=Ure%C3%B1a"
+        },
+        {
+          "name": "#badendrp",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23badendrp"
+        },
+        {
+          "name": "Bienvenido 2027",
+          "tweet_count": 7483,
+          "url": "https://x.com/search?q=Bienvenido%202027"
+        },
+        {
+          "name": "#snowbunny",
+          "tweet_count": 17758,
+          "url": "https://x.com/search?q=%23snowbunny"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "#Futanari",
+          "tweet_count": 10970,
+          "url": "https://x.com/search?q=%23Futanari"
+        },
+        {
+          "name": "#lewdrp",
+          "tweet_count": 3760,
+          "url": "https://x.com/search?q=%23lewdrp"
+        },
+        {
+          "name": "#DEXXxOneBangkok",
+          "tweet_count": 314402,
+          "url": "https://x.com/search?q=%23DEXXxOneBangkok"
+        },
+        {
+          "name": "Cali",
+          "tweet_count": 32763,
+          "url": "https://x.com/search?q=Cali"
+        },
+        {
+          "name": "Adiós 2026",
+          "tweet_count": 15825,
+          "url": "https://x.com/search?q=Adi%C3%B3s%202026"
+        },
+        {
+          "name": "federico martínez",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=federico%20mart%C3%ADnez"
+        },
+        {
+          "name": "Puka",
+          "tweet_count": 5707,
+          "url": "https://x.com/search?q=Puka"
+        },
+        {
+          "name": "Alianza",
+          "tweet_count": 7602,
+          "url": "https://x.com/search?q=Alianza"
+        }
+      ]
+    },
+    "czechia": {
+      "woeid": 23424810,
+      "name": "Czechia",
+      "country_code": "",
+      "trends": [],
+      "error": "No location metadata returned for WOEID 23424810; response repeated the worldwide trend list, treated as unavailable"
+    },
+    "poland": {
+      "woeid": 23424923,
+      "name": "Poland",
+      "country_code": "PL",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Szczęśliwego Nowego Roku",
+          "tweet_count": 15866,
+          "url": "https://x.com/search?q=Szcz%C4%99%C5%9Bliwego%20Nowego%20Roku"
+        },
+        {
+          "name": "Sylwestra",
+          "tweet_count": 12386,
+          "url": "https://x.com/search?q=Sylwestra"
+        },
+        {
+          "name": "Najlepszego",
+          "tweet_count": 9282,
+          "url": "https://x.com/search?q=Najlepszego"
+        },
+        {
+          "name": "Różal",
+          "tweet_count": 1204,
+          "url": "https://x.com/search?q=R%C3%B3%C5%BCal"
+        },
+        {
+          "name": "Stonoga",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Stonoga"
+        },
+        {
+          "name": "#SheikhZayedFestival",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23SheikhZayedFestival"
+        },
+        {
+          "name": "#مهرجان_الشيخ_زايد",
+          "tweet_count": 1502,
+          "url": "https://x.com/search?q=%23%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B2%D8%A7%D9%8A%D8%AF"
+        },
+        {
+          "name": "Sylwester",
+          "tweet_count": 6806,
+          "url": "https://x.com/search?q=Sylwester"
+        },
+        {
+          "name": "Niech 2027",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Niech%202027"
+        },
+        {
+          "name": "Zdrowia",
+          "tweet_count": 7545,
+          "url": "https://x.com/search?q=Zdrowia"
+        },
+        {
+          "name": "Życzę Wam",
+          "tweet_count": 3301,
+          "url": "https://x.com/search?q=%C5%BBycz%C4%99%20Wam"
+        },
+        {
+          "name": "Kłodzku",
+          "tweet_count": 1167,
+          "url": "https://x.com/search?q=K%C5%82odzku"
+        },
+        {
+          "name": "W 2027",
+          "tweet_count": 12951,
+          "url": "https://x.com/search?q=W%202027"
+        },
+        {
+          "name": "Leppera",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Leppera"
+        },
+        {
+          "name": "Płocku",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=P%C5%82ocku"
+        },
+        {
+          "name": "Happy 2027",
+          "tweet_count": 199700,
+          "url": "https://x.com/search?q=Happy%202027"
+        },
+        {
+          "name": "Miał 48",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Mia%C5%82%2048"
+        },
+        {
+          "name": "Robbie Williams",
+          "tweet_count": 1177,
+          "url": "https://x.com/search?q=Robbie%20Williams"
+        },
+        {
+          "name": "Alan",
+          "tweet_count": 116692,
+          "url": "https://x.com/search?q=Alan"
+        }
+      ]
+    },
+    "iran": {
+      "woeid": 23424851,
+      "name": "Iran",
+      "country_code": "",
+      "trends": [],
+      "error": "No location metadata returned for WOEID 23424851; response repeated the worldwide trend list, treated as unavailable"
+    },
+    "iceland": {
+      "woeid": 23424845,
+      "name": "Iceland",
+      "country_code": "",
+      "trends": [],
+      "error": "No location metadata returned for WOEID 23424845; response repeated the worldwide trend list, treated as unavailable"
+    },
+    "ghana": {
+      "woeid": 23424824,
+      "name": "Ghana",
+      "country_code": "GH",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Amen",
+          "tweet_count": 295237,
+          "url": "https://x.com/search?q=Amen"
+        },
+        {
+          "name": "#CantStop",
+          "tweet_count": 1719,
+          "url": "https://x.com/search?q=%23CantStop"
+        },
+        {
+          "name": "#AlphaHourConvocation",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23AlphaHourConvocation"
+        },
+        {
+          "name": "Dampare",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Dampare"
+        },
+        {
+          "name": "Kumasi Expressway",
+          "tweet_count": 4108,
+          "url": "https://x.com/search?q=Kumasi%20Expressway"
+        },
+        {
+          "name": "Audiomack",
+          "tweet_count": 3107,
+          "url": "https://x.com/search?q=Audiomack"
+        },
+        {
+          "name": "May God",
+          "tweet_count": 39774,
+          "url": "https://x.com/search?q=May%20God"
+        },
+        {
+          "name": "#asedaallnight26",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23asedaallnight26"
+        },
+        {
+          "name": "OUT NOW",
+          "tweet_count": 68635,
+          "url": "https://x.com/search?q=OUT%20NOW"
+        },
+        {
+          "name": "31st Night",
+          "tweet_count": 9005,
+          "url": "https://x.com/search?q=31st%20Night"
+        },
+        {
+          "name": "prof klutse",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=prof%20klutse"
+        },
+        {
+          "name": "Goodbye 2026",
+          "tweet_count": 89767,
+          "url": "https://x.com/search?q=Goodbye%202026"
+        },
+        {
+          "name": "borteyman stadium",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=borteyman%20stadium"
+        },
+        {
+          "name": "JJ Gabriel",
+          "tweet_count": 21343,
+          "url": "https://x.com/search?q=JJ%20Gabriel"
+        },
+        {
+          "name": "#fop2026",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23fop2026"
+        },
+        {
+          "name": "#ftyrave27",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=%23ftyrave27"
+        },
+        {
+          "name": "Dr. Bawumia",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Dr.%20Bawumia"
+        },
+        {
+          "name": "bishop joel duncan-williams",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=bishop%20joel%20duncan-williams"
+        },
+        {
+          "name": "adenta foster home",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=adenta%20foster%20home"
+        }
+      ]
+    },
+    "chile": {
+      "woeid": 23424782,
+      "name": "Chile",
+      "country_code": "CL",
+      "trends": [
+        {
+          "name": "Happy New Year",
+          "tweet_count": 9921299,
+          "url": "https://x.com/search?q=Happy%20New%20Year"
+        },
+        {
+          "name": "Alexis",
+          "tweet_count": 65762,
+          "url": "https://x.com/search?q=Alexis"
+        },
+        {
+          "name": "Ergas",
+          "tweet_count": 5421,
+          "url": "https://x.com/search?q=Ergas"
+        },
+        {
+          "name": "Trump",
+          "tweet_count": 1434558,
+          "url": "https://x.com/search?q=Trump"
+        },
+        {
+          "name": "Carabineros",
+          "tweet_count": 17372,
+          "url": "https://x.com/search?q=Carabineros"
+        },
+        {
+          "name": "TEO AL 5567",
+          "tweet_count": 1484,
+          "url": "https://x.com/search?q=TEO%20AL%205567"
+        },
+        {
+          "name": "Gracias 2026",
+          "tweet_count": 24756,
+          "url": "https://x.com/search?q=Gracias%202026"
+        },
+        {
+          "name": "Gerard",
+          "tweet_count": 27819,
+          "url": "https://x.com/search?q=Gerard"
+        },
+        {
+          "name": "Vidal",
+          "tweet_count": 12000,
+          "url": "https://x.com/search?q=Vidal"
+        },
+        {
+          "name": "Moreira",
+          "tweet_count": 12585,
+          "url": "https://x.com/search?q=Moreira"
+        },
+        {
+          "name": "Zamorano",
+          "tweet_count": 1196,
+          "url": "https://x.com/search?q=Zamorano"
+        },
+        {
+          "name": "Rodolfo",
+          "tweet_count": 15296,
+          "url": "https://x.com/search?q=Rodolfo"
+        },
+        {
+          "name": "Américas",
+          "tweet_count": 35083,
+          "url": "https://x.com/search?q=Am%C3%A9ricas"
+        },
+        {
+          "name": "Salas",
+          "tweet_count": 12367,
+          "url": "https://x.com/search?q=Salas"
+        },
+        {
+          "name": "TONGO",
+          "tweet_count": 5861,
+          "url": "https://x.com/search?q=TONGO"
+        },
+        {
+          "name": "Embajador",
+          "tweet_count": 27854,
+          "url": "https://x.com/search?q=Embajador"
+        },
+        {
+          "name": "rojas vade",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=rojas%20vade"
+        },
+        {
+          "name": "Torre Entel",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Torre%20Entel"
+        },
+        {
+          "name": "maría fernanda león",
+          "tweet_count": 5412,
+          "url": "https://x.com/search?q=mar%C3%ADa%20fernanda%20le%C3%B3n"
+        },
+        {
+          "name": "Chao 2026",
+          "tweet_count": null,
+          "url": "https://x.com/search?q=Chao%202026"
         }
       ]
     }
