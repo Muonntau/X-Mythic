@@ -1,22 +1,452 @@
-import { sprite } from './atelier.mjs';
+import { cutout } from './brush.mjs';
 
 export const europe = [
-  sprite('jinn', 'storm', 'specter beard crown'),
-  sprite('simurgh', 'lagoon', 'bird beak crown'),
-  sprite('shahmaran', 'rose', 'serpent crown ear'),
-  sprite('domovoi', 'gold', 'hat beard'),
-  sprite('baba-yaga', 'amethyst', 'hair hat staff'),
-  sprite('firebird', 'ember', 'bird beak mane crown'),
-  sprite('kelpie', 'storm', 'beast mane snout ear'),
-  sprite('nessie', 'jade', 'serpent snout'),
-  sprite('nuckelavee', 'ember', 'beast fang snout mane'),
-  sprite('banshee', 'amethyst', 'hair veil specter'),
-  sprite('draugr', 'frost', 'horn beard staff'),
-  sprite('kraken', 'storm', 'tentacles fin'),
-  sprite('golem', 'gold', 'giant rune'),
-  sprite('basilisk', 'jade', 'serpent crown beak'),
-  sprite('tarasque', 'gold', 'beast horn snout'),
-  sprite('basajaun', 'jade', 'beard giant'),
-  sprite('minotaur', 'ember', 'horn giant snout'),
-  sprite('siren', 'lagoon', 'fin hair specter'),
+  // Smokeless fire with a wake of spinning embers.
+  cutout(
+    'jinn',
+    '4f2281 8643eb cf8aff f7654a ffee69 6afefe',
+    ({ fill, arc, stroke, eye, oval, glint, beat: b }) => {
+      for (let i = 0; i < 4; i++) {
+        const x = 18 + i * 10;
+        fill(i % 2 ? 2 : 1, 32, 35, x - 6, 25, x + 4 * b, 10 + (i % 2) * 8, x + 4, 24, 32, 39);
+      }
+      arc(2, 5, 32, 31, 8, 47, 39, 46);
+      arc(2, 4, 38, 46, 59, 47, 34 + b * 5, 57);
+      arc(6, 1.5, 29, 34, 12, 46, 43, 47);
+      oval(2, 31, 26, 13, 13);
+      fill(3, 21, 19, 25, 9, 27, 16, 35 + b * 4, 4, 42, 26, 29, 35);
+      fill(1, 21, 23, 32, 20, 42, 23, 32, 34);
+      for (const s of [-1, 1]) {
+        stroke(6, 1.3, 32 + s * 3, 27, 32 + s * 8, 24);
+        arc(2, 3, 32 + s * 9, 29, 32 + s * 20, 42, 32 + s * 22, 20 + b * s * 3);
+        oval(5, 32 + s * 22, 25 + b * s * 3, 4, 2);
+        fill(4, 32 + s * 20, 21 + b * s * 3, 32 + s * 25, 21 + b * s * 3, 32 + s * 23, 10 + b * s * 3);
+      }
+      oval(5, 32, 19, 2);
+      glint(15, 49 + b * 3, 4);
+    },
+  ),
+  cutout('simurgh', '153d74 219b9a 59f3d0 ab367e ffc346 d88749', ({ arc, fill, stroke, eye, oval, beat: b }) => {
+    // Bent neck and a train of jewelled tail feathers sweep in opposite directions.
+    for (let i = 0; i < 4; i++) {
+      const x = 33 + 8 * i,
+        y = 56 - i * 4 + b * 2;
+      arc(1, 4, 29, 28, 20 + 11 * i, 46, x, y);
+      arc(2, 2.8, 29, 28, 20 + 11 * i, 44, x, y);
+      oval(5, x, y, 4, 5);
+      oval(4, x, y, 2, 3);
+      oval(7, x, y - 1, 1);
+    }
+    for (let i = 0; i < 5; i++) {
+      const x = 51 + i * 2,
+        y = 6 + i * 7 + b * 3;
+      fill(i % 2 ? 1 : 4, 24, 33, 35, 18, x, y, x - 4, y + 10, 41, 39);
+      stroke(5, 1, x - 1, y + 2, 33, 31 + i);
+    }
+    oval(2, 27, 32, 13, 9);
+    arc(2, 5, 25, 33, 9, 26, 17, 17);
+    arc(3, 2, 22, 37, 9, 27, 16, 17);
+    oval(5, 16, 15, 8, 6);
+    fill(6, 12, 14, 4, 18, 6, 23, 11, 19);
+    eye(15, 14, 4);
+    for (let i = 0; i < 3; i++) arc(4, 1, 18, 10, 22 + i * 2, 4, 28 + i * 3, 8 + b);
+    for (let j = 0; j < 5; j++) oval(j % 2 ? 5 : 3, 23 + j * 4, 29 + Math.sin(j) * 2, 3);
+    stroke(5, 1, 20, 39, 17, 44, 11, 44);
+  }),
+  cutout('shahmaran', '432353 b63773 f58ba9 279b91 fdd358 ffbc8d', ({ stroke, fill, oval, eye, arc, beat: b }) => {
+    arc(1, 6, 7, 46, 29, 57, 48, 44);
+    arc(4, 5, 7, 44, 29, 55, 48, 42);
+    arc(4, 4, 48, 43, 63, 37, 54, 22 + 3 * b);
+    oval(4, 52, 22 + 3 * b, 6, 4);
+    eye(51, 21 + 3 * b);
+    for (let i = 0; i < 7; i++) {
+      const x = 9 + i * 6,
+        y = 44 + Math.sin(i * 0.55) * 5;
+      stroke(5, 1, x, y - 2, x + 3, y + 1, x + 6, y - 2);
+      if (i % 2 === 0) arc(4, 1.7, x, y + 3, x - 1, 60, x + 5, 57);
+    }
+    oval(1, 24, 22, 12, 13);
+    arc(1, 3, 14, 20, 9, 34, 15, 39 + b);
+    arc(1, 3, 34, 20, 40, 28, 35, 38 + b);
+    fill(2, 14, 28, 33, 28, 30, 40, 40, 46, 16, 47, 19, 40);
+    for (const s of [-1, 1]) stroke(6, 2, 24 + s * 8, 29, 24 + s * 15, 39, 24 + s * 19, 32 + b * 2);
+    stroke(5, 1, 16, 31, 24, 37, 32, 31);
+    oval(6, 24, 21, 8, 9);
+    oval('o', 20, 21, 1, 2);
+    oval('o', 28, 21, 1, 2);
+    stroke(2, 0, 22, 25, 26, 25);
+    fill(5, 16, 16, 13, 6, 20, 11, 24, 3, 28, 11, 35, 6, 32, 16);
+    oval(3, 24, 12, 2);
+  }),
+  cutout('domovoi', '692d31 b95628 f0a444 f1cc9a ffe182 b06240', ({ fill, stroke, oval, arc, eye, beat: b }) => {
+    // A tiny bearded housekeeper warming a copper pot with a wooden spoon.
+    oval(1, 17, 54, 9, 4);
+    oval(1, 37, 54, 9, 4);
+    oval(2, 26, 42, 18, 13);
+    for (let i = 0; i < 3; i++) stroke(3, 1, 10, 42 + i * 4, 41, 42 + i * 4);
+    oval(6, 25, 26, 16, 14);
+    oval(4, 24, 27, 13, 10);
+    oval(4, 9, 28, 4);
+    oval(4, 41, 28, 4);
+    fill(2, 7, 24, 14, 10, 30, 6, 42, 11, 26, 14, 41, 20);
+    arc(3, 3, 9, 24, 25, 18, 40, 21);
+    eye(18, 26, 'o');
+    eye(31, 26, 'o');
+    oval(3, 24, 31, 5, 4);
+    fill(7, 11, 31, 25, 35, 39, 30, 35, 43, 31, 40, 23, 49, 18, 43, 15, 45);
+    stroke(4, 1, 22, 37, 23, 42);
+    stroke(4, 1, 29, 37, 27, 41);
+    stroke(3, 1.5, 47, 45, 52 + b * 3, 19);
+    oval(6, 53 + 3 * b, 16, 4, 6);
+    oval(4, 44, 37, 5, 4);
+    oval(1, 47, 50, 12, 8);
+    oval(6, 47, 48, 11, 6);
+    oval(1, 47, 43, 11, 3);
+    stroke(5, 1, 39, 47, 41, 51, 46, 52);
+    arc(7, 1, 45 + b * 2, 40, 50, 36, 44, 31);
+  }),
+  cutout('baba-yaga', '472347 8953ae d99be6 8e4922 e6a944 ebba96', ({ arc, stroke, fill, eye, oval, beat: b }) => {
+    arc(4, 2, 32, 47, 47, 54, 58, 36 + b * 3);
+    for (let i = 0; i < 5; i++) stroke(5, 1, 49, 46 + b, 59 - i * 3, 33 - i + b * 3);
+    fill(2, 19, 36, 27, 19, 38, 17, 46, 40);
+    for (let i = 0; i < 4; i++) arc(i % 2 ? 3 : 7, 2, 32, 16 + i * 2, 47, 22 + i, 54, 11 + i * 5 + b * 3);
+    oval(6, 29, 21, 9, 9);
+    fill(6, 26, 19, 11, 27, 25, 25);
+    eye(24, 20, 1);
+    fill(1, 17, 17, 33, 6, 44, 11, 39, 25, 31, 15);
+    stroke(3, 1, 20, 15, 32, 12, 39, 17);
+    stroke(1, 0, 22, 26, 29, 25);
+    stroke(4, 2, 8, 12 + b * 4, 28, 44);
+    stroke(5, 3, 7, 10 + b * 4, 14, 21 + b * 2);
+    oval(6, 20, 30 + b * 2, 4);
+    fill(4, 12, 36, 50, 32, 42, 55, 27, 58, 19, 54);
+    for (let i = 0; i < 4; i++) stroke(5, 1, 17 + i * 9, 37, 23 + i * 6, 54 - (i % 2) * 2);
+    arc(1, 2, 15, 44, 28, 49, 46, 41);
+    stroke(5, 2, 12, 36, 49, 32);
+  }),
+  cutout('firebird', '8a163f e63123 ff7d17 d53465 ffdf51 fff3aa', ({ fill, oval, eye, stroke, arc, beat: b }) => {
+    for (let j = 0; j < 5; j++) {
+      const x = 5 + 9 * j,
+        y = 32 + 6 * j + 3 * b;
+      arc(1, 3, 29, 33, 6 + j * 2, 31 + j * 5, x, y);
+      arc(2, 2, 30, 32, 7 + j * 2, 31 + j * 5, x, y);
+      fill(3, x - 1, y, x + 3, y - 4, x + 8, y + 4, x + 1, y + 3);
+      oval(5, x + 1, y, 2);
+    }
+    for (let i = 0; i < 7; i++) {
+      const x = 9 + i * 6,
+        y = 8 + Math.abs(i - 3) * 2 + b * 3;
+      fill(i % 2 ? 3 : 2, 25, 37, x - 4, y + 6, x, y, 38, 29);
+      stroke(5, 1, x, y + 3, 30, 31);
+    }
+    oval(2, 32, 31, 11, 7);
+    arc(3, 5, 34, 32, 44, 38, 47, 19);
+    arc(5, 2, 32, 35, 46, 40, 50, 20);
+    oval(3, 48, 19, 7, 6);
+    eye(50, 18);
+    fill(5, 53, 19, 61, 21, 52, 24);
+    fill(2, 44, 15, 40, 9, 47, 12, 47, 5, 52, 13);
+    for (let i = 0; i < 3; i++) stroke(6, 1, 23 + i * 4, 30, 29 + i * 4, 33);
+    stroke(5, 1, 38, 37, 45, 44, 43, 47);
+  }),
+  cutout('kelpie', '172d56 2d6f90 53ccc4 33868e 86ffec 9185d5', ({ fill, arc, stroke, eye, oval, beat: b }) => {
+    for (let j = 0; j < 5; j++) arc(j % 2 ? 2 : 4, 2, 40, 38, 53, 29 + j, 59, 19 + j * 5 + b * 3);
+    oval(1, 35, 39, 16, 9);
+    oval(2, 34, 38, 15, 7);
+    stroke(1, 4, 45, 38, 43, 51);
+    stroke(1, 4, 28, 39, 21, 52);
+    arc(2, 7, 32, 38, 24, 30, 24, 19);
+    for (let i = 0; i < 5; i++) arc(i % 2 ? 5 : 3, 1.8, 22, 10 + i * 4, 38, 20 + i, 43 + i, 6 + i * 6 + b * 3);
+    fill(1, 5, 24, 15, 12, 15, 5, 22, 11, 26, 5, 29, 19, 21, 25, 10, 30);
+    fill(2, 8, 24, 17, 14, 21, 15, 18, 23, 9, 28);
+    eye(17, 18);
+    oval(3, 9, 26, 4, 2);
+    stroke(3, 1, 17, 23, 11, 28);
+    for (let j = 0; j < 3; j++) {
+      const x = 11 + j * 16;
+      arc(j % 2 ? 5 : 3, 2, x - 6, 52, x, 47 + b * 3, x + 10, 54);
+      stroke(5, 1, x, 56, x + 9, 56);
+    }
+  }),
+  cutout('nessie', '10485f 178c79 66d09b 335a8b ccf68a 6feffa', ({ arc, fill, oval, eye, stroke, beat: b }) => {
+    const y = 15 + 3 * b;
+    arc(1, 5, 25, 47, 31, 23, 18, y);
+    arc(2, 4, 24, 47, 29, 23, 17, y);
+    arc(3, 1.5, 21, 47, 26, 24, 15, y);
+    for (let i = 0; i < 4; i++) fill(1, 24, 27 + i * 4, 34, 23 + i * 4, 28, 32 + i * 4);
+    oval(2, 15, y, 11, 6);
+    oval(3, 10, y + 2, 7, 4);
+    eye(17, y - 1);
+    oval(1, 6, y + 1, 1.4);
+    stroke(1, 0, 5, y + 4, 11, y + 5, 15, y + 4);
+    for (let j = 0; j < 2; j++) {
+      const x = 37 + j * 16;
+      arc(2, 3, x - 6, 48, x, 23 + j * 12 + b * 4, x + 6, 48);
+      oval(2, x, 43 + j * 2, 7 - j, 7 - j * 2);
+      oval(3, x - 1, 42 + j * 2 + b, 4, 5 - j * 2);
+    }
+    for (let i = 0; i < 4; i++) stroke(i % 2 ? 6 : 4, 1.4, 15 + i * 3, 47 + i * 3, 59 - i, 47 + i * 3);
+  }),
+  cutout(
+    'nuckelavee',
+    '66203b bc2342 fc7250 962b4d ffdf85 bbfe78',
+    ({ stroke, arc, oval, eye, fill, beat: b }) => {
+      for (const [x, u] of [
+        [20, 12],
+        [27, 31],
+        [40, 36],
+        [45, 56],
+      ]) {
+        const y = 55 + b * (x % 2 ? 3 : -3);
+        stroke(1, 2.6, x, 36, x - 2, 46, u, y);
+        stroke(3, 1, x + 1, 35, x - 1, 46, u + 1, y);
+        stroke('o', 2, u - 3, y, u, y);
+      }
+      arc(2, 2, 44, 33, 55, 29, 59, 47 + b * 3);
+      oval(2, 33, 36, 16, 8);
+      arc(2, 5, 22, 38, 20, 21, 12, 25);
+      fill(3, 4, 32, 7, 19, 10, 24, 16, 18, 20, 30, 6, 36);
+      eye(11, 27, 6);
+      for (let i = 0; i < 4; i++) arc(5, 1, 23 + i * 4, 32, 21 + i * 4, 36, 24 + i * 4, 39);
+      fill(2, 26, 15, 42, 14, 39, 34, 28, 34);
+      stroke(1, 2, 29, 16, 17, 12 + b * 3, 7, 16 + b * 3);
+      stroke(3, 2, 39, 17, 49, 28, 56, 17 + b * 3);
+      for (let j = 0; j < 3; j++) stroke(5, 1, 29, 19 + j * 3, 38, 20 + j * 3);
+      oval(5, 33, 11, 6, 7);
+      eye(31, 10, 6);
+      stroke(1, 1, 31, 14, 34, 14);
+      arc(6, 1, 7, 34, 2, 38, 7, 42 + b);
+    },
+  ),
+  cutout('banshee', '30345d 6262ad 9ac4ff 237c87 ff487a 91ffe4', ({ arc, stroke, fill, oval, eye, beat: b }) => {
+    for (let j = 0; j < 5; j++) {
+      const x = 6 + 6 * j;
+      arc(j % 2 ? 7 : 3, 2, 28, 13, 14, 8 + j * 5, x, 30 + b * 3 + j * 2);
+    }
+    for (let j = 0; j < 5; j++) arc(j % 2 ? 4 : 2, 3, 32, 27, 45 + j * 2, 50, 9 + j * 9 + b * 4, 55 - (j % 2) * 6);
+    fill(3, 25, 22, 39, 23, 44, 39, 27, 51, 17, 45, 27, 39);
+    stroke(4, 2, 26, 27, 32, 34, 37, 26);
+    oval(3, 32, 16, 9, 11);
+    oval(1, 34, 17, 7, 8);
+    stroke(5, 1, 30, 14, 33, 15);
+    stroke(5, 1, 37, 15, 40, 13);
+    oval('o', 36, 21, 3, 4);
+    arc(7, 2, 26, 26, 23, 43, 37, 27);
+    arc(6, 2, 37, 30, 42, 39, 44, 23);
+    for (let j = 0; j < 3; j++) {
+      const x = 45 + j * 5 + b * 2;
+      arc(6, 1, x, 17 - j * 4, x + 4 + j, 22, x, 26 + j * 4);
+    }
+  }),
+  cutout('draugr', '223857 395999 78c4e5 996b43 ffd870 5cffae', ({ arc, stroke, fill, oval, eye, beat: b }) => {
+    fill(1, 17, 19, 39, 18, 48, 50, 10, 51);
+    stroke(4, 4, 24, 41, 21, 55, 17, 55);
+    stroke(4, 4, 34, 42, 39, 55, 35, 55);
+    oval(2, 28, 32, 14, 14);
+    for (let i = 0; i < 4; i++) {
+      stroke(3, 1, 19, 27 + i * 4, 34, 27 + i * 4);
+      stroke(1, 1, 19, 29 + i * 4, 34, 29 + i * 4);
+    }
+    oval(1, 28, 17, 10);
+    oval(2, 28, 15, 11, 10);
+    stroke(5, 1, 17, 15, 38, 15);
+    stroke(5, 1, 28, 5, 28, 18);
+    oval('o', 23, 18, 4, 3);
+    oval('o', 33, 18, 4, 3);
+    stroke(6, 1, 21, 18, 25, 17);
+    stroke(6, 1, 31, 17, 35, 18);
+    fill(1, 19, 21, 27, 25, 37, 21, 29, 34);
+    stroke(4, 2, 50, 8, 51, 47);
+    fill(3, 48, 12, 59, 6, 61, 22, 48, 17);
+    stroke(7, 1, 59, 7, 60, 21);
+    stroke(2, 4, 38, 27, 43, 34, 50, 31 + b);
+    oval(6, 50, 31 + b, 4);
+    oval(5, 15, 36 + b * 2, 12, 14);
+    oval(4, 15, 36 + b * 2, 10, 12);
+    stroke(1, 1, 8, 28 + b * 2, 22, 44 + b * 2);
+    stroke(1, 1, 22, 28 + b * 2, 8, 44 + b * 2);
+    oval(3, 15, 36 + b * 2, 5);
+    oval(1, 15, 36 + b * 2, 3);
+  }),
+  cutout('kraken', '472261 843399 e868bc 804930 ffd868 f5755f', ({ oval, stroke, fill, eye, arc, beat: b }) => {
+    stroke(4, 1, 43, 3, 43, 26);
+    fill(5, 41, 6, 30, 20, 41, 19);
+    fill(7, 45, 8, 45, 18, 53, 18);
+    fill(4, 29, 21, 56, 20, 49, 27, 36, 26);
+    stroke(5, 1, 33, 22, 52, 22);
+    for (const s of [-1, 1]) {
+      for (let i = 0; i < 4; i++) {
+        const x = 32 + (27 - i * 6) * s,
+          y = 23 + i * 10 + b * 2 * s;
+        arc(1, 3, 32, 42, x, 61, x, y);
+        arc(2, 2, 32, 42, x - s, 58, x, y);
+        arc(3, 1, x, y, x - 4 * s, y - 5, x - 6 * s, y);
+        if (i < 3) for (let j = 0; j < 3; j++) oval(6, x - s * 2, y + 3 + j * 2, 1);
+      }
+    }
+    arc(2, 2, 13, 40, 7, 14, 34, 22 + b * 2);
+    arc(3, 1, 14, 38, 8, 15, 34, 22 + b * 2);
+    oval(2, 30, 35, 12, 15);
+    oval(3, 27, 30, 6, 7);
+    for (const s of [-1, 1]) {
+      eye(30 + s * 6, 38);
+      stroke(1, 1, 30 + s * 3, 37, 30 + s * 11, 33);
+    }
+    fill(5, 26, 43, 34, 43, 30, 49);
+  }),
+  cutout('golem', '643339 a95442 dc895d 7c4332 f5c675 62f6ff', ({ stroke, oval, fill, beat: b }) => {
+    for (const s of [-1, 1]) {
+      const x = 32 + s * 9,
+        y = 54 + b * s * 2;
+      fill(1, x - 7, 40, x + 6, 40, x + 9, y + 4, x - 8, y + 4);
+      fill(2, x - 4, 44, x + 5, 44, x + 5, y, x - 6, y);
+      stroke(3, 1, x - 4, y + 1, x + 4, y + 1);
+      const u = 32 + s * 21,
+        v = 39 - b * s * 4;
+      stroke(2, 6, 32 + s * 13, 22, u, 27, u, v);
+      fill(1, u - 7, v - 5, u + 6, v - 6, u + 7, v + 6, u - 7, v + 6);
+      for (let j = 0; j < 3; j++) stroke(3, 1.4, u - 4 + j * 4, v - 3, u - 4 + j * 4, v + 3);
+    }
+    fill(1, 14, 18, 48, 18, 45, 42, 20, 42);
+    fill(2, 16, 19, 47, 19, 43, 38, 20, 38);
+    fill(3, 16, 19, 45, 19, 38, 31, 22, 31);
+    stroke(4, 1, 41, 39, 37, 31, 40, 26);
+    stroke(4, 1, 37, 31, 31, 30);
+    fill(2, 21, 6, 42, 6, 42, 22, 22, 22);
+    stroke(5, 1, 23, 7, 39, 7);
+    stroke(1, 2, 24, 16, 39, 16);
+    stroke(6, 1, 24, 16, 28, 16);
+    stroke(6, 1, 34, 16, 38, 16);
+    for (let j = 0; j < 3; j++) stroke(5, 0, 25 + j * 5, 10, 28 + j * 5, 10, 27 + j * 5, 13);
+    oval(1, 31, 31, 5);
+    fill(6, 31, 26, 35, 31, 31, 35, 27, 31);
+  }),
+  cutout('basilisk', '274235 539c44 bce965 b42c45 ffcc31 ff6f43', ({ fill, oval, arc, eye, stroke, beat: b }) => {
+    // A cockatrice recoils from its own gaze in the Warsaw mirror.
+    arc(2, 4, 32, 35, 6, 34, 9, 52);
+    arc(2, 2, 9, 52, 19, 62, 25, 50 + b * 3);
+    for (let j = 0; j < 4; j++) fill(3, 9 + j * 4, 42 - j * 2, 4 + j * 4, 34 - j * 2, 15 + j * 4, 37 - j * 2);
+    oval(2, 27, 35, 12, 8);
+    arc(2, 6, 32, 33, 38, 26, 33, 19);
+    fill(1, 32, 33, 17, 16, 18, 25, 11, 23, 19, 34, 10, 32, 22, 39);
+    stroke(3, 1, 29, 35, 16, 24);
+    stroke(3, 1, 25, 36, 16, 30);
+    oval(3, 34, 20, 8, 7);
+    fill(5, 39, 18, 47, 22, 39, 24);
+    fill(4, 25, 16, 25, 7, 30, 10, 33, 4, 36, 10, 42, 6, 40, 15);
+    eye(37, 19, 6);
+    stroke(5, 1, 29, 40, 24, 51, 28, 53);
+    stroke(5, 1, 35, 39, 38, 49, 43, 50);
+    const x = 54 + b * 2;
+    stroke(5, 1.7, x, 34, x, 51);
+    oval(5, x, 29, 6, 10);
+    oval(7, x, 29, 4, 8);
+    stroke(6, 0, 40, 19, x, 26, 44, 35);
+  }),
+  cutout('tarasque', '32395e 528f75 a5d574 b7423f f7bd4c ffe6b7', ({ arc, fill, oval, eye, stroke, beat: b }) => {
+    arc(2, 3, 44, 39, 61, 44, 57, 18 + b * 3);
+    fill(4, 53, 21 + b * 3, 56, 11 + b * 3, 60, 22 + b * 3);
+    for (let i = 0; i < 6; i++) {
+      const x = 14 + i * 7,
+        y = i % 2 ? 53 + b * 2 : 49;
+      stroke(i % 2 ? 2 : 1, 3, x, 37, x, y);
+      oval(6, x - 1, y, 4, 2);
+    }
+    oval(1, 35, 33, 19, 14);
+    oval(2, 35, 30, 18, 12);
+    for (let i = 0; i < 5; i++) {
+      const x = 18 + i * 8,
+        y = 24 - Math.sin(i * 0.8) * 10;
+      fill(5, x - 4, y + 5, x, y - 7, x + 4, y + 5);
+      oval(3, x, y + 9, 4, 5);
+      stroke(1, 1, x + 3, y + 10, x, 37);
+    }
+    for (let i = 0; i < 10; i++)
+      oval(i % 2 ? 4 : 5, 15 + Math.cos(i * 0.628) * 10, 34 + Math.sin(i * 0.628) * 10, 4);
+    oval(5, 14, 34, 9, 8);
+    eye(10, 32, 4);
+    eye(19, 32, 4);
+    oval(1, 14, 37, 4, 2);
+    fill(6, 9, 38, 13, 38, 10, 43);
+    fill(6, 16, 38, 20, 38, 18, 43);
+  }),
+  cutout('basajaun', '423233 88513a cd8958 367358 bbe75b ffe8bc', ({ fill, stroke, arc, oval, eye, beat: b }) => {
+    stroke(1, 5, 26, 39, 20, 55, 16, 56);
+    stroke(1, 5, 39, 39, 45, 56);
+    oval(3, 46, 56, 7, 3);
+    arc(2, 5, 21, 26, 15, 40, 10, 25 + b * 3);
+    arc(2, 5, 38, 25, 51, 33, 48, 46);
+    stroke(3, 1, 10, 25 + b * 3, 8, 8 + b * 3);
+    for (let i = 0; i < 4; i++) stroke(5, 1, 9, 11 + i * 3 + b * 3, 4 + (i % 2) * 10, 7 + i * 3 + b * 3);
+    oval(2, 31, 29, 15, 22);
+    for (let i = 0; i < 6; i++) {
+      const x = 19 + 5 * i;
+      fill(i % 2 ? 1 : 3, x - 4, 26, x + 4, 26, x, 49 - (i % 2) * 5);
+    }
+    oval(1, 31, 18, 11, 10);
+    eye(26, 18);
+    eye(36, 18);
+    fill(3, 21, 24, 31, 27, 40, 24, 31, 41);
+    for (let j = 0; j < 5; j++) oval(j % 2 ? 4 : 5, 20 + j * 5, 11 - (j % 2) * 4, 4, 3);
+    // Small sheep under the guardian's arm.
+    for (let i = 0; i < 2; i++) stroke(1, 1, 47 + i * 8, 52, 47 + i * 8, 58);
+    for (let i = 0; i < 4; i++) oval(6, 44 + i * 4, 49 + (i % 2) * 2, 5);
+    oval(1, 56, 47, 4, 5);
+    oval(7, 57, 46, 1);
+  }),
+  cutout('minotaur', '492139 9f4131 e67c43 48405e f9b23a f9e2b4', ({ stroke, fill, arc, oval, eye, beat: b }) => {
+    stroke(1, 4, 25, 40, 19, 48, 21, 56);
+    stroke(1, 4, 36, 40, 44, 45, 47, 55);
+    stroke(4, 2, 15, 58, 23, 58);
+    stroke(4, 2, 43, 58, 50, 58);
+    fill(2, 10, 23, 44, 23, 38, 42, 18, 42);
+    oval(3, 23, 29, 10, 6);
+    oval(3, 34, 29, 8, 6);
+    stroke(2, 5, 14, 27, 10, 39, 17, 44);
+    stroke(2, 4, 41, 28, 49, 37, 53, 32 + b);
+    fill(4, 19, 36, 38, 36, 43, 46, 15, 46);
+    stroke(5, 1, 19, 38, 38, 38);
+    stroke(5, 1, 53, 13 + b * 3, 53, 48);
+    fill(4, 44, 7 + b * 3, 59, 7 + b * 3, 56, 12 + b * 3, 60, 20 + b * 3, 44, 20 + b * 3, 47, 13 + b * 3);
+    stroke(7, 1, 44, 7 + b * 3, 47, 13 + b * 3, 44, 20 + b * 3);
+    for (const s of [-1, 1]) {
+      arc(6, 2.5, 28 + s * 7, 17, 28 + s * 20, 20, 28 + s * 17, 6);
+      fill(6, 28 + s * 19, 11, 28 + s * 17, 3, 28 + s * 14, 11);
+    }
+    oval(1, 28, 18, 11);
+    eye(23, 18, 5);
+    eye(33, 18, 5);
+    oval(3, 28, 25, 8, 5);
+    oval(1, 25, 24, 2);
+    oval(1, 31, 24, 2);
+    arc(5, 1, 25, 26, 28, 33, 31, 26);
+  }),
+  cutout('siren', '303456 296da3 54c4cd a04570 f7c256 ffb984', ({ stroke, fill, oval, eye, arc, beat: b }) => {
+    fill(1, 11, 58, 23, 48, 41, 47, 56, 59);
+    fill(2, 23, 48, 41, 47, 33, 54);
+    for (const s of [-1, 1]) {
+      const x = 32 + s * 5;
+      stroke(5, 1, x, 36, x + s * 2, 48, x + s * 5, 49);
+      for (let j = 0; j < 5; j++) {
+        const y = 14 + j * 8 + b * 3;
+        fill(j % 2 ? 2 : 3, x, 29, 32 + s * 16, 20, 32 + s * 28, y, 32 + s * 22, y + 6, x, 36);
+        stroke(1, 1, x, 31, 32 + s * 26, y + 3);
+      }
+    }
+    oval(2, 32, 32, 9, 10);
+    fill(6, 23, 22, 41, 22, 32, 34);
+    oval(4, 32, 16, 10, 12);
+    oval(6, 32, 16, 7, 8);
+    arc(4, 2, 25, 9, 29, 16, 41, 9);
+    stroke(1, 0, 27, 16, 30, 17);
+    stroke(1, 0, 34, 17, 37, 16);
+    oval(4, 32, 20, 2, 2);
+    stroke(5, 1, 26, 28, 32, 34, 38, 28);
+    for (let i = 0; i < 2; i++) {
+      const x = 10 + i * 40,
+        y = 11 + 3 * b + i;
+      oval(5, x, y, 3, 2);
+      stroke(5, 1, x + 2, y, x + 2, y - 6, x + 5, y - 5);
+    }
+  }),
 ];
