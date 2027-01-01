@@ -1,7 +1,7 @@
-/** 32×32 palette canvas used to hand-place every Nanogramic sprite. */
+/** 64×64 palette canvas used to hand-place every Nanogramic sprite. */
 
-export const W = 32;
-export const H = 32;
+export const W = 64;
+export const H = 64;
 const ORDER = ['.', 'o', '1', '2', '3', '4', '5', '6', '7'];
 
 export class Pix {

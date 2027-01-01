@@ -13,45 +13,104 @@ const BAYER = [
 type RGB = [number, number, number];
 
 const BIOME_DAY: RGB[] = [
-  [214, 228, 238],
-  [154, 176, 168],
-  [212, 176, 96],
-  [168, 176, 72],
-  [36, 122, 78],
-  [46, 118, 72],
-  [112, 146, 78],
+  [181, 234, 248],
+  [108, 180, 191],
+  [227, 158, 98],
+  [153, 176, 92],
+  [27, 148, 122],
+  [41, 159, 147],
+  [101, 176, 137],
 ];
 const BIOME_NIGHT: RGB[] = [
-  [28, 36, 52],
-  [16, 28, 32],
-  [42, 32, 22],
-  [18, 28, 16],
-  [6, 22, 16],
-  [8, 24, 18],
-  [14, 26, 16],
+  [77, 101, 167],
+  [60, 77, 130],
+  [120, 69, 112],
+  [56, 77, 108],
+  [25, 85, 100],
+  [25, 74, 100],
+  [38, 83, 116],
 ];
 
+// Continuous seeded value noise keeps relief aligned across zoom and replay.
+function noise(x: number, y: number): number {
+  const grid = (a: number, b: number) => {
+    let n = Math.imul(a, 374761393) + Math.imul(b, 668265263);
+    n = Math.imul(n ^ (n >>> 13), 1274126177);
+    return ((n ^ (n >>> 16)) >>> 0) / 4294967296;
+  };
+  const i = Math.floor(x),
+    j = Math.floor(y);
+  const ease = (u: number) => u * u * (3 - 2 * u);
+  const u = ease(x - i),
+    v = ease(y - j);
+  return (
+    (1 - v) * ((1 - u) * grid(i, j) + u * grid(i + 1, j)) + v * ((1 - u) * grid(i, j + 1) + u * grid(i + 1, j + 1))
+  );
+}
+
+function elevation(x: number, y: number) {
+  return (
+    noise(x / 24, y / 17) * 0.48 + noise(x / 9, y / 6) * 0.3 + noise(x / 3, y / 3) * 0.16 + noise(x, y) * 0.06
+  );
+}
+
 const CITIES: { lat: number; lon: number; w: number }[] = [
-  { lat: 35.68, lon: 139.69, w: 3 }, { lat: 34.69, lon: 135.5, w: 2 }, { lat: 43.06, lon: 141.35, w: 1 },
-  { lat: 37.57, lon: 126.98, w: 3 }, { lat: 35.18, lon: 129.08, w: 1 },
-  { lat: 39.9, lon: 116.4, w: 3 }, { lat: 31.23, lon: 121.47, w: 3 }, { lat: 22.3, lon: 114.17, w: 2 },
-  { lat: 25.03, lon: 121.57, w: 2 }, { lat: 14.6, lon: 120.98, w: 3 }, { lat: -6.21, lon: 106.85, w: 3 },
-  { lat: 13.75, lon: 100.5, w: 3 }, { lat: 1.35, lon: 103.82, w: 2 }, { lat: 10.82, lon: 106.63, w: 2 },
-  { lat: 28.61, lon: 77.21, w: 3 }, { lat: 19.08, lon: 72.88, w: 3 }, { lat: 22.57, lon: 88.36, w: 2 },
-  { lat: 24.86, lon: 67.01, w: 2 }, { lat: 23.81, lon: 90.41, w: 2 },
-  { lat: 25.2, lon: 55.27, w: 2 }, { lat: 24.71, lon: 46.68, w: 2 }, { lat: 35.69, lon: 51.39, w: 2 },
-  { lat: 41.01, lon: 28.96, w: 3 }, { lat: 55.76, lon: 37.62, w: 3 }, { lat: 59.93, lon: 30.34, w: 2 },
-  { lat: 30.04, lon: 31.24, w: 3 }, { lat: 6.52, lon: 3.38, w: 3 }, { lat: -1.29, lon: 36.82, w: 2 },
-  { lat: -26.2, lon: 28.05, w: 2 }, { lat: -33.92, lon: 18.42, w: 1 }, { lat: 33.57, lon: -7.59, w: 1 },
-  { lat: 51.51, lon: -0.13, w: 3 }, { lat: 48.86, lon: 2.35, w: 3 }, { lat: 52.52, lon: 13.41, w: 2 },
-  { lat: 40.42, lon: -3.7, w: 2 }, { lat: 41.9, lon: 12.5, w: 2 }, { lat: 52.23, lon: 21.01, w: 1 },
-  { lat: 50.08, lon: 14.44, w: 1 }, { lat: 59.33, lon: 18.07, w: 1 }, { lat: 60.17, lon: 24.94, w: 1 },
-  { lat: 40.71, lon: -74.01, w: 3 }, { lat: 34.05, lon: -118.24, w: 3 }, { lat: 41.88, lon: -87.63, w: 2 },
-  { lat: 19.43, lon: -99.13, w: 3 }, { lat: -23.55, lon: -46.63, w: 3 }, { lat: -22.91, lon: -43.17, w: 2 },
-  { lat: -34.6, lon: -58.38, w: 3 }, { lat: -12.05, lon: -77.04, w: 2 },
-  { lat: -33.87, lon: 151.21, w: 2 }, { lat: -37.81, lon: 144.96, w: 2 }, { lat: -36.85, lon: 174.76, w: 1 },
-  { lat: 49.28, lon: -123.12, w: 1 }, { lat: 43.65, lon: -79.38, w: 2 }, { lat: 21.31, lon: -157.86, w: 1 },
-  { lat: 64.15, lon: -21.94, w: 1 }, { lat: -26.2, lon: 28.04, w: 1 },
+  { lat: 35.68, lon: 139.69, w: 3 },
+  { lat: 34.69, lon: 135.5, w: 2 },
+  { lat: 43.06, lon: 141.35, w: 1 },
+  { lat: 37.57, lon: 126.98, w: 3 },
+  { lat: 35.18, lon: 129.08, w: 1 },
+  { lat: 39.9, lon: 116.4, w: 3 },
+  { lat: 31.23, lon: 121.47, w: 3 },
+  { lat: 22.3, lon: 114.17, w: 2 },
+  { lat: 25.03, lon: 121.57, w: 2 },
+  { lat: 14.6, lon: 120.98, w: 3 },
+  { lat: -6.21, lon: 106.85, w: 3 },
+  { lat: 13.75, lon: 100.5, w: 3 },
+  { lat: 1.35, lon: 103.82, w: 2 },
+  { lat: 10.82, lon: 106.63, w: 2 },
+  { lat: 28.61, lon: 77.21, w: 3 },
+  { lat: 19.08, lon: 72.88, w: 3 },
+  { lat: 22.57, lon: 88.36, w: 2 },
+  { lat: 24.86, lon: 67.01, w: 2 },
+  { lat: 23.81, lon: 90.41, w: 2 },
+  { lat: 25.2, lon: 55.27, w: 2 },
+  { lat: 24.71, lon: 46.68, w: 2 },
+  { lat: 35.69, lon: 51.39, w: 2 },
+  { lat: 41.01, lon: 28.96, w: 3 },
+  { lat: 55.76, lon: 37.62, w: 3 },
+  { lat: 59.93, lon: 30.34, w: 2 },
+  { lat: 30.04, lon: 31.24, w: 3 },
+  { lat: 6.52, lon: 3.38, w: 3 },
+  { lat: -1.29, lon: 36.82, w: 2 },
+  { lat: -26.2, lon: 28.05, w: 2 },
+  { lat: -33.92, lon: 18.42, w: 1 },
+  { lat: 33.57, lon: -7.59, w: 1 },
+  { lat: 51.51, lon: -0.13, w: 3 },
+  { lat: 48.86, lon: 2.35, w: 3 },
+  { lat: 52.52, lon: 13.41, w: 2 },
+  { lat: 40.42, lon: -3.7, w: 2 },
+  { lat: 41.9, lon: 12.5, w: 2 },
+  { lat: 52.23, lon: 21.01, w: 1 },
+  { lat: 50.08, lon: 14.44, w: 1 },
+  { lat: 59.33, lon: 18.07, w: 1 },
+  { lat: 60.17, lon: 24.94, w: 1 },
+  { lat: 40.71, lon: -74.01, w: 3 },
+  { lat: 34.05, lon: -118.24, w: 3 },
+  { lat: 41.88, lon: -87.63, w: 2 },
+  { lat: 19.43, lon: -99.13, w: 3 },
+  { lat: -23.55, lon: -46.63, w: 3 },
+  { lat: -22.91, lon: -43.17, w: 2 },
+  { lat: -34.6, lon: -58.38, w: 3 },
+  { lat: -12.05, lon: -77.04, w: 2 },
+  { lat: -33.87, lon: 151.21, w: 2 },
+  { lat: -37.81, lon: 144.96, w: 2 },
+  { lat: -36.85, lon: 174.76, w: 1 },
+  { lat: 49.28, lon: -123.12, w: 1 },
+  { lat: 43.65, lon: -79.38, w: 2 },
+  { lat: 21.31, lon: -157.86, w: 1 },
+  { lat: 64.15, lon: -21.94, w: 1 },
+  { lat: -26.2, lon: 28.04, w: 1 },
 ];
 
 function decodeDist(b64: string): Uint8Array {
@@ -83,7 +142,7 @@ export function sunPosition(date: Date): { decl: number; lon: number } {
   const day = (date.getTime() - start) / 86_400_000;
   const decl = -23.44 * Math.cos((2 * Math.PI * (day + 10)) / 365);
   const hours = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
-  return { decl, lon: ((12 - hours) * 15 + 540) % 360 - 180 };
+  return { decl, lon: (((12 - hours) * 15 + 540) % 360) - 180 };
 }
 
 export function project(lat: number, lon: number): [number, number] {
@@ -97,16 +156,18 @@ function mix(a: RGB, b: RGB, t: number): RGB {
 }
 
 function oceanDay(depth: number): RGB {
-  if (depth < 3) return [32, 150, 168];
-  if (depth < 8) return [18, 78, 156];
-  if (depth < 16) return [12, 46, 120];
-  return [7, 22, 72];
+  if (depth < 2) return [49, 170, 188];
+  if (depth < 4) return [17, 105, 146];
+  if (depth < 8) return [15, 74, 122];
+  if (depth < 14) return [14, 54, 99];
+  return [11, 34, 72];
 }
 
 function oceanNight(depth: number): RGB {
-  if (depth < 3) return [8, 22, 48];
-  if (depth < 8) return [6, 14, 36];
-  return [4, 8, 24];
+  if (depth < 2) return [44, 116, 170];
+  if (depth < 4) return [26, 66, 119];
+  if (depth < 8) return [18, 43, 84];
+  return [8, 17, 48];
 }
 
 export class EarthMap {
@@ -120,6 +181,8 @@ export class EarthMap {
   private readonly cities: { x: number; y: number; w: number; phase: number }[];
   private readonly clouds: { x: number; y: number; rx: number; ry: number; speed: number }[];
 
+  private relief = new Float32Array(MAP_W * MAP_H);
+  private lastFrame = -1;
   constructor() {
     this.canvas = document.createElement('canvas');
     this.canvas.width = MAP_W;
@@ -137,7 +200,14 @@ export class EarthMap {
       for (let x = 0; x < MAP_W; x++) {
         const i = y * MAP_W + x;
         const lon = ((x + 0.5) / MAP_W) * 360 - 180;
-        if (this.dist[i] === 0) this.biome[i] = biomeAt(lat, lon);
+        const e = elevation(x, y);
+        if (this.dist[i] === 0) {
+          this.biome[i] = biomeAt(lat + (e - 0.5) * 21, lon + (noise(x / 8, y / 8) - 0.5) * 13);
+          const slope = e - elevation(x - 1, y - 1);
+          this.relief[i] = Math.round((slope * 240 + (e - 0.5) * 48) / 7) * 7;
+        } else {
+          this.relief[i] = Math.round((e - 0.5) * 7) * 3;
+        }
         if (this.dist[i] === 0) {
           const water =
             (x > 0 && this.dist[i - 1] > 0) ||
@@ -162,6 +232,9 @@ export class EarthMap {
   }
 
   render(now: number, date: Date): void {
+    const tick = Math.floor(now / 100);
+    if (tick === this.lastFrame) return;
+    this.lastFrame = tick;
     const { decl, lon: sunLon } = sunPosition(date);
     const delta = (decl * Math.PI) / 180;
     const sinD = Math.sin(delta);
@@ -186,35 +259,32 @@ export class EarthMap {
         const i = y * MAP_W + x;
         const zen = rowA[y] + rowB[y] * cosHa[x];
         const dither = BAYER[y & 3][x & 3] / 16;
-        const dayness = (zen + 0.18) / 1.2;
-        let band = 0;
-        if (dayness > 0.78) band = 3;
-        else if (dayness > 0.5 + dither * 0.12) band = 2;
-        else if (dayness > 0.22 + dither * 0.18) band = 1;
-        const t = band / 3;
-        this.light[i] = band * 85;
+        const t = Math.max(0, Math.min(1, Math.round((zen * 0.72 + 0.48) * 12 + dither - 0.5) / 12));
+        this.light[i] = t * 255;
         const depth = this.dist[i];
         let rgb: RGB;
         if (depth === 0) {
           const b = this.biome[i];
           rgb = mix(BIOME_NIGHT[b], BIOME_DAY[b], t);
           if (this.coast[i]) {
-            const shore: RGB = t > 0.4 ? [120, 245, 214] : [28, 90, 110];
+            const shore: RGB = t > 0.4 ? [120, 245, 214] : [71, 188, 216];
             rgb = mix(rgb, shore, 0.72);
           }
         } else {
           rgb = mix(oceanNight(depth), oceanDay(depth), t);
-          if ((x * 3 + y * 5 + frame) % 29 === 0) {
+          if ((x * 3 + y * 53 + frame + (i % 17)) % 251 === 0) {
             rgb = [rgb[0] + 18, rgb[1] + 28, rgb[2] + 36];
           }
           if (x % 60 === 0 || y % 60 === 0) {
-            rgb = [rgb[0] * 0.82, rgb[1] * 0.86, rgb[2] * 0.9];
+            rgb = [rgb[0] + 3, rgb[1] + 11, rgb[2] + 16];
           }
         }
         const o = i * 4;
-        data[o] = rgb[0];
-        data[o + 1] = rgb[1];
-        data[o + 2] = rgb[2];
+        const light = this.relief[i];
+        const dusk = Math.max(0, 1 - Math.abs(zen) * 8);
+        data[o] = rgb[0] + light + dusk * 16;
+        data[o + 1] = rgb[1] + light;
+        data[o + 2] = rgb[2] + light + dusk * 13;
         data[o + 3] = 255;
       }
     }
@@ -227,7 +297,7 @@ export class EarthMap {
   private paintClouds(now: number): void {
     const data = this.image.data;
     for (const cloud of this.clouds) {
-      const cx = (cloud.x + now * 0.004 * cloud.speed) % (MAP_W + cloud.rx * 2);
+      const cx = (cloud.x + now * 0.0006 * cloud.speed) % (MAP_W + cloud.rx * 2);
       const x0 = Math.max(0, Math.floor(cx - cloud.rx));
       const x1 = Math.min(MAP_W - 1, Math.ceil(cx + cloud.rx));
       const y0 = Math.max(0, Math.floor(cloud.y - cloud.ry));
@@ -236,11 +306,13 @@ export class EarthMap {
         for (let x = x0; x <= x1; x++) {
           const nx = (x - cx) / cloud.rx;
           const ny = (y - cloud.y) / cloud.ry;
-          if (nx * nx + ny * ny > 1) continue;
+          const mass =
+            1 - nx * nx - ny * ny + 0.3 * Math.sin(nx * 12 + ny * 2) + 0.16 * Math.cos(nx * 22 - ny * 4);
+          if (mass < 0.35) continue;
           if ((x + y + cloud.x) % 3 === 0) continue;
           const i = y * MAP_W + x;
           const day = this.light[i] / 255;
-          const lift = 40 + day * 150;
+          const lift = (14 + day * 28) * mass;
           const o = i * 4;
           data[o] = Math.min(255, data[o] + lift);
           data[o + 1] = Math.min(255, data[o + 1] + lift);

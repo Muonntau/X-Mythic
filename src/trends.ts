@@ -70,6 +70,7 @@ export function freshness(data: TrendFile, now = Date.now()): { mode: 'LIVE' | '
 
 export function ageLabel(ageMs: number): string {
   const min = Math.round(ageMs / 60000);
+  if (min >= 1440) return `${Math.floor(min / 1440)}d ago`;
   if (min < 90) return `${min} min ago`;
   const hr = Math.max(1, Math.round(min / 60));
   return `${hr} hr ago`;

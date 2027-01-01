@@ -32,6 +32,8 @@ jobs:
           cache: npm
       - name: Install
         run: npm ci
+      - name: Validate published trends
+        run: node scripts/check-data.mjs
       - name: Build
         run: npm run build
       - name: Setup Pages

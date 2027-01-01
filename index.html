@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#07051a" />
+    <meta name="theme-color" content="#080f24" />
     <title>X-Mythic — Nanogramic Entities</title>
     <meta
       name="description"
@@ -24,6 +24,16 @@
           <span id="stat-entities">0 entities</span>
           <span id="stat-codex">Codex 0</span>
         </div>
+        <select id="travel" aria-label="Jump to a continent">
+          <option value="">Explore…</option>
+          <option value="40,-100">North America</option>
+          <option value="-16,-60">South America</option>
+          <option value="49,14">Europe</option>
+          <option value="4,21">Africa</option>
+          <option value="28,103">Asia</option>
+          <option value="-24,145">Oceania</option>
+          <option value="world">World</option>
+        </select>
         <nav class="tools" aria-label="Map tools">
           <button type="button" id="btn-bestiary" aria-pressed="false">Bestiary</button>
           <button type="button" id="btn-replay">Replay</button>
@@ -61,7 +71,7 @@
           </div>
           <button type="button" id="lore-close" aria-label="Close lore">×</button>
         </div>
-        <canvas id="lore-sprite" width="32" height="32"></canvas>
+        <canvas id="lore-sprite" width="64" height="64"></canvas>
         <blockquote id="lore-quip" class="quip"></blockquote>
         <p id="lore-myth"></p>
         <p id="lore-nano"></p>

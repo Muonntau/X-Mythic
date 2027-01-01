@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <rect width="16" height="16" fill="#07051a"/>
-  <rect x="8" y="2" width="2" height="2" fill="#f26522"/>
-  <rect x="6" y="4" width="6" height="2" fill="#f26522"/>
-  <rect x="5" y="6" width="7" height="2" fill="#ffd09a"/>
-  <rect x="7" y="6" width="1" height="1" fill="#07051a"/>
-  <rect x="4" y="8" width="8" height="3" fill="#f26522"/>
-  <rect x="2" y="7" width="3" height="2" fill="#ff2bd6"/>
-  <rect x="1" y="5" width="2" height="2" fill="#ffd09a"/>
-  <rect x="3" y="11" width="2" height="3" fill="#f26522"/>
-  <rect x="7" y="11" width="2" height="3" fill="#f26522"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<path fill="#0c1935" d="M4 0h24v4h4v24h-4v4H4v-4H0V4h4z"/>
+<path fill="#69f5df" d="M2 4l11 6h6l11-6-3 13 2 4-13 9L3 21l2-4z"/>
+<path fill="#254682" d="M7 11l9 6 9-6-2 9-7 6-7-6z"/>
+<path fill="#fff8ca" d="M8 15l6 3v3l-5-2zm16 0-6 3v3l5-2z"/>
+<path fill="#ffac57" d="M16 1l4 6-4 6-4-6z"/>
 </svg>

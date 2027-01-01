@@ -153,7 +153,7 @@ function focusRegion(regionId: string): void {
   const [mx, my] = project(region.anchors[0].lat, region.anchors[0].lon);
   camera.cx = mx;
   camera.cy = my;
-  camera.s = Math.max(camera.s, Math.min(8, (Math.min(viewW, viewH) / 180)));
+  camera.s = Math.max(camera.s, Math.min(8, Math.min(viewW, viewH) / 180));
   clampCamera();
 }
 
@@ -163,11 +163,17 @@ function moodOf(count: number | null): number {
 }
 
 function quipFor(order: SpawnOrder, kind: 'pet' | 'say' | 'meet', salt: string, other = ''): string {
-  return spokenLine(order.creatureId, kind, salt, {
-    trend: order.trend.name,
-    place: order.anchorName,
-    other,
-  }, order.trend.name);
+  return spokenLine(
+    order.creatureId,
+    kind,
+    salt,
+    {
+      trend: order.trend.name,
+      place: order.anchorName,
+      other,
+    },
+    order.trend.name,
+  );
 }
 
 function refreshTicker(): void {
@@ -233,25 +239,32 @@ function spawnOne(order: SpawnOrder, born = performance.now()): Live {
 
 function maintain(now: number): void {
   if (now < replayUntil || !orders.length) return;
+  const previous = entities.length;
   entities = entities.filter((entity) => now - entity.born < entity.life);
-  let guard = 0;
-  while (entities.length < Math.min(orders.length, 64) && guard < 80) {
-    spawnOne(orders[cursor % orders.length], now - (guard < 4 ? 0 : 1200));
-    cursor += 1;
-    guard += 1;
+  if (entities.length < previous) cursor = (cursor + 1) % orders.length;
+  const occupied = new Set(entities.map((e) => e.order.regionId));
+  // Rotate through local reports instead of stacking copies of a creature.
+  for (let i = 0; i < orders.length; i++) {
+    const order = orders[(cursor + i) % orders.length];
+    if (occupied.has(order.regionId)) continue;
+    occupied.add(order.regionId);
+    spawnOne(order, now - 1200);
   }
 }
 
+let replayTimer = 0;
 function replay(): void {
+  clearTimeout(replayTimer);
   entities = [];
   cursor = 0;
   replayUntil = performance.now() + orders.length * 260 + 800;
   let index = 0;
   const step = (): void => {
     if (index >= orders.length) return;
-    spawnOne(orders[index]);
-    index += 1;
-    window.setTimeout(step, 260);
+    const order = orders[index++];
+    entities = entities.filter((e) => e.order.regionId !== order.regionId);
+    spawnOne(order);
+    replayTimer = window.setTimeout(step, 260);
   };
   step();
 }
@@ -264,7 +277,8 @@ function renderBestiary(): void {
   bestiaryList.replaceChildren();
   for (const creature of CREATURES) {
     const region = REGION_BY_ID.get(creature.regionId);
-    const hay = `${creature.name} ${creature.culture} ${region?.name ?? ''} ${voiceFor(creature.id)?.myth ?? ''}`.toLowerCase();
+    const hay =
+      `${creature.name} ${creature.culture} ${region?.name ?? ''} ${voiceFor(creature.id)?.myth ?? ''}`.toLowerCase();
     if (query && !hay.includes(query)) continue;
     if (regionFilter && creature.regionId !== regionFilter) continue;
     const filed = codex.has(creature.id);
@@ -277,8 +291,8 @@ function renderBestiary(): void {
     button.type = 'button';
     button.className = filed ? 'row seen' : 'row unseen';
     const thumb = document.createElement('canvas');
-    thumb.width = 32;
-    thumb.height = 32;
+    thumb.width = 64;
+    thumb.height = 64;
     const thumbCtx = thumb.getContext('2d');
     const frame = sprites[creature.id]?.[0];
     if (thumbCtx && frame) {
@@ -321,6 +335,7 @@ function utter(entity: Live, text: string, ms = 4600): void {
 }
 
 function openLore(creatureId: string, order?: SpawnOrder | null, speak: 'pet' | 'say' | 'none' = 'pet'): void {
+  audio.blip(329.63);
   const creature = CREATURE_BY_ID.get(creatureId);
   const voice = voiceFor(creatureId);
   if (!creature || !voice) return;
@@ -334,11 +349,17 @@ function openLore(creatureId: string, order?: SpawnOrder | null, speak: 'pet' | 
   loreNano.textContent = voice.nano;
   const salt = `${creatureId}|${loreOrder?.trend.name ?? 'quiet'}|${Math.floor(performance.now() / 700)}`;
   const quip = loreOrder
-    ? spokenLine(creatureId, 'say', salt, {
-      trend: loreOrder.trend.name,
-      place: loreOrder.anchorName,
-      other: '',
-    }, loreOrder.trend.name)
+    ? spokenLine(
+        creatureId,
+        'say',
+        salt,
+        {
+          trend: loreOrder.trend.name,
+          place: loreOrder.anchorName,
+          other: '',
+        },
+        loreOrder.trend.name,
+      )
     : voice.pet[hashString(salt) % voice.pet.length];
   loreQuip.textContent = quip;
   const speaker = liveFor(creatureId);
@@ -353,7 +374,9 @@ function openLore(creatureId: string, order?: SpawnOrder | null, speak: 'pet' | 
     link.target = '_blank';
     link.rel = 'noreferrer';
     link.textContent = loreOrder.trend.name;
-    const suffix = document.createTextNode(` · ${formatCount(loreOrder.trend.tweet_count)} posts · ${loreOrder.anchorName}`);
+    const suffix = document.createTextNode(
+      ` · ${formatCount(loreOrder.trend.tweet_count)} posts · ${loreOrder.anchorName}`,
+    );
     loreSummon.append(prefix, link, suffix);
   } else {
     loreSummon.textContent = codex.has(creatureId)
@@ -364,7 +387,7 @@ function openLore(creatureId: string, order?: SpawnOrder | null, speak: 'pet' | 
   const loreCtx = loreSprite.getContext('2d');
   if (loreCtx && frame) {
     loreCtx.imageSmoothingEnabled = false;
-    loreCtx.clearRect(0, 0, 32, 32);
+    loreCtx.clearRect(0, 0, 64, 64);
     loreCtx.drawImage(frame, 0, 0);
   }
   lore.hidden = false;
@@ -376,11 +399,18 @@ function closeLore(): void {
 
 function setStatus(mode: 'LIVE' | 'SNAPSHOT', age: string): void {
   statusEl.textContent = `${mode} · updated ${age}`;
+  statusEl.title = 'Last published X trends. The page checks for updates every three minutes.';
   statusEl.classList.toggle('live', mode === 'LIVE');
   document.body.dataset.mode = mode;
 }
 
 function applyTrends(data: TrendFile): void {
+  if (trendFile && trendFile.generated_at !== data.generated_at) {
+    entities = [];
+    cursor = 0;
+    replayUntil = 0;
+    clearTimeout(replayTimer);
+  }
   trendFile = data;
   orders = planSpawns(data);
   const fresh = freshness(data);
@@ -409,7 +439,11 @@ function strokeRing(x: number, y: number, radius: number, color: string): void {
   }
 }
 
+// Displace nearby encounters just enough to make each one selectable.
 function drawEntities(now: number): void {
+  const placed: Live[] = [];
+  const size = Math.round(Math.min(104, Math.max(viewW < 650 ? 36 : 46, 27 * camera.s)));
+  const spacing = size * 0.84;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   for (const entity of entities) {
     const age = now - entity.born;
@@ -423,25 +457,46 @@ function drawEntities(now: number): void {
       alpha = Math.max(0, remain / 1000);
       glitch = 1 - alpha;
     }
-    const seconds = reduce ? 0 : age / 1000;
-    const lat = entity.order.lat + Math.sin(seconds * 0.45 + entity.seed) * 0.25;
-    const lon = entity.order.lon + Math.cos(seconds * 0.32 + entity.seed) * 0.32;
+    const lat = entity.order.lat;
+    const lon = entity.order.lon;
     const [mx, my] = project(lat, lon);
-    const sx = viewW / 2 + (mx - camera.cx) * camera.s;
-    const sy = viewH / 2 + (my - camera.cy) * camera.s;
+    const ax = viewW / 2 + (mx - camera.cx) * camera.s;
+    const ay = viewH / 2 + (my - camera.cy) * camera.s;
+    let sx = ax,
+      sy = ay;
+    const near = placed.filter((e) => Math.abs(e.sx - ax) < size * 5 && Math.abs(e.sy - ay) < size * 5);
+    for (let ring = 1; ring <= 4 && near.some((e) => Math.hypot(sx - e.sx, sy - e.sy) < spacing); ring++) {
+      for (let k = 0; k < ring * 6; k++) {
+        const angle = (k * Math.PI) / (3 * ring);
+        sx = ax + Math.cos(angle) * size * ring;
+        sy = ay + Math.sin(angle) * size * ring;
+        if (sy < 104 || sy > viewH - 60 || sx < size / 2 || sx > viewW - size / 2) continue;
+        if (near.every((e) => Math.hypot(sx - e.sx, sy - e.sy) >= spacing)) break;
+      }
+    }
+    placed.push(entity);
     const frames = sprites[entity.order.creatureId];
     if (!frames) continue;
-    const frame = frames[Math.abs(Math.floor(now / 180 + entity.seed)) % frames.length];
-    const size = Math.round(Math.min(88, Math.max(32, 18 * camera.s)));
-    const bounce = now < entity.bounceUntil ? Math.sin(((entity.bounceUntil - now) / 700) * Math.PI) * 6 : 0;
+    const frame = frames[Math.abs(Math.floor((reduce ? 0 : now) / 315 + entity.seed)) % frames.length];
+
+    const bounce =
+      !reduce && now < entity.bounceUntil ? Math.sin(((entity.bounceUntil - now) / 700) * Math.PI) * 6 : 0;
     entity.sx = sx;
     entity.sy = sy - bounce;
     entity.size = size;
     if (sx < -90 || sy < -90 || sx > viewW + 90 || sy > viewH + 90) continue;
     ctx.save();
     ctx.globalAlpha = alpha;
+    if (Math.abs(sx - ax) + Math.abs(sy - ay) > size * 0.7) {
+      ctx.strokeStyle = '#bbf6ff5c';
+      ctx.beginPath();
+      ctx.moveTo(ax, ay);
+      ctx.lineTo(sx, sy);
+      ctx.stroke();
+    }
+
     ctx.imageSmoothingEnabled = false;
-    if (glitch > 0.08) {
+    if (!reduce && glitch > 0.08) {
       ctx.drawImage(frame, sx - size / 2 + 4, sy - size / 2, size, size);
       ctx.globalCompositeOperation = 'lighter';
       ctx.drawImage(frame, sx - size / 2 - 4, sy - size / 2, size, size);
@@ -450,9 +505,9 @@ function drawEntities(now: number): void {
     ctx.drawImage(frame, entity.sx - size / 2, entity.sy - size / 2, size, size);
     ctx.restore();
     const mood = moodOf(entity.order.trend.tweet_count);
-    if (entity.order.ascended || mood > 0.72) strokeRing(sx, entity.sy, size * (0.5 + mood * 0.15), '#d6ff3f');
-    if (age < 1100) strokeRing(sx, entity.sy, (age / 1100) * size * (mood > 0.72 ? 1 : 0.7), '#3dfff2');
-    if (entity.uid === selectedUid) strokeRing(sx, entity.sy, size * 0.72, '#ff2bd6');
+
+    if (!reduce && age < 1100) strokeRing(sx, entity.sy, (age / 1100) * size * (mood > 0.72 ? 1 : 0.7), '#3dfff2');
+    if (entity.uid === selectedUid) strokeRing(sx, entity.sy, size * 0.64, '#ff89b8');
   }
 }
 
@@ -485,13 +540,16 @@ function maybeBanter(now: number): void {
 }
 
 function syncBubbles(now: number): void {
-  const speaking = entities.filter((entity) => entity.line && entity.lineUntil > now && entity.sx > -20 && entity.sx < viewW + 20);
-  const keep = new Set(speaking.map((entity) => entity.uid));
-  for (const child of [...bubbles.children]) {
-    const id = Number((child as HTMLElement).dataset.uid);
-    if (!keep.has(id)) child.remove();
-  }
-  for (const entity of speaking.slice(0, 4)) {
+  const speaking = entities.filter(
+    (entity) => entity.line && entity.lineUntil > now && entity.sx > -20 && entity.sx < viewW + 20,
+  );
+  const visible = speaking
+    .filter((e) => e.sy > 80 && e.sy < viewH - 40)
+    .sort((a, b) => Number(b.uid === selectedUid) - Number(a.uid === selectedUid) || b.lineUntil - a.lineUntil)
+    .slice(0, viewW < 800 ? 1 : 2);
+  const keep = new Set(visible.map((e) => String(e.uid)));
+  for (const node of [...bubbles.children]) if (!keep.has((node as HTMLElement).dataset.uid ?? '')) node.remove();
+  for (const [index, entity] of visible.entries()) {
     let node = bubbles.querySelector<HTMLElement>(`[data-uid="${entity.uid}"]`);
     if (!node) {
       node = document.createElement('p');
@@ -499,29 +557,32 @@ function syncBubbles(now: number): void {
       node.dataset.uid = String(entity.uid);
       bubbles.append(node);
     }
-    node.textContent = entity.line;
-    const top = Math.min(viewH - 72, Math.max(128, entity.sy - entity.size * 0.72));
-    node.style.left = `${Math.min(viewW - 24, Math.max(24, entity.sx))}px`;
-    node.style.top = `${top}px`;
+    const name = CREATURE_BY_ID.get(entity.order.creatureId)?.name ?? '';
+    if (node.textContent !== entity.line) node.textContent = entity.line;
+    if (node.dataset.speaker !== name) node.dataset.speaker = name;
+    node.style.left = index === 0 ? '20px' : 'auto';
+    node.style.right = index === 0 ? 'auto' : '20px';
   }
 }
 
 function frame(now: number): void {
   maintain(now);
   maybeBanter(now);
-  earth.render(now, new Date());
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  earth.render(still ? Math.floor(now / 60000) * 60000 : now, new Date());
   ctx.imageSmoothingEnabled = false;
   const destW = Math.max(1, Math.round(MAP_W * camera.s));
   const destH = Math.max(1, Math.round(MAP_H * camera.s));
   const dx = Math.round(viewW / 2 - camera.cx * camera.s);
   const dy = Math.round(viewH / 2 - camera.cy * camera.s);
   ctx.clearRect(0, 0, viewW, viewH);
-  ctx.fillStyle = '#05030f';
+  ctx.fillStyle = '#080f24';
   ctx.fillRect(0, 0, viewW, viewH);
   ctx.drawImage(earth.canvas, dx, dy, destW, destH);
   drawEntities(now);
   syncBubbles(now);
-  statEntities.textContent = `${entities.length} on the map`;
+  if (statEntities.textContent !== `${entities.length} on the map`)
+    statEntities.textContent = `${entities.length} on the map`;
   canvas.dataset.cx = camera.cx.toFixed(2);
   canvas.dataset.cy = camera.cy.toFixed(2);
   canvas.dataset.cs = camera.s.toFixed(4);
@@ -539,7 +600,7 @@ function pick(sx: number, sy: number): Live | null {
   let bestDist = Infinity;
   for (const entity of entities) {
     const dist = Math.hypot(entity.sx - sx, entity.sy - sy);
-    const limit = Math.max(36, entity.size * 0.65);
+    const limit = Math.max(23, entity.size * 0.6);
     if (dist <= limit && dist < bestDist) {
       best = entity;
       bestDist = dist;
@@ -563,8 +624,10 @@ function updateHover(point: { x: number; y: number }): void {
   if (hovered) {
     canvas.classList.add('over-entity');
     hoverEl.hidden = false;
-    hoverEl.textContent = CREATURE_BY_ID.get(hovered.order.creatureId)?.name ?? '';
-    hoverEl.style.left = `${point.x + 14}px`;
+    hoverEl.textContent = [CREATURE_BY_ID.get(hovered.order.creatureId)?.name, hovered.order.anchorName].join(
+      ' · ',
+    );
+    hoverEl.style.left = `${Math.max(4, Math.min(viewW - hoverEl.offsetWidth - 8, point.x + 14))}px`;
     hoverEl.style.top = `${point.y + 14}px`;
   } else {
     canvas.classList.remove('over-entity');
@@ -660,17 +723,23 @@ function endPointer(event: PointerEvent): void {
 
 window.addEventListener('pointerup', endPointer);
 window.addEventListener('pointercancel', endPointer);
-canvas.addEventListener('wheel', (event) => {
-  if (event.target !== canvas) return;
-  event.preventDefault();
-  const point = localPoint(event);
-  zoomAt(point.x, point.y, event.deltaY < 0 ? 1.12 : 1 / 1.12);
-}, { passive: false });
+canvas.addEventListener(
+  'wheel',
+  (event) => {
+    if (event.target !== canvas) return;
+    event.preventDefault();
+    const point = localPoint(event);
+    zoomAt(point.x, point.y, event.deltaY < 0 ? 1.12 : 1 / 1.12);
+  },
+  { passive: false },
+);
 
 document.querySelector('#btn-fit')?.addEventListener('click', fit);
 document.querySelector('#btn-zoom-in')?.addEventListener('click', () => zoomAt(viewW / 2, viewH / 2, 1.25));
 document.querySelector('#btn-zoom-out')?.addEventListener('click', () => zoomAt(viewW / 2, viewH / 2, 1 / 1.25));
-document.querySelector('#btn-bestiary')?.addEventListener('click', () => (bestiary.hidden ? openBestiary() : closeBestiary()));
+document
+  .querySelector('#btn-bestiary')
+  ?.addEventListener('click', () => (bestiary.hidden ? openBestiary() : closeBestiary()));
 document.querySelector('#bestiary-close')?.addEventListener('click', closeBestiary);
 document.querySelector('#lore-close')?.addEventListener('click', closeLore);
 document.querySelector('#lore-focus')?.addEventListener('click', () => {
@@ -739,7 +808,9 @@ window.addEventListener('keydown', (event) => {
 });
 
 function visibleEntities(): Live[] {
-  return entities.filter((entity) => entity.sx > 24 && entity.sx < viewW - 24 && entity.sy > 80 && entity.sy < viewH - 48);
+  return entities.filter(
+    (entity) => entity.sx > 24 && entity.sx < viewW - 24 && entity.sy > 80 && entity.sy < viewH - 48,
+  );
 }
 
 function cycleEntity(direction: number): void {
@@ -753,7 +824,10 @@ function cycleEntity(direction: number): void {
 }
 
 function escapeHtml(value: string): string {
-  return value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char] ?? char);
+  return value.replace(
+    /[&<>"']/g,
+    (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char] ?? char,
+  );
 }
 
 const regionOption = document.createElement('option');
@@ -787,6 +861,24 @@ function applyHash(): void {
 
 paintCodex();
 resize();
+function travel(lat: number, lon: number): void {
+  const [cx, cy] = project(lat, lon);
+  const scale = Math.min(viewW / 105, viewH / 100) / 2;
+  Object.assign(camera, { cx, cy, s: scale });
+  clampCamera();
+}
+const travelMenu = must(document.querySelector<HTMLSelectElement>('#travel'), 'travel');
+travelMenu.addEventListener('change', () => {
+  const value = travelMenu.value;
+  if (!value) return;
+  if (value === 'world') fit();
+  else {
+    const [lat, lon] = value.split(',').map(Number);
+    travel(lat, lon);
+  }
+  travelMenu.value = '';
+});
+if (viewH > viewW * 1.18) travel(19, 111);
 window.addEventListener('hashchange', applyHash);
 void refreshTrends().then(() => {
   applyHash();

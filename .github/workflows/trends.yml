@@ -1,9 +1,6 @@
 name: Fetch X trends
 
 on:
-  schedule:
-    - cron: '3 12 * * *'
-      timezone: 'America/Chicago'
   workflow_dispatch:
 
 permissions:

@@ -1,4 +1,4 @@
-/** Every baked creature must be a 32×32 palette sprite with three different frames. */
+/** Every baked creature must be a 64×64 palette sprite with three different frames. */
 import { bakeFrames } from './pixlib.mjs';
 import { asia } from './art-asia.mjs';
 import { pacific } from './art-pacific.mjs';

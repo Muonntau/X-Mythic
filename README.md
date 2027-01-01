@@ -2,7 +2,7 @@
 
 A pixel Earth where mythic creatures manifest from what people are posting. Each **Nanogramic Entity** is a real figure from the folklore of its region, redrawn as a minute living diagram: a post-modern sprite with a sci-fi reading beside the myth. The map listens to regional trends on X. Storms call thunder beings. Games and sport call tricksters. Music calls the singers of water. When a trend has no theme, a stable hash still chooses a local creature, so a place is never empty.
 
-It is a static site. The browser never sees an X API token. A scheduled Action fetches trends and commits `public/data/trends.json`; GitHub Pages publishes the build.
+GitHub Pages serves the site and its published `public/data/trends.json` file. The browser never needs an X API token.
 
 Play it at [https://muonntau.github.io/X-Mythic/](https://muonntau.github.io/X-Mythic/).
 
@@ -19,7 +19,7 @@ npm run dev
 
 ## The map
 
-The land mask is Natural Earth 1:110m coastline, via the `world-atlas` TopoJSON, rasterized to a 720×360 equirectangular grid (`npm run rasterize`, also the prebuild). Oceans shimmer, clouds drift, city lights twinkle on the night side, and an aurora curtains the poles. The day/night terminator follows the real UTC clock. Scroll or pinch to zoom, drag to pan. Pixels stay nearest-neighbour sharp.
+The land mask is Natural Earth 1:50m coastline, via the `world-atlas` TopoJSON, rasterized to a 720×360 equirectangular grid (`npm run rasterize`, also the prebuild). Oceans shimmer, clouds drift, city lights twinkle on the night side, and an aurora curtains the poles. The day/night terminator follows the real UTC clock. Scroll or pinch to zoom, drag to pan. Pixels stay nearest-neighbour sharp.
 
 | Action | Input |
 | --- | --- |
@@ -35,21 +35,26 @@ The land mask is Natural Earth 1:110m coastline, via the `world-atlas` TopoJSON,
 
 Deep links: `#bestiary`, `#lore/kitsune`, `#place/japan`.
 
-## How live trends work
+## Manual daily update
+
+Around noon US Central, collect current X trends and update `public/data/trends.json` on `main`. Preserve the region keys and metadata. Use the actual collection time in ISO UTC for `generated_at`, identify the source truthfully in `source`, and include each trend’s `name`, `tweet_count` (number or null), and HTTPS X search `url`. Do not refresh timestamps on old data. Incomplete or unavailable feeds should stay marked as snapshots.
+
+Run `node scripts/check-data.mjs` and `npm run build` before pushing. A direct push to main triggers Pages. A bot using the built-in GitHub Actions token must also dispatch Deploy GitHub Pages because its push does not trigger other workflows. The page checks for new data every three minutes. Use Explore to jump to a continent or return to the whole world.
+
+## Optional API refresh
 
 The token stays on the server.
 
 1. `scripts/fetch-trends.mjs` reads `X_BEARER_TOKEN` and calls `GET https://api.x.com/2/trends/by/woeid/{woeid}` with `max_trends=20` and `trend.fields=trend_name,tweet_count`. Regions are fetched one at a time, with a short delay. A failure on one WOEID is recorded and the rest continue. If the token is missing, the script prints a skip line and exits 0.
-2. `.github/workflows/trends.yml` runs daily at 12:03 pm US Central and on `workflow_dispatch`. It commits `public/data/trends.json` only when the file changed. The job then calls the Pages workflow on the updated branch. Configure X_BEARER_TOKEN in Actions secrets before scheduling.
-3. The page loads `./data/trends.json` and polls it every three minutes. **LIVE** means a fresh pull from the Action (`source` is `x-api-v2` and `generated_at` is under 24 hours old). **SNAPSHOT** means the shipped seed, or data older than that window.
+The Fetch X trends workflow is manual only. A successful change calls the Pages workflow.
+The page labels data LIVE for 24 hours after collection unless the source is marked as a seed, sample, or snapshot.
 
 `tweet_count` is `null` when X omits it. The API only returns a count at or above about 1,000 posts in 24 hours. The card shows an em dash for those trends, and they do not add to a region's volume.
 
 ### Add the token
 
-In the repository settings, open **Secrets and variables → Actions** and create `X_BEARER_TOKEN` with an X API v2 bearer token that can read trends. Then set **Pages → Build and deployment → Source** to **GitHub Actions**. The first successful deploy of `main` publishes the site. Until the secret exists, the scheduled workflow stays green and the site keeps serving the committed snapshot.
+Only the optional API workflow needs the GitHub Actions secret `X_BEARER_TOKEN`. Without it, that workflow reports an error and leaves the published file intact.
 
-The seed in `public/data/trends.json` is a real pull from 2026-11-28T06:44:58Z (25 places, 20 trends each). It is labelled `snapshot`, so the page says SNAPSHOT until a newer Action commit replaces it.
 
 ## Spawning
 
@@ -137,12 +142,12 @@ A spawn glitches in, idles near its anchor, and fades. The card names the creatu
 | Minotaur | Crete | Crete |
 | Siren | Greek myth | Tyrrhenian Sea |
 
-To add a creature: draw it in `scripts/art-*.mjs` (32×32 palette pixels, three idle frames), run `npm run sprites`, then add its myth, Nanogramic line, tags, and region anchor in `src/data/atlas.ts`. Tags are `storm`, `sport`, `tech`, `music`, `oracle`, `guardian`, `water`, `night`, and `forest`. New trend places go in `src/data/signals.json` as `{ id, woeid, name }`.
+To add a creature: draw it in `scripts/art-*.mjs` (64×64 palette pixels, three idle frames), run `npm run sprites`, then add its myth, Nanogramic line, tags, and region anchor in `src/data/atlas.ts`. Tags are `storm`, `sport`, `tech`, `music`, `oracle`, `guardian`, `water`, `night`, and `forest`. New trend places go in `src/data/signals.json` as `{ id, woeid, name }`.
 
 ## Deploy
 
-`.github/workflows/deploy.yml` builds on Node 20 with `npm ci` and `npm run build`, then publishes `dist/` with the GitHub Pages actions on every push to `main`.
+`.github/workflows/deploy.yml` builds on Node 22 with `npm ci` and `npm run build`, then publishes `dist/` with the GitHub Pages actions on every push to `main`.
 
 ## Credits
 
-Coastline data is Natural Earth, public domain, redistributed by `world-atlas`. Press Start 2P and Silkscreen are used under the SIL Open Font License. Sprites, the chiptune bed, and the Nanogramic readings are original to this repository. No X token is bundled in the client.
+Coastline data is Natural Earth, public domain, redistributed by `world-atlas`. Press Start 2P and Silkscreen are used under the SIL Open Font License. Sprites, the electronic score bed, and the Nanogramic readings are original to this repository. No X token is bundled in the client.

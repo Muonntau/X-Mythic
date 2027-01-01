@@ -11,7 +11,7 @@ import { writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { merge } from 'topojson-client';
+import { feature } from 'topojson-client';
 
 const require = createRequire(import.meta.url);
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -20,8 +20,8 @@ const OUT = resolve(ROOT, 'src/data/earth.json');
 const W = 720;
 const H = 360;
 
-const topology = require('world-atlas/countries-110m.json');
-const land = merge(topology, topology.objects.countries.geometries);
+const topology = require('world-atlas/land-50m.json');
+const land = feature(topology, topology.objects.land);
 
 const mask = new Uint8Array(W * H);
 
@@ -56,22 +56,24 @@ function paintPolygon(points, value) {
 }
 
 function projectRing(ring) {
-  const parts = [];
-  let current = [];
-  let prevX = null;
-  for (const coord of ring) {
-    const lon = coord[0];
-    const lat = coord[1];
-    const x = ((lon + 180) / 360) * W;
-    const y = ((90 - lat) / 180) * H;
-    if (prevX !== null && Math.abs(x - prevX) > W * 0.5) {
-      if (current.length > 2) parts.push(current);
-      current = [];
+  // A seam crossing is a longitude wrap, not a new polygon. Splitting the
+  // ring would draw an artificial edge from Siberia back to the first vertex.
+  const points = [];
+  let min = Infinity,
+    max = -Infinity;
+  for (const [lon, lat] of ring) {
+    let x = ((lon + 180) / 360) * W;
+    const prev = points.at(-1);
+    if (prev && !(lat < -89 && prev[1] > H - 3)) {
+      x += W * Math.round((prev[0] - x) / W);
     }
-    current.push([x, y]);
-    prevX = x;
+    min = Math.min(min, x);
+    max = Math.max(max, x);
+    points.push([x, ((90 - lat) / 180) * H]);
   }
-  if (current.length > 2) parts.push(current);
+  const parts = [points];
+  if (min < 0) parts.push(points.map(([x, y]) => [x + W, y]));
+  if (max >= W) parts.push(points.map(([x, y]) => [x - W, y]));
   return parts;
 }
 
@@ -85,34 +87,32 @@ function paintGeometry(geometry) {
   }
 }
 
-paintGeometry(land);
+for (const item of land.features) paintGeometry(item.geometry);
 
-const dist = new Uint8Array(W * H);
-dist.fill(255);
-for (let i = 0; i < mask.length; i++) if (mask[i]) dist[i] = 0;
-
+// Three adjacent copies let the two distance sweeps cross the Pacific seam.
+// A diagonal step costs sqrt(2), avoiding square halos around small islands.
+const stride = W * 3;
+const depth = new Float32Array(stride * H);
 for (let y = 0; y < H; y++) {
-  for (let x = 0; x < W; x++) {
-    const i = y * W + x;
-    let d = dist[i];
-    if (x > 0) d = Math.min(d, dist[i - 1] + 1);
-    if (y > 0) d = Math.min(d, dist[i - W] + 1);
-    if (x > 0 && y > 0) d = Math.min(d, dist[i - W - 1] + 1);
-    if (x < W - 1 && y > 0) d = Math.min(d, dist[i - W + 1] + 1);
-    dist[i] = d;
+  for (let x = 0; x < stride; x++) depth[y * stride + x] = mask[y * W + (x % W)] ? 0 : 48;
+}
+for (const dir of [1, -1]) {
+  for (let y = dir === 1 ? 0 : H - 1; y >= 0 && y < H; y += dir) {
+    for (let x = dir === 1 ? 1 : stride - 2; x > 0 && x < stride - 1; x += dir) {
+      const i = y * stride + x,
+        previous = i - dir * stride;
+      depth[i] = Math.min(depth[i], depth[i - dir] + 1);
+      if (previous >= 0 && previous < depth.length) {
+        depth[i] = Math.min(
+          depth[i],
+          depth[previous] + 1,
+          Math.min(depth[previous - 1], depth[previous + 1]) + Math.SQRT2,
+        );
+      }
+    }
   }
 }
-for (let y = H - 1; y >= 0; y--) {
-  for (let x = W - 1; x >= 0; x--) {
-    const i = y * W + x;
-    let d = dist[i];
-    if (x < W - 1) d = Math.min(d, dist[i + 1] + 1);
-    if (y < H - 1) d = Math.min(d, dist[i + W] + 1);
-    if (x < W - 1 && y < H - 1) d = Math.min(d, dist[i + W + 1] + 1);
-    if (x > 0 && y < H - 1) d = Math.min(d, dist[i + W - 1] + 1);
-    dist[i] = d > 48 ? 48 : d;
-  }
-}
+const dist = Uint8Array.from(mask, (_, i) => Math.round(depth[Math.floor(i / W) * stride + W + (i % W)]));
 
 function cell(lat, lon) {
   const x = Math.max(0, Math.min(W - 1, Math.floor(((lon + 180) / 360) * W)));
@@ -121,6 +121,12 @@ function cell(lat, lon) {
 }
 
 const probes = [
+  ['Arabian Sea', 12, 62, false],
+  ['Bay of Bengal', 14, 88, false],
+  ['South China Sea', 15, 115, false],
+  ['Sea of Japan', 40, 135, false],
+  ['Siberia', 60, 125, true],
+  ['Mongolia', 46, 103, true],
   ['Congo basin', 0, 20, true],
   ['Sahara', 25, 10, true],
   ['Kansas', 39, -98, true],
@@ -140,7 +146,8 @@ const probes = [
 ];
 const failures = [];
 for (const [name, lat, lon, expectLand] of probes) {
-  if (cell(lat, lon) !== expectLand) failures.push(`${name} (${lat},${lon}) expected ${expectLand ? 'land' : 'water'}`);
+  if (cell(lat, lon) !== expectLand)
+    failures.push(`${name} (${lat},${lon}) expected ${expectLand ? 'land' : 'water'}`);
 }
 const thumbH = 36;
 const thumbW = 72;
